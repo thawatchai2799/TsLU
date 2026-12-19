@@ -85,6 +85,16 @@ def paired(P, a, b, kind):
     return (len(d), float((d[a] - d[b]).mean()), float(d[b].mean() / d[a].mean()) if d[a].mean() != 0 else np.nan, float(p))
 
 
+def paired_ci(P, a, b, level=0.95):
+    """95% t confidence interval of the mean paired difference a - b (half-width), or nan."""
+    if a not in P or b not in P:
+        return np.nan
+    d = (P[[a, b]].dropna()); d = d[a] - d[b]
+    if len(d) < 2:
+        return np.nan
+    return float(stats.t.ppf(0.5 + level / 2, len(d) - 1) * d.std(ddof=1) / np.sqrt(len(d)))
+
+
 def activation_order(names):
     def key(n):
         kind, q, s, learn = parse_name(n)
@@ -154,13 +164,14 @@ def classification_table(sub, label, tabname, datasets):
         for act in activation_order(d.activation.unique()):
             v = P[act].dropna()
             n, delta, _, p = paired(P, act, REF, "t") if act != REF else (len(v), 0.0, 1.0, np.nan)
+            ci = paired_ci(P, act, REF) if act != REF else np.nan
             dead = np.nan
             if st is not None:
                 s2 = st[(st.dataset == ds) & (st.activation == act)]
                 if len(s2):
                     dead = 100 * s2.frac_dead.mean()
             rows.append(dict(dataset=ds, activation=act, label=pretty_name(act), q=q_of(act), s=s_of(act), n=len(v),
-                             mean=v.mean(), std=v.std(ddof=1), delta_vs_laplu=delta, n_paired=n, p=p, dead_zone_pct=dead))
+                             mean=v.mean(), std=v.std(ddof=1), delta_vs_laplu=delta, ci95_halfwidth=ci, n_paired=n, p=p, dead_zone_pct=dead))
     t = pd.DataFrame(rows)
     mask = t.p.notna()
     t.loc[mask, "p_holm"] = holm(t.loc[mask, "p"])
@@ -355,7 +366,7 @@ def eikonal_table():
     df = load("results_eikonal", "raw_results.csv")
     if df is None:
         say("(Eikonal: no results yet)"); return
-    say("=" * 100); say("TABLE 5  Eikonal: SDF error (x1e-3) and residual (x1e-4), mean over seeds; ratio to LapLU, Wilcoxon against q = 1, Holm within the table")
+    say("=" * 100); say("TABLE 5  Eikonal: SDF error (x1e-3) and residual (x1e-4), mean over seeds; ratio to LapLU, Wilcoxon against q = 1, Holm within each shape x metric (12 tests)")
     rows = []
     for shape in ["circle", "roundedbox"]:
         d = df[df["shape"] == shape]
@@ -368,7 +379,12 @@ def eikonal_table():
                 rows.append(dict(shape=shape, metric=met, activation=act, label=pretty_name(act), q=q_of(act), s=s_of(act), n=P[act].notna().sum(),
                                  mean=P[act].mean() * scale, std=P[act].std(ddof=1) * scale, ratio_to_laplu=ratio, p=p,
                                  flipped=int(d[d.activation == act].flipped.sum())))
-    t = pd.DataFrame(rows); mask = t.p.notna(); t.loc[mask, "p_holm"] = holm(t.loc[mask, "p"]); t["sig"] = np.where((t.p_holm < 0.05) & mask, "*", "")
+    t = pd.DataFrame(rows); mask = t.p.notna()
+    # Holm family = one shape x one metric (12 tests): with 10 seeds the smallest attainable two-sided
+    # Wilcoxon p is 2/2^10 = 0.00195, so a family of 48 tests could never reach 0.05 (floor 0.094)
+    for (shape, met), idx in t[mask].groupby(["shape", "metric"]).groups.items():
+        t.loc[idx, "p_holm"] = holm(t.loc[idx, "p"])
+    t["sig"] = np.where((t.p_holm < 0.05) & mask, "*", "")
     t.to_csv(os.path.join(TAB, "table5_eikonal.csv"), index=False)
     for (shape, met), s in t.groupby(["shape", "metric"], sort=False):
         say("  %s, %s" % (shape, met))

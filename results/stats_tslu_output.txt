@@ -90,35 +90,35 @@ TABLE 4  Sobolev gradient-matching MSE (mean over seeds); ratio to LapLU and Wil
     ELU                        n=20  grad-MSE 2.463e-03 +/- 9.9e-04   x7.62 of LapLU  p <0.001  Holm <0.001  *
   figure written: figures/fig_sobolev_sincos2d_vs_q.png
 ====================================================================================================
-TABLE 5  Eikonal: SDF error (x1e-3) and residual (x1e-4), mean over seeds; ratio to LapLU, Wilcoxon against q = 1, Holm within the table
+TABLE 5  Eikonal: SDF error (x1e-3) and residual (x1e-4), mean over seeds; ratio to LapLU, Wilcoxon against q = 1, Holm within each shape x metric (12 tests)
   circle, sdf_mae
     TsLU_2/3                   n=10    1.282 +/-  0.183   x0.96 of LapLU  p 0.557   Holm 1.000      flipped 0
     TsLU_3/4                   n=10    1.258 +/-  0.292   x0.94 of LapLU  p 0.557   Holm 1.000      flipped 0
-    TsLU_7/8                   n=10    1.530 +/-  0.233   x1.15 of LapLU  p 0.027   Holm 0.738      flipped 0
+    TsLU_7/8                   n=10    1.530 +/-  0.233   x1.15 of LapLU  p 0.027   Holm 0.191      flipped 0
     TsLU_1 (LapLU)             n=10    1.336 +/-  0.303   x1.00 of LapLU  p -       Holm -          flipped 0
-    TsLU_5/4                   n=10    1.233 +/-  0.245   x0.92 of LapLU  p 0.049   Holm 1.000      flipped 0
+    TsLU_5/4                   n=10    1.233 +/-  0.245   x0.92 of LapLU  p 0.049   Holm 0.293      flipped 0
     TsLU_3/2 (pSigLU_2,2)      n=10    1.459 +/-  0.280   x1.09 of LapLU  p 0.232   Holm 1.000      flipped 0
     TsLU_7/4                   n=10    1.365 +/-  0.402   x1.02 of LapLU  p 1.000   Holm 1.000      flipped 0
-    TsLU_learn                 n=10    1.183 +/-  0.344   x0.89 of LapLU  p 0.002   Holm 0.094      flipped 0
-    TsLU_1,s=0.5 (LapLU_1/2)   n=10    0.824 +/-  0.112   x0.62 of LapLU  p 0.002   Holm 0.094      flipped 0
-    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    0.930 +/-  0.126   x0.70 of LapLU  p 0.002   Holm 0.094      flipped 0
-    ReLU                       n=10    4.061 +/-  0.964   x3.04 of LapLU  p 0.002   Holm 0.094      flipped 0
-    GELU                       n=10    1.057 +/-  0.294   x0.79 of LapLU  p 0.014   Holm 0.410      flipped 0
+    TsLU_learn                 n=10    1.183 +/-  0.344   x0.89 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10    0.824 +/-  0.112   x0.62 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    0.930 +/-  0.126   x0.70 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    ReLU                       n=10    4.061 +/-  0.964   x3.04 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    GELU                       n=10    1.057 +/-  0.294   x0.79 of LapLU  p 0.014   Holm 0.109      flipped 0
     ELU                        n=10    1.432 +/-  0.183   x1.07 of LapLU  p 0.492   Holm 1.000      flipped 0
   circle, eikonal_res
-    TsLU_2/3                   n=10    6.418 +/-  0.968   x1.29 of LapLU  p 0.006   Holm 0.193      flipped 0
-    TsLU_3/4                   n=10    5.886 +/-  1.128   x1.18 of LapLU  p 0.004   Holm 0.133      flipped 0
-    TsLU_7/8                   n=10    5.513 +/-  1.286   x1.10 of LapLU  p 0.010   Holm 0.312      flipped 0
+    TsLU_2/3                   n=10    6.418 +/-  0.968   x1.29 of LapLU  p 0.006   Holm 0.041   *  flipped 0
+    TsLU_3/4                   n=10    5.886 +/-  1.128   x1.18 of LapLU  p 0.004   Holm 0.031   *  flipped 0
+    TsLU_7/8                   n=10    5.513 +/-  1.286   x1.10 of LapLU  p 0.010   Holm 0.059      flipped 0
     TsLU_1 (LapLU)             n=10    4.994 +/-  1.508   x1.00 of LapLU  p -       Holm -          flipped 0
-    TsLU_5/4                   n=10    4.164 +/-  0.903   x0.83 of LapLU  p 0.014   Holm 0.410      flipped 0
-    TsLU_3/2 (pSigLU_2,2)      n=10    4.273 +/-  0.811   x0.86 of LapLU  p 0.232   Holm 1.000      flipped 0
-    TsLU_7/4                   n=10    4.514 +/-  0.681   x0.90 of LapLU  p 0.375   Holm 1.000      flipped 0
-    TsLU_learn                 n=10    4.627 +/-  1.513   x0.93 of LapLU  p 0.002   Holm 0.094      flipped 0
-    TsLU_1,s=0.5 (LapLU_1/2)   n=10    2.059 +/-  0.488   x0.41 of LapLU  p 0.002   Holm 0.094      flipped 0
-    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    1.962 +/-  0.284   x0.39 of LapLU  p 0.002   Holm 0.094      flipped 0
-    ReLU                       n=10    5.550 +/-  2.499   x1.11 of LapLU  p 0.625   Holm 1.000      flipped 0
-    GELU                       n=10    5.464 +/-  1.459   x1.09 of LapLU  p 0.131   Holm 1.000      flipped 0
-    ELU                        n=10    2.031 +/-  0.105   x0.41 of LapLU  p 0.002   Holm 0.094      flipped 0
+    TsLU_5/4                   n=10    4.164 +/-  0.903   x0.83 of LapLU  p 0.014   Holm 0.068      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10    4.273 +/-  0.811   x0.86 of LapLU  p 0.232   Holm 0.697      flipped 0
+    TsLU_7/4                   n=10    4.514 +/-  0.681   x0.90 of LapLU  p 0.375   Holm 0.750      flipped 0
+    TsLU_learn                 n=10    4.627 +/-  1.513   x0.93 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10    2.059 +/-  0.488   x0.41 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    1.962 +/-  0.284   x0.39 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    ReLU                       n=10    5.550 +/-  2.499   x1.11 of LapLU  p 0.625   Holm 0.750      flipped 0
+    GELU                       n=10    5.464 +/-  1.459   x1.09 of LapLU  p 0.131   Holm 0.523      flipped 0
+    ELU                        n=10    2.031 +/-  0.105   x0.41 of LapLU  p 0.002   Holm 0.023   *  flipped 0
   roundedbox, sdf_mae
     TsLU_2/3                   n=10   11.499 +/-  1.661   x1.01 of LapLU  p 0.922   Holm 1.000      flipped 0
     TsLU_3/4                   n=10   11.475 +/-  2.841   x1.00 of LapLU  p 0.770   Holm 1.000      flipped 0
@@ -126,26 +126,26 @@ TABLE 5  Eikonal: SDF error (x1e-3) and residual (x1e-4), mean over seeds; ratio
     TsLU_1 (LapLU)             n=10   11.439 +/-  2.736   x1.00 of LapLU  p -       Holm -          flipped 0
     TsLU_5/4                   n=10   12.361 +/-  2.394   x1.08 of LapLU  p 0.492   Holm 1.000      flipped 0
     TsLU_3/2 (pSigLU_2,2)      n=10   12.562 +/-  2.339   x1.10 of LapLU  p 0.275   Holm 1.000      flipped 0
-    TsLU_7/4                   n=10   13.915 +/-  1.082   x1.22 of LapLU  p 0.027   Holm 0.738      flipped 0
+    TsLU_7/4                   n=10   13.915 +/-  1.082   x1.22 of LapLU  p 0.027   Holm 0.246      flipped 0
     TsLU_learn                 n=10   11.338 +/-  3.064   x0.99 of LapLU  p 0.375   Holm 1.000      flipped 0
-    TsLU_1,s=0.5 (LapLU_1/2)   n=10    7.091 +/-  2.050   x0.62 of LapLU  p 0.002   Holm 0.094      flipped 0
-    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    8.540 +/-  2.348   x0.75 of LapLU  p 0.027   Holm 0.738      flipped 0
-    ReLU                       n=10   28.888 +/-  5.996   x2.53 of LapLU  p 0.002   Holm 0.094      flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10    7.091 +/-  2.050   x0.62 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    8.540 +/-  2.348   x0.75 of LapLU  p 0.027   Holm 0.246      flipped 0
+    ReLU                       n=10   28.888 +/-  5.996   x2.53 of LapLU  p 0.002   Holm 0.023   *  flipped 0
     GELU                       n=10   11.247 +/-  2.597   x0.98 of LapLU  p 1.000   Holm 1.000      flipped 0
-    ELU                        n=10   14.048 +/-  1.124   x1.23 of LapLU  p 0.002   Holm 0.094      flipped 0
+    ELU                        n=10   14.048 +/-  1.124   x1.23 of LapLU  p 0.002   Holm 0.023   *  flipped 0
   roundedbox, eikonal_res
-    TsLU_2/3                   n=10   39.731 +/-  3.496   x1.15 of LapLU  p 0.020   Holm 0.547      flipped 0
-    TsLU_3/4                   n=10   36.493 +/-  4.926   x1.06 of LapLU  p 0.160   Holm 1.000      flipped 0
-    TsLU_7/8                   n=10   36.101 +/-  6.189   x1.05 of LapLU  p 0.105   Holm 1.000      flipped 0
+    TsLU_2/3                   n=10   39.731 +/-  3.496   x1.15 of LapLU  p 0.020   Holm 0.156      flipped 0
+    TsLU_3/4                   n=10   36.493 +/-  4.926   x1.06 of LapLU  p 0.160   Holm 0.801      flipped 0
+    TsLU_7/8                   n=10   36.101 +/-  6.189   x1.05 of LapLU  p 0.105   Holm 0.738      flipped 0
     TsLU_1 (LapLU)             n=10   34.448 +/-  4.974   x1.00 of LapLU  p -       Holm -          flipped 0
-    TsLU_5/4                   n=10   35.900 +/-  5.197   x1.04 of LapLU  p 0.232   Holm 1.000      flipped 0
-    TsLU_3/2 (pSigLU_2,2)      n=10   35.920 +/-  4.979   x1.04 of LapLU  p 0.375   Holm 1.000      flipped 0
-    TsLU_7/4                   n=10   37.106 +/-  3.082   x1.08 of LapLU  p 0.105   Holm 1.000      flipped 0
-    TsLU_learn                 n=10   33.834 +/-  5.982   x0.98 of LapLU  p 0.193   Holm 1.000      flipped 0
-    TsLU_1,s=0.5 (LapLU_1/2)   n=10   23.814 +/-  4.655   x0.69 of LapLU  p 0.002   Holm 0.094      flipped 0
-    TsLU_3/2,s=0.5 (pSigLU_2)  n=10   25.327 +/-  4.281   x0.74 of LapLU  p 0.002   Holm 0.094      flipped 0
-    ReLU                       n=10   86.833 +/- 26.510   x2.52 of LapLU  p 0.002   Holm 0.094      flipped 0
-    GELU                       n=10   40.705 +/-  5.073   x1.18 of LapLU  p 0.010   Holm 0.312      flipped 0
+    TsLU_5/4                   n=10   35.900 +/-  5.197   x1.04 of LapLU  p 0.232   Holm 0.801      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10   35.920 +/-  4.979   x1.04 of LapLU  p 0.375   Holm 0.801      flipped 0
+    TsLU_7/4                   n=10   37.106 +/-  3.082   x1.08 of LapLU  p 0.105   Holm 0.738      flipped 0
+    TsLU_learn                 n=10   33.834 +/-  5.982   x0.98 of LapLU  p 0.193   Holm 0.801      flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10   23.814 +/-  4.655   x0.69 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10   25.327 +/-  4.281   x0.74 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    ReLU                       n=10   86.833 +/- 26.510   x2.52 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    GELU                       n=10   40.705 +/-  5.073   x1.18 of LapLU  p 0.010   Holm 0.088      flipped 0
     ELU                        n=10   34.295 +/-  1.419   x1.00 of LapLU  p 1.000   Holm 1.000      flipped 0
   figure written: figures/fig_eikonal_circle_vs_q.png
   figure written: figures/fig_eikonal_roundedbox_vs_q.png

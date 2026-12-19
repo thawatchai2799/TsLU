@@ -160,9 +160,17 @@ def figure7():
     fig, axes = plt.subplots(1, len(panels), figsize=(5.2, 2.5))
     for ax, (net, d) in zip(np.atleast_1d(axes), panels):
         med = d.groupby(["layer", "epoch"])["q"].median().unstack("layer")
-        cmap = plt.get_cmap("viridis"); n = len(med.columns)
-        for i, layer in enumerate(med.columns):
-            ax.plot(med.index + 1, med[layer], color=cmap(i / max(n - 1, 1)), lw=1.0, label="layer %d" % layer)
+        n = len(med.columns)
+        if n <= 8:
+            # seven distinct dark colours; the un-normalised fully connected layer (last) in dark red and thicker
+            palette = ["#1f3b73", "#2a7f62", "#7b4ea3", "#b5651d", "#00707a", "#5c5c5c", "#a01c1c"]
+            for i, layer in enumerate(med.columns):
+                last = (i == n - 1)
+                ax.plot(med.index + 1, med[layer], color=palette[i % len(palette)], lw=1.6 if last else 1.0, label="layer %d" % layer)
+        else:
+            cmap = plt.get_cmap("viridis")          # truncated at 0.75: no yellow
+            for i, layer in enumerate(med.columns):
+                ax.plot(med.index + 1, med[layer], color=cmap(0.75 * i / max(n - 1, 1)), lw=1.0, label="layer %d" % layer)
         ax.axhline(1.0, color=COL["grey"], lw=0.6, ls=":")
         ax.axhline(0.5, color=COL["grey"], lw=0.6, ls="--")
         ax.set_xlabel("epoch"); ax.set_ylabel("q (median over seeds)")
@@ -170,7 +178,7 @@ def figure7():
         if n <= 8:
             ax.legend(frameon=False, ncol=2, fontsize=6, loc="upper right", bbox_to_anchor=(1.0, 0.93))
         else:
-            ax.text(0.98, 0.95, "layers 1 (dark) to %d (light)" % n, transform=ax.transAxes, ha="right", va="top", fontsize=6.5, color=COL["grey"])
+            ax.text(0.98, 0.95, "layers 1 (dark blue) to %d (green)" % n, transform=ax.transAxes, ha="right", va="top", fontsize=6.5, color=COL["grey"])
     fig.tight_layout(w_pad=1.2)
     save(fig, "fig7_learnable_q")
 
@@ -191,10 +199,12 @@ def figure8():
     for ax, (net, d) in zip(np.atleast_1d(axes), panels):
         g = d.groupby(["activation", "layer"])["frac_dead"].mean() * 100
         acts = [a for a in SWEEP if a in g.index.get_level_values(0)] + [a for a in g.index.get_level_values(0).unique() if a not in SWEEP]
-        cmap = plt.get_cmap("viridis")
+        palette = {"tslu_2d3": ("#1f3b73", "o"), "tslu_3d4": ("#2a7f62", "s"), "tslu_7d8": ("#7b4ea3", "^"), "tslu_learn": ("#a01c1c", "D")}
+        extra = ["#b5651d", "#00707a", "#5c5c5c"]
         for i, act in enumerate(acts):
             s = g.loc[act]
-            ax.plot(s.index, s.values, marker="o", ms=3, lw=1.0, label=member_label(act), color=cmap(i / max(len(acts) - 1, 1)))
+            col, mk = palette.get(act, (extra[i % len(extra)], "v"))
+            ax.plot(s.index, s.values, marker=mk, ms=3, lw=1.0, label=member_label(act), color=col)
         ax.set_xlabel("layer"); ax.set_ylabel("pre-activations in the\nexact dead zone (%)")
         ax.set_title("%s, CIFAR-100" % NET[net])
         ax.set_ylim(0, 1.3 * g.max())
