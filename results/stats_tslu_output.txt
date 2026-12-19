@@ -1,0 +1,341 @@
+stats_tslu.py  results root: /home/claude/tslu/bundle/TsLU/results
+====================================================================================================
+TABLE 2: compact CNN  test accuracy (%), mean +/- std over seeds; paired t-test against q = 1 (LapLU), Holm within the table
+  cifar10
+    TsLU_2/3                   n= 5   90.60 +/- 0.13   delta -0.08 pp  p 0.037   Holm 0.733       dead-zone 8.08%
+    TsLU_3/4                   n= 5   90.65 +/- 0.30   delta -0.03 pp  p 0.833   Holm 1.000       dead-zone 5.83%
+    TsLU_7/8                   n= 5   90.68 +/- 0.37   delta +0.00 pp  p 1.000   Holm 1.000       dead-zone 1.29%
+    TsLU_1 (LapLU)             n= 5   90.68 +/- 0.12   delta +0.00 pp  p -       Holm -           dead-zone 0.00%
+    TsLU_5/4                   n= 5   91.01 +/- 0.12   delta +0.33 pp  p 0.005   Holm 0.115       dead-zone 0.00%
+    TsLU_3/2 (pSigLU_2,2)      n= 5   90.88 +/- 0.19   delta +0.21 pp  p 0.060   Holm 1.000       dead-zone 0.00%
+    TsLU_7/4                   n= 5   90.88 +/- 0.12   delta +0.21 pp  p 0.055   Holm 1.000       dead-zone 0.00%
+    TsLU_learn                 n= 5   90.52 +/- 0.27   delta -0.16 pp  p 0.230   Holm 1.000       dead-zone 1.76%
+    TsLU_1,s=0.5 (LapLU_1/2)   n= 5   90.43 +/- 0.29   delta -0.25 pp  p 0.091   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2,s=0.5 (pSigLU_2)  n= 5   90.75 +/- 0.21   delta +0.08 pp  p 0.407   Holm 1.000       dead-zone 0.00%
+    TsLU_1,s=2                 n= 5   91.01 +/- 0.22   delta +0.33 pp  p 0.078   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2,s=2               n= 5   90.99 +/- 0.04   delta +0.32 pp  p 0.003   Holm 0.078       dead-zone 0.00%
+    ReLU                       n= 5   90.10 +/- 0.26   delta -0.57 pp  p 0.004   Holm 0.092       dead-zone 0.00%
+    GELU                       n= 5   90.46 +/- 0.12   delta -0.21 pp  p 0.004   Holm 0.092       dead-zone 0.00%
+    ELU                        n= 5   90.68 +/- 0.25   delta +0.01 pp  p 0.961   Holm 1.000       dead-zone 0.00%
+  figure written: figures/fig_compact_cifar10_vs_q.png
+  cifar100
+    TsLU_2/3                   n= 5   64.92 +/- 0.34   delta -0.08 pp  p 0.714   Holm 1.000       dead-zone 5.82%
+    TsLU_3/4                   n= 5   64.65 +/- 0.24   delta -0.35 pp  p 0.063   Holm 1.000       dead-zone 3.40%
+    TsLU_7/8                   n= 5   64.77 +/- 0.69   delta -0.23 pp  p 0.488   Holm 1.000       dead-zone 0.34%
+    TsLU_1 (LapLU)             n= 5   65.00 +/- 0.32   delta +0.00 pp  p -       Holm -           dead-zone 0.00%
+    TsLU_5/4                   n= 5   65.02 +/- 0.45   delta +0.01 pp  p 0.892   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2 (pSigLU_2,2)      n= 5   65.34 +/- 0.19   delta +0.33 pp  p 0.142   Holm 1.000       dead-zone 0.00%
+    TsLU_7/4                   n= 5   65.72 +/- 0.22   delta +0.71 pp  p 0.017   Holm 0.357       dead-zone 0.00%
+    TsLU_learn                 n= 5   64.89 +/- 0.53   delta -0.11 pp  p 0.562   Holm 1.000       dead-zone 1.08%
+    TsLU_1,s=0.5 (LapLU_1/2)   n= 5   64.85 +/- 0.23   delta -0.15 pp  p 0.551   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2,s=0.5 (pSigLU_2)  n= 5   65.28 +/- 0.30   delta +0.28 pp  p 0.260   Holm 1.000       dead-zone 0.00%
+    TsLU_1,s=2                 n= 5   65.44 +/- 0.21   delta +0.44 pp  p 0.118   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2,s=2               n= 5   65.94 +/- 0.17   delta +0.94 pp  p 0.002   Holm 0.045   *   dead-zone 0.00%
+    ReLU                       n= 5   63.01 +/- 0.39   delta -1.99 pp  p <0.001  Holm 0.016   *   dead-zone 0.00%
+    GELU                       n= 5   64.80 +/- 0.35   delta -0.20 pp  p 0.486   Holm 1.000       dead-zone 0.00%
+    ELU                        n= 5   66.36 +/- 0.27   delta +1.36 pp  p 0.003   Holm 0.067       dead-zone 0.00%
+  figure written: figures/fig_compact_cifar100_vs_q.png
+====================================================================================================
+TABLE 3: ResNet-18  test accuracy (%), mean +/- std over seeds; paired t-test against q = 1 (LapLU), Holm within the table
+  cifar100
+    TsLU_2/3                   n= 5   76.44 +/- 0.45   delta -0.01 pp  p 0.981   Holm 1.000       dead-zone 0.01%
+    TsLU_1 (LapLU)             n= 5   76.45 +/- 0.27   delta +0.00 pp  p -       Holm -           dead-zone 0.00%
+    TsLU_3/2 (pSigLU_2,2)      n= 5   75.93 +/- 0.31   delta -0.52 pp  p 0.012   Holm 0.058       dead-zone 0.00%
+    TsLU_learn                 n= 5   76.24 +/- 0.41   delta -0.20 pp  p 0.480   Holm 1.000       dead-zone 0.06%
+    ReLU                       n= 5   76.03 +/- 0.19   delta -0.41 pp  p 0.022   Holm 0.089       dead-zone 0.00%
+    GELU                       n= 5   76.34 +/- 0.31   delta -0.10 pp  p 0.501   Holm 1.000       dead-zone 0.00%
+  figure written: figures/fig_resnet18_cifar100_vs_q.png
+====================================================================================================
+TABLE 4  Sobolev gradient-matching MSE (mean over seeds); ratio to LapLU and Wilcoxon signed-rank against q = 1, Holm within the table
+  lambda = 1, sin1d
+    TsLU_0.4                   n=20  grad-MSE 6.500e-05 +/- 1.3e-04   x1.03 of LapLU  p 0.452   Holm 1.000   
+    TsLU_1/2                   n=20  grad-MSE 7.027e-05 +/- 1.9e-04   x1.11 of LapLU  p 0.277   Holm 1.000   
+    TsLU_2/3                   n=20  grad-MSE 7.336e-05 +/- 1.9e-04   x1.16 of LapLU  p 0.571   Holm 1.000   
+    TsLU_3/4                   n=20  grad-MSE 6.026e-05 +/- 1.5e-04   x0.95 of LapLU  p 0.648   Holm 1.000   
+    TsLU_7/8                   n=20  grad-MSE 3.496e-05 +/- 7.3e-05   x0.55 of LapLU  p 0.985   Holm 1.000   
+    TsLU_1 (LapLU)             n=20  grad-MSE 6.338e-05 +/- 1.8e-04   x1.00 of LapLU  p -       Holm -       
+    TsLU_5/4                   n=20  grad-MSE 6.123e-05 +/- 1.6e-04   x0.97 of LapLU  p 1.000   Holm 1.000   
+    TsLU_3/2 (pSigLU_2,2)      n=20  grad-MSE 7.902e-05 +/- 2.4e-04   x1.25 of LapLU  p 0.596   Holm 1.000   
+    TsLU_7/4                   n=20  grad-MSE 2.073e-05 +/- 3.1e-05   x0.33 of LapLU  p 0.927   Holm 1.000   
+    ReLU                       n=20  grad-MSE 2.935e-01 +/- 2.7e-01   x4631.33 of LapLU  p <0.001  Holm <0.001  *
+    GELU                       n=20  grad-MSE 8.802e-05 +/- 1.8e-04   x1.39 of LapLU  p 0.546   Holm 1.000   
+    ELU                        n=20  grad-MSE 2.946e-04 +/- 7.6e-04   x4.65 of LapLU  p 0.114   Holm 1.000   
+  figure written: figures/fig_sobolev_sin1d_vs_q.png
+  lambda = 1, gauss1d
+    TsLU_0.4                   n=20  grad-MSE 1.970e-06 +/- 4.6e-06   x1.08 of LapLU  p 0.312   Holm 1.000   
+    TsLU_1/2                   n=20  grad-MSE 3.287e-07 +/- 1.1e-06   x0.18 of LapLU  p 0.036   Holm 0.688   
+    TsLU_2/3                   n=20  grad-MSE 1.182e-06 +/- 3.7e-06   x0.65 of LapLU  p 0.409   Holm 1.000   
+    TsLU_3/4                   n=20  grad-MSE 7.276e-07 +/- 2.0e-06   x0.40 of LapLU  p 0.312   Holm 1.000   
+    TsLU_7/8                   n=20  grad-MSE 1.225e-06 +/- 3.1e-06   x0.67 of LapLU  p 0.177   Holm 1.000   
+    TsLU_1 (LapLU)             n=20  grad-MSE 1.821e-06 +/- 4.3e-06   x1.00 of LapLU  p -       Holm -       
+    TsLU_5/4                   n=20  grad-MSE 7.947e-07 +/- 3.1e-06   x0.44 of LapLU  p 0.004   Holm 0.089   
+    TsLU_3/2 (pSigLU_2,2)      n=20  grad-MSE 1.663e-06 +/- 4.9e-06   x0.91 of LapLU  p 0.756   Holm 1.000   
+    TsLU_7/4                   n=20  grad-MSE 1.260e-06 +/- 4.6e-06   x0.69 of LapLU  p 0.956   Holm 1.000   
+    ReLU                       n=20  grad-MSE 2.671e-03 +/- 8.5e-03   x1466.69 of LapLU  p <0.001  Holm <0.001  *
+    GELU                       n=20  grad-MSE 8.799e-07 +/- 1.6e-06   x0.48 of LapLU  p 0.571   Holm 1.000   
+    ELU                        n=20  grad-MSE 7.110e-06 +/- 2.1e-05   x3.90 of LapLU  p 0.044   Holm 0.793   
+  figure written: figures/fig_sobolev_gauss1d_vs_q.png
+  lambda = 1, sincos2d
+    TsLU_0.4                   n=20  grad-MSE 1.155e-03 +/- 1.1e-03   x3.58 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_1/2                   n=20  grad-MSE 8.203e-04 +/- 8.2e-04   x2.54 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_2/3                   n=20  grad-MSE 1.773e-04 +/- 1.9e-04   x0.55 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_3/4                   n=20  grad-MSE 1.981e-04 +/- 2.4e-04   x0.61 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_7/8                   n=20  grad-MSE 2.617e-04 +/- 2.9e-04   x0.81 of LapLU  p 0.006   Holm 0.128   
+    TsLU_1 (LapLU)             n=20  grad-MSE 3.230e-04 +/- 3.4e-04   x1.00 of LapLU  p -       Holm -       
+    TsLU_5/4                   n=20  grad-MSE 4.467e-04 +/- 3.8e-04   x1.38 of LapLU  p <0.001  Holm 0.009   *
+    TsLU_3/2 (pSigLU_2,2)      n=20  grad-MSE 6.617e-04 +/- 5.5e-04   x2.05 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_7/4                   n=20  grad-MSE 7.022e-04 +/- 4.8e-04   x2.17 of LapLU  p <0.001  Holm <0.001  *
+    ReLU                       n=20  grad-MSE 1.002e-01 +/- 2.4e-02   x310.29 of LapLU  p <0.001  Holm <0.001  *
+    GELU                       n=20  grad-MSE 1.104e-04 +/- 1.0e-04   x0.34 of LapLU  p <0.001  Holm <0.001  *
+    ELU                        n=20  grad-MSE 2.463e-03 +/- 9.9e-04   x7.62 of LapLU  p <0.001  Holm <0.001  *
+  figure written: figures/fig_sobolev_sincos2d_vs_q.png
+====================================================================================================
+TABLE 5  Eikonal: SDF error (x1e-3) and residual (x1e-4), mean over seeds; ratio to LapLU, Wilcoxon against q = 1, Holm within the table
+  circle, sdf_mae
+    TsLU_2/3                   n=10    1.282 +/-  0.183   x0.96 of LapLU  p 0.557   Holm 1.000      flipped 0
+    TsLU_3/4                   n=10    1.258 +/-  0.292   x0.94 of LapLU  p 0.557   Holm 1.000      flipped 0
+    TsLU_7/8                   n=10    1.530 +/-  0.233   x1.15 of LapLU  p 0.027   Holm 0.738      flipped 0
+    TsLU_1 (LapLU)             n=10    1.336 +/-  0.303   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10    1.233 +/-  0.245   x0.92 of LapLU  p 0.049   Holm 1.000      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10    1.459 +/-  0.280   x1.09 of LapLU  p 0.232   Holm 1.000      flipped 0
+    TsLU_7/4                   n=10    1.365 +/-  0.402   x1.02 of LapLU  p 1.000   Holm 1.000      flipped 0
+    TsLU_learn                 n=10    1.183 +/-  0.344   x0.89 of LapLU  p 0.002   Holm 0.094      flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10    0.824 +/-  0.112   x0.62 of LapLU  p 0.002   Holm 0.094      flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    0.930 +/-  0.126   x0.70 of LapLU  p 0.002   Holm 0.094      flipped 0
+    ReLU                       n=10    4.061 +/-  0.964   x3.04 of LapLU  p 0.002   Holm 0.094      flipped 0
+    GELU                       n=10    1.057 +/-  0.294   x0.79 of LapLU  p 0.014   Holm 0.410      flipped 0
+    ELU                        n=10    1.432 +/-  0.183   x1.07 of LapLU  p 0.492   Holm 1.000      flipped 0
+  circle, eikonal_res
+    TsLU_2/3                   n=10    6.418 +/-  0.968   x1.29 of LapLU  p 0.006   Holm 0.193      flipped 0
+    TsLU_3/4                   n=10    5.886 +/-  1.128   x1.18 of LapLU  p 0.004   Holm 0.133      flipped 0
+    TsLU_7/8                   n=10    5.513 +/-  1.286   x1.10 of LapLU  p 0.010   Holm 0.312      flipped 0
+    TsLU_1 (LapLU)             n=10    4.994 +/-  1.508   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10    4.164 +/-  0.903   x0.83 of LapLU  p 0.014   Holm 0.410      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10    4.273 +/-  0.811   x0.86 of LapLU  p 0.232   Holm 1.000      flipped 0
+    TsLU_7/4                   n=10    4.514 +/-  0.681   x0.90 of LapLU  p 0.375   Holm 1.000      flipped 0
+    TsLU_learn                 n=10    4.627 +/-  1.513   x0.93 of LapLU  p 0.002   Holm 0.094      flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10    2.059 +/-  0.488   x0.41 of LapLU  p 0.002   Holm 0.094      flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    1.962 +/-  0.284   x0.39 of LapLU  p 0.002   Holm 0.094      flipped 0
+    ReLU                       n=10    5.550 +/-  2.499   x1.11 of LapLU  p 0.625   Holm 1.000      flipped 0
+    GELU                       n=10    5.464 +/-  1.459   x1.09 of LapLU  p 0.131   Holm 1.000      flipped 0
+    ELU                        n=10    2.031 +/-  0.105   x0.41 of LapLU  p 0.002   Holm 0.094      flipped 0
+  roundedbox, sdf_mae
+    TsLU_2/3                   n=10   11.499 +/-  1.661   x1.01 of LapLU  p 0.922   Holm 1.000      flipped 0
+    TsLU_3/4                   n=10   11.475 +/-  2.841   x1.00 of LapLU  p 0.770   Holm 1.000      flipped 0
+    TsLU_7/8                   n=10   11.848 +/-  2.630   x1.04 of LapLU  p 1.000   Holm 1.000      flipped 0
+    TsLU_1 (LapLU)             n=10   11.439 +/-  2.736   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10   12.361 +/-  2.394   x1.08 of LapLU  p 0.492   Holm 1.000      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10   12.562 +/-  2.339   x1.10 of LapLU  p 0.275   Holm 1.000      flipped 0
+    TsLU_7/4                   n=10   13.915 +/-  1.082   x1.22 of LapLU  p 0.027   Holm 0.738      flipped 0
+    TsLU_learn                 n=10   11.338 +/-  3.064   x0.99 of LapLU  p 0.375   Holm 1.000      flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10    7.091 +/-  2.050   x0.62 of LapLU  p 0.002   Holm 0.094      flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    8.540 +/-  2.348   x0.75 of LapLU  p 0.027   Holm 0.738      flipped 0
+    ReLU                       n=10   28.888 +/-  5.996   x2.53 of LapLU  p 0.002   Holm 0.094      flipped 0
+    GELU                       n=10   11.247 +/-  2.597   x0.98 of LapLU  p 1.000   Holm 1.000      flipped 0
+    ELU                        n=10   14.048 +/-  1.124   x1.23 of LapLU  p 0.002   Holm 0.094      flipped 0
+  roundedbox, eikonal_res
+    TsLU_2/3                   n=10   39.731 +/-  3.496   x1.15 of LapLU  p 0.020   Holm 0.547      flipped 0
+    TsLU_3/4                   n=10   36.493 +/-  4.926   x1.06 of LapLU  p 0.160   Holm 1.000      flipped 0
+    TsLU_7/8                   n=10   36.101 +/-  6.189   x1.05 of LapLU  p 0.105   Holm 1.000      flipped 0
+    TsLU_1 (LapLU)             n=10   34.448 +/-  4.974   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10   35.900 +/-  5.197   x1.04 of LapLU  p 0.232   Holm 1.000      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10   35.920 +/-  4.979   x1.04 of LapLU  p 0.375   Holm 1.000      flipped 0
+    TsLU_7/4                   n=10   37.106 +/-  3.082   x1.08 of LapLU  p 0.105   Holm 1.000      flipped 0
+    TsLU_learn                 n=10   33.834 +/-  5.982   x0.98 of LapLU  p 0.193   Holm 1.000      flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10   23.814 +/-  4.655   x0.69 of LapLU  p 0.002   Holm 0.094      flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10   25.327 +/-  4.281   x0.74 of LapLU  p 0.002   Holm 0.094      flipped 0
+    ReLU                       n=10   86.833 +/- 26.510   x2.52 of LapLU  p 0.002   Holm 0.094      flipped 0
+    GELU                       n=10   40.705 +/-  5.073   x1.18 of LapLU  p 0.010   Holm 0.312      flipped 0
+    ELU                        n=10   34.295 +/-  1.419   x1.00 of LapLU  p 1.000   Holm 1.000      flipped 0
+  figure written: figures/fig_eikonal_circle_vs_q.png
+  figure written: figures/fig_eikonal_roundedbox_vs_q.png
+  (q, s) contrasts on the Eikonal task (ratio second/first, Wilcoxon, Holm across these 16 tests):
+    circle     sdf_mae      s = 1/2 vs 1 at q = 1      n=10  ratio 1.620  p 0.002   Holm 0.031   *
+    circle     sdf_mae      s = 1/2 vs 1 at q = 3/2    n=10  ratio 1.569  p 0.002   Holm 0.031   *
+    circle     sdf_mae      q = 3/2 vs 1 at s = 1/2    n=10  ratio 0.887  p 0.084   Holm 0.672   
+    circle     sdf_mae      q = 3/2 vs 1 at s = 1      n=10  ratio 0.915  p 0.232   Holm 1.000   
+    circle     eikonal_res  s = 1/2 vs 1 at q = 1      n=10  ratio 2.425  p 0.002   Holm 0.031   *
+    circle     eikonal_res  s = 1/2 vs 1 at q = 3/2    n=10  ratio 2.177  p 0.002   Holm 0.031   *
+    circle     eikonal_res  q = 3/2 vs 1 at s = 1/2    n=10  ratio 1.049  p 0.770   Holm 1.000   
+    circle     eikonal_res  q = 3/2 vs 1 at s = 1      n=10  ratio 1.169  p 0.232   Holm 1.000   
+    roundedbox sdf_mae      s = 1/2 vs 1 at q = 1      n=10  ratio 1.613  p 0.002   Holm 0.031   *
+    roundedbox sdf_mae      s = 1/2 vs 1 at q = 3/2    n=10  ratio 1.471  p 0.010   Holm 0.088   
+    roundedbox sdf_mae      q = 3/2 vs 1 at s = 1/2    n=10  ratio 0.830  p 0.131   Holm 0.916   
+    roundedbox sdf_mae      q = 3/2 vs 1 at s = 1      n=10  ratio 0.911  p 0.275   Holm 1.000   
+    roundedbox eikonal_res  s = 1/2 vs 1 at q = 1      n=10  ratio 1.447  p 0.002   Holm 0.031   *
+    roundedbox eikonal_res  s = 1/2 vs 1 at q = 3/2    n=10  ratio 1.418  p 0.002   Holm 0.031   *
+    roundedbox eikonal_res  q = 3/2 vs 1 at s = 1/2    n=10  ratio 0.940  p 0.232   Holm 1.000   
+    roundedbox eikonal_res  q = 3/2 vs 1 at s = 1      n=10  ratio 0.959  p 0.375   Holm 1.000   
+====================================================================================================
+TABLE 6: compact CNN  (q, s) grid: cell means (%) and main effects (paired t, Holm within the table)
+  cifar10 cell means:
+    s      0.5    1.0    2.0
+    q                       
+    1.0  90.43  90.68  91.01
+    1.5  90.75  90.88  90.99
+  cifar100 cell means:
+    s      0.5    1.0    2.0
+    q                       
+    1.0  64.85  65.00  65.44
+    1.5  65.28  65.34  65.94
+    cifar10   q: 3/2 - 1 at s = 0.5                          n= 5  delta +0.32 pp  p 0.112   Holm 1.000   
+    cifar10   q: 3/2 - 1 at s = 1                            n= 5  delta +0.21 pp  p 0.060   Holm 0.895   
+    cifar10   q: 3/2 - 1 at s = 2                            n= 5  delta -0.02 pp  p 0.888   Holm 1.000   
+    cifar10   s: 0.5 - 1 at q = 1                            n= 5  delta -0.25 pp  p 0.091   Holm 0.941   
+    cifar10   s: 2 - 1 at q = 1                              n= 5  delta +0.33 pp  p 0.078   Holm 0.941   
+    cifar10   s: 0.5 - 1 at q = 3/2                          n= 5  delta -0.13 pp  p 0.118   Holm 1.000   
+    cifar10   s: 2 - 1 at q = 3/2                            n= 5  delta +0.11 pp  p 0.280   Holm 1.000   
+    cifar10   main effect of q (3/2 - 1, averaged over s)    n= 5  delta +0.17 pp  p 0.055   Holm 0.885   
+    cifar10   main effect of s (0.5 - 1, averaged over q)    n= 5  delta -0.19 pp  p 0.072   Holm 0.941   
+    cifar10   main effect of s (2 - 1, averaged over q)      n= 5  delta +0.22 pp  p 0.063   Holm 0.895   
+    cifar100  q: 3/2 - 1 at s = 0.5                          n= 5  delta +0.43 pp  p 0.074   Holm 0.941   
+    cifar100  q: 3/2 - 1 at s = 1                            n= 5  delta +0.33 pp  p 0.142   Holm 1.000   
+    cifar100  q: 3/2 - 1 at s = 2                            n= 5  delta +0.50 pp  p 0.027   Holm 0.465   
+    cifar100  s: 0.5 - 1 at q = 1                            n= 5  delta -0.15 pp  p 0.551   Holm 1.000   
+    cifar100  s: 2 - 1 at q = 1                              n= 5  delta +0.44 pp  p 0.118   Holm 1.000   
+    cifar100  s: 0.5 - 1 at q = 3/2                          n= 5  delta -0.05 pp  p 0.569   Holm 1.000   
+    cifar100  s: 2 - 1 at q = 3/2                            n= 5  delta +0.60 pp  p 0.001   Holm 0.023   *
+    cifar100  main effect of q (3/2 - 1, averaged over s)    n= 5  delta +0.42 pp  p 0.020   Holm 0.369   
+    cifar100  main effect of s (0.5 - 1, averaged over q)    n= 5  delta -0.10 pp  p 0.459   Holm 1.000   
+    cifar100  main effect of s (2 - 1, averaged over q)      n= 5  delta +0.52 pp  p 0.004   Holm 0.082   
+====================================================================================================
+TABLE 7: compact CNN  learnable q: final q per layer (median over seeds) and final_acc against LapLU and the best fixed q
+  final q per layer (median over seeds):
+    layer         1      2      3      4      5      6      7
+    dataset                                                  
+    cifar10   0.553  0.568  0.615  0.720  0.550  0.571  1.161
+    cifar100  0.550  0.570  0.655  0.757  0.635  0.610  1.442
+  range over layers: 0.542 - 1.477; fraction of layers with q < 1: 86%
+  figure written: figures/fig_q_trajectory_compact_cifar100.png
+  figure written: figures/fig_q_trajectory_compact_cifar10.png
+    cifar100   learnable 64.89 vs LapLU (q = 1)                65  (n=5, delta -0.112, ratio 1.002, p 0.562, Holm 0.562) 
+    cifar100   learnable 64.89 vs best fixed q (TsLU_7/4)      65.72  (n=5, delta -0.826, ratio 1.013, p 0.022, Holm 0.067) 
+    cifar10    learnable 90.52 vs LapLU (q = 1)                90.68  (n=5, delta -0.16, ratio 1.002, p 0.230, Holm 0.460) 
+    cifar10    learnable 90.52 vs best fixed q (TsLU_5/4)      91.01  (n=5, delta -0.494, ratio 1.005, p 0.003, Holm 0.014) *
+====================================================================================================
+TABLE 7: ResNet-18  learnable q: final q per layer (median over seeds) and final_acc against LapLU and the best fixed q
+  final q per layer (median over seeds):
+    layer        1      2      3      4      5      6      7      8      9      10    11    12     13     14     15     16     17
+    dataset                                                                                                                      
+    cifar100  0.585  0.552  0.532  0.526  0.517  0.534  0.525  0.526  0.515  0.509  0.51  0.51  0.508  0.506  0.503  0.503  0.511
+  range over layers: 0.503 - 0.590; fraction of layers with q < 1: 100%
+  figure written: figures/fig_q_trajectory_resnet18_cifar100.png
+    cifar100   learnable 76.24 vs LapLU (q = 1)                76.45  (n=5, delta -0.202, ratio 1.003, p 0.480, Holm 0.960) 
+    cifar100   learnable 76.24 vs best fixed q (TsLU_1 (LapLU)) 76.45  (n=5, delta -0.202, ratio 1.003, p 0.480, Holm 0.960) 
+====================================================================================================
+TABLE 7: Eikonal  learnable q: final q per layer (median over seeds) and sdf_mae against LapLU and the best fixed q
+  final q per layer (median over seeds): 0.972 1.048 1.158
+    circle     learnable 0.001183 vs LapLU (q = 1)                0.001336  (n=10, delta -0.000153, ratio 1.129, p 0.002, Holm 0.008) *
+    circle     learnable 0.001183 vs best fixed q (TsLU_5/4)      0.001233  (n=10, delta -4.93e-05, ratio 1.042, p 0.275, Holm 0.826) 
+    roundedbox learnable 0.01134 vs LapLU (q = 1)                0.01144  (n=10, delta -0.000101, ratio 1.009, p 0.375, Holm 0.826) 
+    roundedbox learnable 0.01134 vs best fixed q (TsLU_1 (LapLU)) 0.01144  (n=10, delta -0.000101, ratio 1.009, p 0.375, Holm 0.826) 
+====================================================================================================
+SECTION 4.5: compact CNN  exact dead-zone / identity-zone fractions per layer (%, mean over seeds), compact-support members
+                               frac_dead  frac_identity  frac_negative  frac_grad_tiny
+    dataset  activation layer                                                         
+    cifar10  tslu_2d3   1           0.24           1.33          33.93            0.24
+                        2           1.14           0.19          52.15            1.14
+                        3           0.95           0.07          50.73            0.95
+                        4           0.61           0.04          70.56            0.61
+                        5           1.37           0.05          70.68            1.38
+                        6           0.53           0.01          84.02            0.54
+                        7          51.73           8.71          79.47           51.76
+             tslu_3d4   1           0.05           0.43          36.14            0.05
+                        2           0.36           0.04          52.00            0.38
+                        3           0.23           0.01          50.87            0.24
+                        4           0.09           0.00          71.01            0.10
+                        5           0.25           0.01          70.76            0.27
+                        6           0.05           0.00          83.74            0.06
+                        7          39.79           6.57          78.94           40.15
+             tslu_7d8   1           0.00           0.01          35.47            0.00
+                        2           0.01           0.00          51.47            0.02
+                        3           0.00           0.00          51.15            0.00
+                        4           0.00           0.00          71.80            0.00
+                        5           0.00           0.00          70.47            0.00
+                        6           0.00           0.00          83.12            0.00
+                        7           9.01           1.52          78.00           13.49
+             tslu_learn 1           0.79           3.10          34.40            0.79
+                        2           2.22           0.62          50.99            2.22
+                        3           1.63           0.17          49.41            1.63
+                        4           0.18           0.01          70.57            0.19
+                        5           5.06           0.29          70.16            5.06
+                        6           2.46           0.04          83.05            2.46
+    cifar100 tslu_2d3   1           0.25           1.67          34.77            0.25
+                        2           1.01           0.38          44.50            1.02
+                        3           0.81           0.07          46.02            0.81
+                        4           0.57           0.11          64.80            0.57
+                        5           1.22           0.05          65.64            1.23
+                        6           0.63           0.00          84.27            0.63
+                        7          36.27           5.54          74.97           36.30
+             tslu_3d4   1           0.06           0.57          34.46            0.06
+                        2           0.36           0.08          45.19            0.37
+                        3           0.23           0.01          45.69            0.24
+                        4           0.10           0.01          64.63            0.11
+                        5           0.22           0.01          65.78            0.23
+                        6           0.06           0.00          84.35            0.06
+                        7          22.80           2.99          74.59           23.14
+             tslu_7d8   1           0.00           0.01          33.47            0.00
+                        2           0.01           0.00          43.18            0.01
+                        3           0.00           0.00          46.20            0.01
+                        4           0.00           0.00          65.37            0.00
+                        5           0.00           0.00          65.77            0.00
+                        6           0.00           0.00          84.26            0.00
+                        7           2.34           0.16          74.12            4.37
+             tslu_learn 1           0.80           3.94          31.52            0.80
+                        2           1.87           1.02          42.30            1.87
+                        3           0.91           0.10          45.60            0.91
+                        4           0.06           0.01          63.96            0.07
+                        5           1.84           0.10          65.03            1.84
+                        6           2.12           0.02          82.20            2.12
+  figure written: figures/fig_deadzone_compact_cifar100.png
+  figure written: figures/fig_deadzone_compact_cifar10.png
+====================================================================================================
+SECTION 4.5: ResNet-18  exact dead-zone / identity-zone fractions per layer (%, mean over seeds), compact-support members
+                               frac_dead  frac_identity  frac_negative  frac_grad_tiny
+    dataset  activation layer                                                         
+    cifar100 tslu_2d3   1           0.00           0.00          43.24            0.00
+                        2           0.01           0.00          55.66            0.01
+                        3           0.01           0.03          41.36            0.01
+                        4           0.03           0.00          75.19            0.03
+                        5           0.02           0.05          43.45            0.02
+                        6           0.00           0.00          57.84            0.00
+                        7           0.00           0.00          54.44            0.00
+                        8           0.00           0.00          60.35            0.00
+                        9           0.00           0.01          59.45            0.00
+                        10          0.00           0.00          68.14            0.00
+                        11          0.00           0.00          72.15            0.00
+                        12          0.00           0.00          70.36            0.00
+                        13          0.00           0.00          78.06            0.00
+                        14          0.00           0.00          67.36            0.00
+                        15          0.01           0.01          73.11            0.01
+                        16          0.00           0.00          80.53            0.00
+                        17          0.01           0.79          49.69            0.01
+             tslu_learn 1           0.01           0.01          42.51            0.01
+                        2           0.02           0.00          55.14            0.02
+                        3           0.07           0.21          39.67            0.07
+                        4           0.17           0.00          73.30            0.17
+                        5           0.22           0.40          44.13            0.22
+                        6           0.00           0.00          55.84            0.00
+                        7           0.03           0.02          53.32            0.03
+                        8           0.00           0.00          63.34            0.00
+                        9           0.00           0.09          58.05            0.00
+                        10          0.00           0.00          68.66            0.01
+                        11          0.03           0.01          69.58            0.03
+                        12          0.02           0.00          72.17            0.02
+                        13          0.00           0.02          75.30            0.00
+                        14          0.01           0.00          66.53            0.01
+                        15          0.23           0.03          78.46            0.23
+                        16          0.05           0.00          85.35            0.05
+                        17          0.18           2.16          49.24            0.18
+  figure written: figures/fig_deadzone_resnet18_cifar100.png
+====================================================================================================
+TABLE 8  forward + backward time per element (ns) and ratio to ReLU (cuda); eager PyTorch and, when measured, torch.compile
+    ReLU                       eager: fwd  0.054 ns (x1.00)   fwd+bwd  0.140 ns (x1.00)
+    GELU                       eager: fwd  0.048 ns (x0.88)   fwd+bwd  0.139 ns (x1.00)
+    ELU                        eager: fwd  0.048 ns (x0.88)   fwd+bwd  0.139 ns (x1.00)
+    TsLU_2/3                   eager: fwd  0.470 ns (x8.65)   fwd+bwd  1.326 ns (x9.49)
+    TsLU_1 (LapLU)             eager: fwd  0.374 ns (x6.87)   fwd+bwd  1.068 ns (x7.65)
+    TsLU_3/2 (pSigLU_2,2)      eager: fwd  0.422 ns (x7.76)   fwd+bwd  1.212 ns (x8.67)
+    TsLU_7/4                   eager: fwd  0.422 ns (x7.76)   fwd+bwd  1.211 ns (x8.67)
+    TsLU_3/2,s=0.5 (pSigLU_2)  eager: fwd  0.469 ns (x8.63)   fwd+bwd  1.308 ns (x9.37)
+    TsLU_learn                 eager: fwd  1.556 ns (x28.63)   fwd+bwd  4.426 ns (x31.68)

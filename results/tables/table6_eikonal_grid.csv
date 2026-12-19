@@ -1,0 +1,17 @@
+shape,metric,contrast,n,ratio_b_over_a,p,p_holm,sig
+circle,sdf_mae,s = 1/2 vs 1 at q = 1,10,1.6203893710149178,0.001953125,0.03125,*
+circle,sdf_mae,s = 1/2 vs 1 at q = 3/2,10,1.5694394606673079,0.001953125,0.03125,*
+circle,sdf_mae,q = 3/2 vs 1 at s = 1/2,10,0.8865401147367094,0.083984375,0.671875,
+circle,sdf_mae,q = 3/2 vs 1 at s = 1,10,0.9153205427158743,0.232421875,1.0,
+circle,eikonal_res,s = 1/2 vs 1 at q = 1,10,2.425467526039731,0.001953125,0.03125,*
+circle,eikonal_res,s = 1/2 vs 1 at q = 3/2,10,2.177204754695251,0.001953125,0.03125,*
+circle,eikonal_res,q = 3/2 vs 1 at s = 1/2,10,1.0492674138534024,0.76953125,1.0,
+circle,eikonal_res,q = 3/2 vs 1 at s = 1,10,1.1689135038607537,0.232421875,1.0,
+roundedbox,sdf_mae,s = 1/2 vs 1 at q = 1,10,1.6132079061281484,0.001953125,0.03125,*
+roundedbox,sdf_mae,s = 1/2 vs 1 at q = 3/2,10,1.4710102882874259,0.009765625,0.087890625,
+roundedbox,sdf_mae,q = 3/2 vs 1 at s = 1/2,10,0.8303254285312348,0.130859375,0.916015625,
+roundedbox,sdf_mae,q = 3/2 vs 1 at s = 1,10,0.9105901954807428,0.275390625,1.0,
+roundedbox,eikonal_res,s = 1/2 vs 1 at q = 1,10,1.44650370584977,0.001953125,0.03125,*
+roundedbox,eikonal_res,s = 1/2 vs 1 at q = 3/2,10,1.4182374647751261,0.001953125,0.03125,*
+roundedbox,eikonal_res,q = 3/2 vs 1 at s = 1/2,10,0.9402673050217621,0.232421875,1.0,
+roundedbox,eikonal_res,q = 3/2 vs 1 at s = 1,10,0.9590073418480811,0.375,1.0,
