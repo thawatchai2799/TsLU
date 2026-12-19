@@ -206,6 +206,8 @@ def figure8():
             col, mk = palette.get(act, (extra[i % len(extra)], "v"))
             ax.plot(s.index, s.values, marker=mk, ms=3, lw=1.0, label=member_label(act), color=col)
         ax.set_xlabel("layer"); ax.set_ylabel("pre-activations in the\nexact dead zone (%)")
+        from matplotlib.ticker import MaxNLocator
+        ax.xaxis.set_major_locator(MaxNLocator(integer=True))
         ax.set_title("%s, CIFAR-100" % NET[net])
         ax.set_ylim(0, 1.3 * g.max())
         ax.legend(frameon=False, fontsize=6.5, loc="upper left", ncol=1 if len(acts) > 2 else 2)
