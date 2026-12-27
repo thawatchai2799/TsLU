@@ -22,7 +22,7 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path
 os.makedirs(OUT, exist_ok=True)
 plt.rcParams.update({"font.family": "serif", "font.size": 9, "figure.dpi": 150, "savefig.dpi": 600, "pdf.fonttype": 42,
                      "axes.spines.top": False, "axes.spines.right": False})
-PAL = {2 / 3: "#1D9E75", 1.0: "#534AB7", 1.5: "#BA7517", 1.75: "#C0392B"}
+PAL = {2 / 3: "#1D9E75", 1.0: "#534AB7", 1.5: "#8A4B08", 1.75: "#C0392B"}
 GREY = "#777777"
 
 
@@ -78,14 +78,14 @@ qc = qs[qs < 1]; edge = 1 / (1 - qc)
 fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.1))
 ax = axes[0]
 ax.plot(qs, -xstar, color="#534AB7", lw=1.1, label="|x*| = 1/(2 - q)  (minimiser)")
-ax.plot(qs, inflect, color="#BA7517", lw=1.1, label="inflection point 2/(2 - q)")
+ax.plot(qs, inflect, color="#8A4B08", lw=1.1, label="inflection point 2/(2 - q)")
 ax.plot(qc, edge, color="#1D9E75", lw=1.1, label="support edge 1/(1 - q)  (q < 1)")
 ax.set_ylim(0, 8); ax.set_xlabel("q"); ax.set_ylabel("length (units of s)"); ax.set_title("(a) positions", fontsize=9)
 ax.axvline(1, color=GREY, lw=0.5, ls=":"); ax.axvline(0.5, color=GREY, lw=0.5, ls=":")
 ax.legend(fontsize=6.5, frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.28), ncol=1)
 ax = axes[1]
 ax.plot(qs, depth, color="#534AB7", lw=1.1, label="depth  (1/2)(2 - q)^((2 - q)/(q - 1))")
-ax.plot(qs, Lq - 1, color="#BA7517", lw=1.1, label="L_q - 1  (Lipschitz constant minus 1)")
+ax.plot(qs, Lq - 1, color="#8A4B08", lw=1.1, label="$K_q$ - 1  (Lipschitz constant minus 1)")
 ax.plot(qs, 3 * qs / 10, color="#1D9E75", lw=1.1, label="|f''' jump| / 10 = 0.3 q")
 ax.set_xlabel("q"); ax.set_title("(b) values", fontsize=9); ax.set_ylim(0, 0.65)
 ax.axvline(1, color=GREY, lw=0.5, ls=":"); ax.axvline(0.5, color=GREY, lw=0.5, ls=":")

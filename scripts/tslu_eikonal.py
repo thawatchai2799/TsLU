@@ -1,5 +1,5 @@
 """
-tslu_eikonal.py -- TsLU on the Eikonal equation (signed-distance PINN), unit circle and rounded box
+tslu_eikonal.py -- TsLU on the Eikonal equation (signed-distance PINN), unit circle, rounded box and L-shape
 
 ============================================================================
   Same formulation, model and loop as the Eikonal experiment of the pSigLU protocol:
@@ -15,6 +15,8 @@ tslu_eikonal.py -- TsLU on the Eikonal equation (signed-distance PINN), unit cir
       q-sweep tslu_2d3 tslu_3d4 tslu_7d8 tslu_1 tslu_5d4 tslu_3d2 tslu_7d4, references relu gelu elu,
       the two s = 1/2 points of the (q, s) grid tslu_1_s0.5 tslu_3d2_s0.5 (= LapLU_1/2, pSigLU_2),
       and tslu_learn.   2 shapes x 13 activations x 10 seeds = 260 runs (about 50 s each on the RTX 4050).
+  A third shape, lshape (an L-shaped polygon with one concave corner, exact polygon signed distance),
+  is available with --shapes lshape; it is not in the default list.
 
   Outputs in --outdir (default ./results_eikonal):
       checkpoint.jsonl, raw_results.csv (shape, activation, seed, sdf_mae, sdf_mae_signfree, flipped,
@@ -56,8 +58,59 @@ def sdf_roundedbox(p, half=(0.9, 0.6), r=0.2):
     return outside + inside - r
 
 
+# L-shape: a square of side 2.4 centred at the origin with its upper-right quadrant removed,
+# vertices counter-clockwise; one concave (re-entrant) corner at the origin.
+LSHAPE = [(-1.2, -1.2), (1.2, -1.2), (1.2, 0.0), (0.0, 0.0), (0.0, 1.2), (-1.2, 1.2)]
+
+
+def _polygon_tensors(p):
+    v = torch.tensor(LSHAPE, device=p.device, dtype=p.dtype)
+    a = v; b = torch.roll(v, -1, dims=0)                       # edges a_i -> b_i
+    return a, b
+
+
+def polygon_nearest(p):
+    """For points p (n, 2): (unsigned distance to the L-shape boundary, inside mask, index of the nearest edge)."""
+    a, b = _polygon_tensors(p)
+    e = b - a                                                   # (m, 2)
+    w = p.unsqueeze(1) - a.unsqueeze(0)                         # (n, m, 2)
+    t = ((w * e.unsqueeze(0)).sum(-1) / (e * e).sum(-1).unsqueeze(0)).clamp(0.0, 1.0)
+    proj = a.unsqueeze(0) + t.unsqueeze(-1) * e.unsqueeze(0)   # (n, m, 2)
+    d2 = ((p.unsqueeze(1) - proj) ** 2).sum(-1)                 # (n, m)
+    dmin, imin = d2.min(dim=1)
+    # inside test by the even-odd rule (ray to +x); the boundary itself has measure zero
+    px, py = p[:, 0:1], p[:, 1:2]
+    ax, ay, bx, by = a[:, 0].unsqueeze(0), a[:, 1].unsqueeze(0), b[:, 0].unsqueeze(0), b[:, 1].unsqueeze(0)
+    cond = (ay > py) != (by > py)
+    xint = ax + (py - ay) * (bx - ax) / (by - ay + 1e-30)
+    crossings = (cond & (px < xint)).sum(dim=1)
+    inside = (crossings % 2) == 1
+    return dmin.clamp(min=0.0).sqrt(), inside, imin
+
+
+def sdf_lshape(p):
+    d, inside, _ = polygon_nearest(p)
+    return torch.where(inside, -d, d)
+
+
+def lshape_normals(p):
+    """Outward unit normal of the nearest edge (counter-clockwise polygon: normal = (dy, -dx) / |e|)."""
+    a, b = _polygon_tensors(p)
+    e = b - a
+    n = torch.stack([e[:, 1], -e[:, 0]], dim=-1)
+    n = n / n.norm(dim=-1, keepdim=True)
+    _, _, imin = polygon_nearest(p)
+    return n[imin]
+
+
 def exact_sdf(shape, p):
-    return sdf_circle(p) if shape == "circle" else sdf_roundedbox(p)
+    if shape == "circle":
+        return sdf_circle(p)
+    if shape == "roundedbox":
+        return sdf_roundedbox(p)
+    if shape == "lshape":
+        return sdf_lshape(p)
+    raise ValueError(shape)
 
 
 def sample_surface(shape, n, device, generator):
@@ -73,10 +126,20 @@ def sample_surface(shape, n, device, generator):
             with torch.no_grad():
                 p = p - d.unsqueeze(-1) * g / (g.norm(dim=-1, keepdim=True) + 1e-12)
         return p.detach()
+    if shape == "lshape":                         # uniform on the perimeter, proportional to edge length
+        a, b = _polygon_tensors(torch.zeros(1, 2, device=device))
+        e = b - a; L = e.norm(dim=-1); cum = torch.cumsum(L, 0)
+        u = torch.rand(n, device=device, generator=generator) * cum[-1]
+        i = torch.searchsorted(cum, u).clamp(max=len(L) - 1)
+        start = cum[i] - L[i]
+        frac = ((u - start) / L[i]).unsqueeze(-1)
+        return (a[i] + frac * e[i]).detach()
     raise ValueError(shape)
 
 
 def surface_normal(shape, p):
+    if shape == "lshape":                         # the gradient of a polygon distance is undefined on the boundary itself
+        return lshape_normals(p.detach()).detach()
     p = p.detach().requires_grad_(True)
     n = torch.autograd.grad(exact_sdf(shape, p).sum(), p)[0]
     return (n / (n.norm(dim=-1, keepdim=True) + 1e-12)).detach()
@@ -190,7 +253,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--preset", default="paper", choices=sorted(PRESETS.keys()))
     ap.add_argument("--activations", nargs="+", default=None, help="overrides --preset")
-    ap.add_argument("--shapes", nargs="+", default=["circle", "roundedbox"])
+    ap.add_argument("--shapes", nargs="+", default=["circle", "roundedbox"], choices=["circle", "roundedbox", "lshape"])
     ap.add_argument("--seeds", type=int, default=10)
     ap.add_argument("--seed-start", type=int, default=0)
     ap.add_argument("--steps", type=int, default=5000)

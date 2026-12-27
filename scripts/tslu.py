@@ -13,12 +13,14 @@ tslu.py -- the Tsallis linear unit (TsLU) and the helpers shared by every script
       q = 1 - 1/m        piecewise polynomial of degree m + 1, equal to ReLU for |x| >= m s
                          e.g. q = 2/3: cubic spline gate, exactly ReLU for |x| >= 3 s
   Smoothness (Theorem 1 of the manuscript): C^2 on the whole line exactly for 1/2 < q < 2.
-  Learnable q: q = q_min + (q_max - q_min) * sigmoid(theta), default (1/2, 2), one theta per module.
+  Learnable q: q = q_min + (q_max - q_min) * sigmoid(theta), default (1/2, 2), one theta per module;
+               tslu_learnw uses the wider window (0.3, 2), which reaches below the C^2 threshold.
 
   Activation names accepted by every script (make_activation):
       tslu_<q>            q as a fraction "2d3" (= 2/3) or a decimal "0.4";  s = 1
       tslu_<q>_s<s>       with dilation s, e.g. tslu_3d2_s0.5 (= pSigLU_2), tslu_1_s2
       tslu_learn          learnable q (init q = 1), s = 1;  tslu_learn_s0.5 etc.
+      tslu_learnw         learnable q with the wide window 0.3 < q < 2 (init q = 1)
       laplu, laplub05     aliases of tslu_1, tslu_1_s0.5
       psiglu, psiglus2    aliases of tslu_3d2_s0.5 (pSigLU_2) and tslu_3d2 (pSigLU_{2,2})
       relu, gelu, elu, swish (= silu)
@@ -150,7 +152,8 @@ _ALIASES = {
     "psiglu": "tslu_3d2_s0.5", "psiglup2": "tslu_3d2_s0.5", "psiglus2": "tslu_3d2",
     "silu": "swish",
 }
-_TSLU_RE = re.compile(r"^tslu_(learn|\d+(?:d\d+)?|\d*\.\d+)(?:_s(\d*\.?\d+))?$")
+_TSLU_RE = re.compile(r"^tslu_(learnw|learn|\d+(?:d\d+)?|\d*\.\d+)(?:_s(\d*\.?\d+))?$")
+WIDE_Q_MIN = 0.3   # lower limit of the wide learnable window (tslu_learnw); the default window starts at 1/2
 
 
 def _parse_q(token):
@@ -172,14 +175,22 @@ def parse_name(name):
                          "laplu, laplub05, psiglu, psiglus2, relu, gelu, elu, swish)" % name)
     qtok, stok = m.group(1), m.group(2)
     s = float(stok) if stok else 1.0
-    if qtok == "learn":
+    if qtok in ("learn", "learnw"):
         return ("tslu", 1.0, s, True)
     return ("tslu", _parse_q(qtok), s, False)
+
+
+def is_wide_learnable(name):
+    """True for tslu_learnw[_s<s>] (learnable q on the wide window WIDE_Q_MIN < q < 2)."""
+    name = name.lower().strip()
+    return name.startswith("tslu_learnw")
 
 
 def make_activation(name):
     kind, q, s, learnable = parse_name(name)
     if kind == "tslu":
+        if learnable and is_wide_learnable(name):
+            return TsLU(q=q, s=s, learnable=True, q_min=WIDE_Q_MIN, q_max=2.0)
         return TsLU(q=q, s=s, learnable=learnable)
     if kind == "relu":
         return nn.ReLU()
@@ -208,7 +219,7 @@ def pretty_name(name):
     if kind != "tslu":
         return {"relu": "ReLU", "gelu": "GELU", "elu": "ELU", "swish": "Swish"}[kind]
     if learnable:
-        return "TsLU_learn" + ("" if s == 1.0 else ",s=%g" % s)
+        return ("TsLU_learn(wide)" if is_wide_learnable(name) else "TsLU_learn") + ("" if s == 1.0 else ",s=%g" % s)
     base = "TsLU_%s" % q_label(q)
     if s != 1.0:
         base += ",s=%g" % s
@@ -351,6 +362,18 @@ def _selfcheck():
     assert parse_name("tslu_7d8") == ("tslu", 0.875, 1.0, False)
     assert parse_name("tslu_3d2_s0.5") == ("tslu", 1.5, 0.5, False)
     assert parse_name("tslu_learn_s2") == ("tslu", 1.0, 2.0, True)
+    assert parse_name("tslu_learnw") == ("tslu", 1.0, 1.0, True) and is_wide_learnable("tslu_learnw") and not is_wide_learnable("tslu_learn")
+    mw = make_activation("tslu_learnw")
+    assert abs(mw.q_value() - 1.0) < 1e-6 and mw.q_min == WIDE_Q_MIN and mw.q_max == 2.0
+    # (viii) the wide window: finite forward and gradients (in x and in theta) at a q below 1/2
+    with torch.no_grad():
+        mw.theta.fill_(math.log(0.1 / 0.9))          # q = 0.3 + 1.7 * 0.1 = 0.47 < 1/2
+    assert abs(mw.q_value() - 0.47) < 1e-6
+    xx = torch.linspace(-8, 8, 3201, requires_grad=True)
+    y = mw(xx); g1 = torch.autograd.grad(y.sum(), xx, create_graph=True)[0]
+    gth = torch.autograd.grad(g1.sum(), mw.theta)[0]
+    assert torch.isfinite(y).all() and torch.isfinite(g1).all() and torch.isfinite(gth).all()
+    assert (y[xx <= -mw.dead_zone_threshold() - 1e-3] == 0).all()
     assert pretty_name("tslu_3d2") == "TsLU_3/2 (pSigLU_2,2)" and pretty_name("laplub05") == "TsLU_1,s=0.5 (LapLU_1/2)"
     # (vii) dead-zone bookkeeping
     m = make_activation("tslu_2d3")

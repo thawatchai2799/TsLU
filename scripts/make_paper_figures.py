@@ -1,219 +1,133 @@
-#!/usr/bin/env python
-# -*- coding: utf-8 -*-
-"""
-============================================================================
- make_paper_figures.py -- the multi-panel result figures of the manuscript (Figures 4-8)
-----------------------------------------------------------------------------
-  usage:  python make_paper_figures.py [results_dir]        (default: ../results)
+"""Result figures (Figures 4-8 of the manuscript) from the tables and histories written by stats_tslu.py.
 
-  Reads the raw per-seed files written by run_all.py and writes
-      results/figures/paper/fig4_classification.{png,pdf}
-      results/figures/paper/fig5_sobolev.{png,pdf}
-      results/figures/paper/fig6_eikonal.{png,pdf}
-      results/figures/paper/fig7_learnable_q.{png,pdf}
-      results/figures/paper/fig8_deadzone.{png,pdf}
-  Error bars are one standard deviation across seeds (the same quantity as the +/- of the tables).
-  Each figure has a single legend below the panels, so that no legend covers a curve.
-  ASCII-only source.
-============================================================================
+Usage:  python make_paper_figures.py [results_dir]      (default ../results; output in <results_dir>/figures/paper/)
 """
 import os, sys
-import numpy as np
-import pandas as pd
+import numpy as np, pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from tslu import parse_name, q_label
-
-R = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results"))
-OUT = os.path.join(R, "figures", "paper")
-os.makedirs(OUT, exist_ok=True)
-
-plt.rcParams.update({"font.family": "serif", "font.size": 8, "axes.titlesize": 8.5, "axes.labelsize": 8,
-                     "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
-                     "figure.dpi": 300, "savefig.dpi": 300, "pdf.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False})
-COL = {"sweep": "#534AB7", "ref": "#1D9E75", "base": "#BA7517", "grey": "#777777"}
+RES = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results")
+TAB = os.path.join(RES, "tables"); OUT = os.path.join(RES, "figures", "paper"); os.makedirs(OUT, exist_ok=True)
+plt.rcParams.update({"font.family": "serif", "font.size": 8, "savefig.dpi": 600, "pdf.fonttype": 42,
+                     "axes.spines.top": False, "axes.spines.right": False})
+PUR, GRN, ORG, GREY = "#534AB7", "#1D9E75", "#8A4B08", "#777777"
 SWEEP = ["tslu_2d3", "tslu_3d4", "tslu_7d8", "tslu_1", "tslu_5d4", "tslu_3d2", "tslu_7d4"]
-BASE = [("relu", "ReLU", "--"), ("gelu", "GELU", "-."), ("elu", "ELU", ":")]
-DS = {"cifar10": "CIFAR-10", "cifar100": "CIFAR-100"}
-NET = {"compact": "compact network", "resnet18": "ResNet-18"}
+FINE = ["tslu_0.4", "tslu_0.45", "tslu_0.5", "tslu_0.52", "tslu_0.55", "tslu_0.58", "tslu_0.6", "tslu_0.65", "tslu_0.7"]
+QS = {"tslu_2d3": 2 / 3, "tslu_3d4": 0.75, "tslu_7d8": 0.875, "tslu_1": 1.0, "tslu_5d4": 1.25, "tslu_3d2": 1.5, "tslu_7d4": 1.75}
+QS.update({m: float(m.split("_")[1]) for m in FINE})
+REFS = [("relu", "ReLU", "--"), ("gelu", "GELU", "-."), ("elu", "ELU", ":"), ("swish", "SiLU", (0, (5, 1.5, 1, 1.5, 1, 1.5)))]
+LAB_SWEEP = "TsLU$_q$ (s = 1), mean $\\pm$ s.d."; LAB_FINE = "q = 0.4-0.7 around the C$^2$ threshold (Section IV-D)"
 
+def refline(ax, y, ls, lab): ax.axhline(y, color=ORG, lw=1.1, ls=ls, label=lab)
 
-def load(sub, name):
-    p = os.path.join(R, sub, name)
-    return pd.read_csv(p) if os.path.exists(p) else None
+def path(ax, df, col, err, members, open_markers=()):
+    d = df.set_index("activation")
+    qs = [QS[m] for m in members]; ys = [d.loc[m, col] for m in members]; es = [d.loc[m, err] for m in members]
+    ax.errorbar(qs, ys, yerr=es, color=PUR, lw=1.1, marker="o", ms=3.5, capsize=2, elinewidth=0.8, ls="-", label=LAB_SWEEP)
+    if "tslu_1" in members:
+        ax.plot([1.0], [d.loc["tslu_1", col]], marker="s", ms=6.5, color=GRN, ls="none", label="q = 1 (LapLU)", zorder=4)
+    if "tslu_3d2" in members:
+        ax.plot([1.5], [d.loc["tslu_3d2", col]], marker="D", ms=5.5, color=GRN, ls="none", label="q = 3/2 (pSigLU$_{2,2}$)", zorder=4)
+    om = [m for m in open_markers if m in d.index]
+    if om:
+        qs = [QS[m] for m in om]; ys = [d.loc[m, col] for m in om]; es = [d.loc[m, err] for m in om]
+        ax.errorbar(qs, ys, yerr=es, color=PUR, marker="o", ms=4, mfc="white", capsize=2, elinewidth=0.8, ls=":", lw=0.8, label=LAB_FINE)
 
+def legend_below(fig, axes, order, ncol=4):
+    h, l = {}, []
+    for ax in axes:
+        for hh, ll in zip(*ax.get_legend_handles_labels()):
+            if ll not in h: h[ll] = hh; l.append(ll)
+    l = [x for x in order if x in h]
+    fig.legend([h[x] for x in l], l, loc="lower center", ncol=ncol, frameon=False, fontsize=7, bbox_to_anchor=(0.5, -0.02),
+               handletextpad=0.5, columnspacing=1.4)
 
-def q_of(name):
-    kind, q, s, learn = parse_name(name)
-    return q if (kind == "tslu" and not learn and s == 1.0) else None
+# ------------------------------------------------------------------ Figure 4: accuracy vs q
+c = pd.read_csv(TAB + "/table2_compact.csv"); r = pd.read_csv(TAB + "/table3_resnet18.csv")
+fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.55))
+for ax, (df, title, members) in zip(axes, [(c[c.dataset == "cifar10"], "compact network, CIFAR-10 (5 seeds)", SWEEP),
+                                           (c[c.dataset == "cifar100"], "compact network, CIFAR-100 (10 seeds)", SWEEP),
+                                           (r, "ResNet-18, CIFAR-100 (5 seeds)", [m for m in SWEEP if m in set(r.activation)])]):
+    path(ax, df, "mean", "std", members)
+    d = df.set_index("activation")
+    for key, lab, ls in REFS:
+        if key in d.index: refline(ax, d.loc[key, "mean"], ls, lab)
+    ax.set_title(title, fontsize=8); ax.set_xlabel("q"); ax.set_ylabel("test accuracy (%)")
+    ax.axvline(1, color=GREY, lw=0.5, ls=":")
+    ax.set_xticks([0.75, 1.0, 1.25, 1.5, 1.75] if len(members) >= 5 else [0.8, 1.0, 1.2, 1.4])
+legend_below(fig, axes, [LAB_SWEEP, "q = 1 (LapLU)", "q = 3/2 (pSigLU$_{2,2}$)", "ReLU", "GELU", "ELU", "SiLU"])
+fig.tight_layout(rect=(0, 0.13, 1, 1), w_pad=1.2); fig.savefig(os.path.join(OUT, "fig4.png"), bbox_inches="tight"); plt.close(fig)
 
+# ------------------------------------------------------------------ Figure 5: Sobolev vs q
+s = pd.read_csv(TAB + "/table4_sobolev.csv")
+fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.75))
+for ax, task in zip(axes, ["sin1d", "gauss1d", "sincos2d"]):
+    df = s[s.task == task]
+    path(ax, df, "grad_mse", "grad_mse_std", SWEEP, open_markers=FINE)
+    d = df.set_index("activation")
+    for key, lab, ls in REFS:
+        if key in d.index: refline(ax, d.loc[key, "grad_mse"], ls, lab)
+    ax.set_yscale("log"); ax.set_title("Sobolev, " + task, fontsize=8); ax.set_xlabel("q"); ax.set_ylabel("gradient-matching MSE")
+    ax.axvline(0.5, color=GREY, lw=0.8, ls="--", label="C$^2$ threshold q = 1/2 (Theorem 1)"); ax.axvline(1, color=GREY, lw=0.5, ls=":")
+    ax.set_xlim(0.3, 1.85); ax.set_xticks([0.5, 0.75, 1.0, 1.25, 1.5, 1.75])
+    lo = df.grad_mse.min() / 6; hi = max(df.grad_mse.max(), d.loc["relu", "grad_mse"]) * 4
+    ax.set_ylim(lo, hi)
+legend_below(fig, axes, [LAB_SWEEP, LAB_FINE, "C$^2$ threshold q = 1/2 (Theorem 1)", "q = 1 (LapLU)", "q = 3/2 (pSigLU$_{2,2}$)", "ReLU", "GELU", "ELU"], ncol=3)
+fig.tight_layout(rect=(0, 0.2, 1, 1), w_pad=1.2); fig.savefig(os.path.join(OUT, "fig5.png"), bbox_inches="tight"); plt.close(fig)
 
-def member_label(name):
-    kind, q, s, learn = parse_name(name)
-    if learn:
-        return "TsLU, learnable q"
-    return "TsLU$_{%s}$" % q_label(q)
-
-
-def save(fig, name):
-    fig.savefig(os.path.join(OUT, name + ".png"), bbox_inches="tight")
-    fig.savefig(os.path.join(OUT, name + ".pdf"), bbox_inches="tight")
-    plt.close(fig)
-    print("wrote", os.path.join(OUT, name + ".png"))
-
-
-def panel_vs_q(ax, d, metric, scale=1.0, log=False):
-    """metric against q for the s = 1 members (mean +/- s.d. over seeds), references as horizontal lines."""
-    rows = []
-    for act in SWEEP:
-        v = d[d.activation == act][metric] * scale
-        if len(v):
-            rows.append((q_of(act), v.mean(), v.std(ddof=1) if len(v) > 1 else 0.0, act))
-    rows.sort()
-    qs = [r[0] for r in rows]; ms = [r[1] for r in rows]; es = [r[2] for r in rows]
-    handles = {}
-    handles["sweep"] = ax.errorbar(qs, ms, yerr=es, color=COL["sweep"], marker="o", ms=3, lw=1.1, capsize=2, label="TsLU$_q$ (s = 1), mean $\\pm$ s.d.")
-    for qq, mm, _, act in rows:
-        if act == "tslu_1":
-            handles["laplu"], = ax.plot([qq], [mm], marker="s", ms=6, color=COL["ref"], ls="none", label="q = 1 (LapLU)")
-        if act == "tslu_3d2":
-            handles["psiglu"], = ax.plot([qq], [mm], marker="D", ms=5, color=COL["ref"], ls="none", label="q = 3/2 (pSigLU$_{2,2}$)")
-    for act, lab, ls in BASE:
-        v = d[d.activation == act][metric] * scale
-        if len(v):
-            handles[act] = ax.axhline(v.mean(), color=COL["base"], ls=ls, lw=0.9, label=lab)
-    ax.axvline(1.0, color=COL["grey"], lw=0.5, ls=":")
-    ax.set_xlabel("q")
-    if log:
-        ax.set_yscale("log")
-    return handles
-
-
-def shared_legend(fig, handles, ncol):
-    order = ["sweep", "laplu", "psiglu", "relu", "gelu", "elu"]
-    hs = [handles[k] for k in order if k in handles]
-    fig.legend(hs, [h.get_label() for h in hs], loc="lower center", ncol=ncol, frameon=False, bbox_to_anchor=(0.5, -0.02))
-
-
-# ------------------------------------------------------------------ Figure 4: classification against q
-def figure4():
-    comp = load("results_compact", "raw_results.csv"); res = load("results_resnet18", "raw_results.csv")
-    if comp is None:
-        return
-    panels = [(comp[comp.dataset == "cifar10"], "compact network, CIFAR-10"), (comp[comp.dataset == "cifar100"], "compact network, CIFAR-100")]
-    if res is not None:
-        panels.append((res[res.dataset == "cifar100"], "ResNet-18, CIFAR-100"))
-    fig, axes = plt.subplots(1, len(panels), figsize=(7.2, 2.5))
-    handles = {}
-    for ax, (d, title) in zip(np.atleast_1d(axes), panels):
-        handles.update(panel_vs_q(ax, d, "final_acc", scale=100.0))
-        ax.set_title(title); ax.set_ylabel("test accuracy (%)")
-    fig.tight_layout(w_pad=1.2, rect=(0, 0.08, 1, 1))
-    shared_legend(fig, handles, ncol=6)
-    save(fig, "fig4_classification")
-
-
-# ------------------------------------------------------------------ Figure 5: Sobolev against q
-def figure5():
-    df = load("results_sobolev", "raw_results.csv")
-    if df is None:
-        return
-    df = df[df.lam == 1.0]
-    tasks = [("sin1d", "Sobolev, sin1d"), ("gauss1d", "Sobolev, gauss1d"), ("sincos2d", "Sobolev, sincos2d")]
-    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.5))
-    handles = {}
-    for ax, (task, title) in zip(axes, tasks):
-        handles.update(panel_vs_q(ax, df[df.task == task], "grad_mse", log=True))
-        ax.set_title(title); ax.set_ylabel("gradient-matching MSE")
-    fig.tight_layout(w_pad=1.2, rect=(0, 0.08, 1, 1))
-    shared_legend(fig, handles, ncol=6)
-    save(fig, "fig5_sobolev")
-
-
-# ------------------------------------------------------------------ Figure 6: Eikonal against q
-def figure6():
-    df = load("results_eikonal", "raw_results.csv")
-    if df is None:
-        return
-    fig, axes = plt.subplots(1, 2, figsize=(5.2, 2.5))
-    handles = {}
-    for ax, (shape, title) in zip(axes, (("circle", "Eikonal, unit circle"), ("roundedbox", "Eikonal, rounded box"))):
-        handles.update(panel_vs_q(ax, df[df["shape"] == shape], "sdf_mae", log=True))
-        ax.set_title(title); ax.set_ylabel("SDF error (MAE)")
-    fig.tight_layout(w_pad=1.2, rect=(0, 0.12, 1, 1))
-    shared_legend(fig, handles, ncol=3)
-    save(fig, "fig6_eikonal")
-
+# ------------------------------------------------------------------ Figure 6: Eikonal SDF error vs q, three shapes
+e = pd.read_csv(TAB + "/table5_eikonal.csv")
+fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.55))
+for ax, (shape, title) in zip(axes, [("circle", "unit circle"), ("roundedbox", "rounded box"), ("lshape", "L-shaped polygon")]):
+    df = e[(e["shape"] == shape) & (e.metric == "sdf_mae")]
+    path(ax, df, "mean", "std", SWEEP)
+    d = df.set_index("activation")
+    for key, lab, ls in REFS:
+        if key in d.index: refline(ax, d.loc[key, "mean"], ls, lab)
+    ax.set_yscale("log"); ax.set_title("Eikonal, " + title, fontsize=8); ax.set_xlabel("q"); ax.set_ylabel("SDF error ($\\times$ 10$^{-3}$)")
+    ax.axvline(1, color=GREY, lw=0.5, ls=":"); ax.set_xticks([0.75, 1.0, 1.25, 1.5, 1.75])
+    lo = df.loc[df.activation.isin(SWEEP), "mean"].min() / 1.8
+    hi = max(df.loc[df.activation.isin(SWEEP), "mean"].max(), d.loc["relu", "mean"]) * 1.8
+    ax.set_ylim(lo, hi)
+    from matplotlib.ticker import LogLocator, ScalarFormatter, NullFormatter
+    ax.yaxis.set_major_locator(LogLocator(base=10, subs=(1.0, 2.0, 5.0))); ax.yaxis.set_major_formatter(ScalarFormatter()); ax.yaxis.set_minor_formatter(NullFormatter())
+legend_below(fig, axes, [LAB_SWEEP, "q = 1 (LapLU)", "q = 3/2 (pSigLU$_{2,2}$)", "ReLU", "GELU", "ELU"])
+fig.tight_layout(rect=(0, 0.13, 1, 1), w_pad=1.2); fig.savefig(os.path.join(OUT, "fig6.png"), bbox_inches="tight"); plt.close(fig)
 
 # ------------------------------------------------------------------ Figure 7: learnable-q trajectories
-def figure7():
-    panels = []
-    for sub in ("results_compact", "results_resnet18"):
-        qh = load(sub, "q_history.csv")
-        if qh is not None and len(qh[qh.dataset == "cifar100"]):
-            panels.append((sub.replace("results_", ""), qh[qh.dataset == "cifar100"]))
-    if not panels:
-        return
-    fig, axes = plt.subplots(1, len(panels), figsize=(5.2, 2.5))
-    for ax, (net, d) in zip(np.atleast_1d(axes), panels):
-        med = d.groupby(["layer", "epoch"])["q"].median().unstack("layer")
-        n = len(med.columns)
-        if n <= 8:
-            # seven distinct dark colours; the un-normalised fully connected layer (last) in dark red and thicker
-            palette = ["#1f3b73", "#2a7f62", "#7b4ea3", "#b5651d", "#00707a", "#5c5c5c", "#a01c1c"]
-            for i, layer in enumerate(med.columns):
-                last = (i == n - 1)
-                ax.plot(med.index + 1, med[layer], color=palette[i % len(palette)], lw=1.6 if last else 1.0, label="layer %d" % layer)
-        else:
-            cmap = plt.get_cmap("viridis")          # truncated at 0.75: no yellow
-            for i, layer in enumerate(med.columns):
-                ax.plot(med.index + 1, med[layer], color=cmap(0.75 * i / max(n - 1, 1)), lw=1.0, label="layer %d" % layer)
-        ax.axhline(1.0, color=COL["grey"], lw=0.6, ls=":")
-        ax.axhline(0.5, color=COL["grey"], lw=0.6, ls="--")
-        ax.set_xlabel("epoch"); ax.set_ylabel("q (median over seeds)")
-        ax.set_title("%s, CIFAR-100 (%d layers)" % (NET[net], n))
-        if n <= 8:
-            ax.legend(frameon=False, ncol=2, fontsize=6, loc="upper right", bbox_to_anchor=(1.0, 0.93))
-        else:
-            ax.text(0.98, 0.95, "layers 1 (dark blue) to %d (green)" % n, transform=ax.transAxes, ha="right", va="top", fontsize=6.5, color=COL["grey"])
-    fig.tight_layout(w_pad=1.2)
-    save(fig, "fig7_learnable_q")
+def traj(ax, qh, title, cmap_layers, label_layers=True):
+    med = qh.groupby(["epoch", "layer"]).q.median().unstack("layer")
+    L = med.shape[1]
+    for j, layer in enumerate(med.columns):
+        col = plt.cm.viridis(0.78 * j / max(L - 1, 1))   # stop short of the yellow end of viridis
+        ax.plot(med.index + 1, med[layer], color=col, lw=1.2 if layer != L or L > 10 else 1.8,
+                label=("layer %d" % layer) if (label_layers and L <= 7) else None)
+    ax.axhline(1, color=GREY, lw=0.6, ls=":"); ax.set_title(title, fontsize=8); ax.set_xlabel("epoch"); ax.set_ylabel("q (median over seeds)")
+qc = pd.read_csv(RES + "/results_compact/q_history.csv"); qw = pd.read_csv(RES + "/results_learnq_wide/q_history.csv"); qr = pd.read_csv(RES + "/results_resnet18/q_history.csv")
+fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.55))
+traj(axes[0], qc[qc.dataset == "cifar100"], "compact, CIFAR-100, window (1/2, 2)", None)
+traj(axes[1], qw[qw.dataset == "cifar100"], "compact, CIFAR-100, window (0.3, 2)", None, label_layers=False)
+traj(axes[2], qr, "ResNet-18, CIFAR-100, window (1/2, 2)", None, label_layers=False)
+axes[0].axhline(0.5, color=GREY, lw=0.8, ls="--"); axes[2].axhline(0.5, color=GREY, lw=0.8, ls="--")
+axes[1].axhline(0.5, color=GREY, lw=0.8, ls="--"); axes[1].axhline(0.3, color=GREY, lw=0.8, ls="-.")
+axes[0].legend(fontsize=6, frameon=False, ncol=2, loc="center right")
+axes[1].text(0.97, 0.78, "same colours as the left panel", fontsize=6, color=GREY, ha="right", va="top", transform=axes[1].transAxes)
+axes[2].text(0.97, 0.85, "layers 1 (dark) to 17 (light)", fontsize=6, color=GREY, ha="right", transform=axes[2].transAxes)
+for ax in axes: ax.set_ylim(0.25, 1.55)
+fig.tight_layout(w_pad=1.2); fig.savefig(os.path.join(OUT, "fig7.png"), bbox_inches="tight"); plt.close(fig)
 
-
-# ------------------------------------------------------------------ Figure 8: exact dead zone per layer
-def figure8():
-    panels = []
-    for sub in ("results_compact", "results_resnet18"):
-        st = load(sub, "activation_stats.csv")
-        if st is None:
-            continue
-        d = st[(st.dataset == "cifar100") & (st.frac_dead > 0)]
-        if len(d):
-            panels.append((sub.replace("results_", ""), d))
-    if not panels:
-        return
-    fig, axes = plt.subplots(1, len(panels), figsize=(5.2, 2.5))
-    for ax, (net, d) in zip(np.atleast_1d(axes), panels):
-        g = d.groupby(["activation", "layer"])["frac_dead"].mean() * 100
-        acts = [a for a in SWEEP if a in g.index.get_level_values(0)] + [a for a in g.index.get_level_values(0).unique() if a not in SWEEP]
-        palette = {"tslu_2d3": ("#1f3b73", "o"), "tslu_3d4": ("#2a7f62", "s"), "tslu_7d8": ("#7b4ea3", "^"), "tslu_learn": ("#a01c1c", "D")}
-        extra = ["#b5651d", "#00707a", "#5c5c5c"]
-        for i, act in enumerate(acts):
-            s = g.loc[act]
-            col, mk = palette.get(act, (extra[i % len(extra)], "v"))
-            ax.plot(s.index, s.values, marker=mk, ms=3, lw=1.0, label=member_label(act), color=col)
-        ax.set_xlabel("layer"); ax.set_ylabel("pre-activations in the\nexact dead zone (%)")
-        from matplotlib.ticker import MaxNLocator
-        ax.xaxis.set_major_locator(MaxNLocator(integer=True))
-        ax.set_title("%s, CIFAR-100" % NET[net])
-        ax.set_ylim(0, 1.3 * g.max())
-        ax.legend(frameon=False, fontsize=6.5, loc="upper left", ncol=1 if len(acts) > 2 else 2)
-    fig.tight_layout(w_pad=1.2)
-    save(fig, "fig8_deadzone")
-
-
-if __name__ == "__main__":
-    figure4(); figure5(); figure6(); figure7(); figure8()
+# ------------------------------------------------------------------ Figure 8: exact dead-zone fraction per layer
+dz = pd.read_csv(TAB + "/table_deadzone_compact.csv"); dr = pd.read_csv(TAB + "/table_deadzone_resnet18.csv")
+MEM = [("tslu_2d3", "TsLU$_{2/3}$", "o"), ("tslu_3d4", "TsLU$_{3/4}$", "s"), ("tslu_7d8", "TsLU$_{7/8}$", "^"), ("tslu_learn", "learnable q", "D")]
+fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.4), gridspec_kw={"width_ratios": [1, 1.3]})
+for ax, (df, title) in zip(axes, [(dz[dz.dataset == "cifar100"], "compact network, CIFAR-100 (7 layers)"), (dr, "ResNet-18, CIFAR-100 (17 layers)")]):
+    for j, (act, lab, mk) in enumerate(MEM):
+        g = df[df.activation == act].sort_values("layer")
+        if len(g): ax.plot(g.layer, g.frac_dead, marker=mk, ms=3.5, lw=1, label=lab, color=[PUR, GRN, ORG, GREY][j])
+    ax.set_title(title, fontsize=8); ax.set_xlabel("layer"); ax.set_ylabel("exact dead zone (% of units)")
+    ax.set_xticks(sorted(df.layer.unique()) if df.layer.max() <= 7 else [1, 5, 9, 13, 17])
+axes[0].legend(fontsize=6.5, frameon=False, loc="upper left"); axes[1].legend(fontsize=6.5, frameon=False, loc="upper left")
+fig.tight_layout(w_pad=1.5); fig.savefig(os.path.join(OUT, "fig8.png"), bbox_inches="tight"); plt.close(fig)
+print("ok")
