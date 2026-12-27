@@ -1,0 +1,1944 @@
+
+# 2026-12-21T03:37:12.911286
+# C:\Users\DrTha\AppData\Local\Programs\Python\Python312\python.exe -u C:\Users\DrTha\TsLU\scripts\tslu_compact_cnn.py --outdir C:\Users\DrTha\TsLU\results\results_repeat --activations tslu_1 --seeds 1 --datasets cifar100 cifar10 --data-root C:\Users\DrTha\TsLU\scripts\..\data
+device = cuda | outdir = C:\Users\DrTha\TsLU\results\results_repeat | started 2026-12-21 03:37:17
+activations (1): tslu_1
+Starting fresh: 2 runs to perform (about 58m 0s at 29 min per run).
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 04:03:56] DONE cifar100/tslu_1/seed0: final=0.6521 best=0.6525 (took 26m 39s)
+    OVERALL   0.2% of all 523 runs done | time left ~54h 37m | est. finish Wed 2026-12-23 10:41
+    progress : 1/2 runs (50.0%)   time left: ~26m 39s (est. finish Mon 2026-12-21 04:30)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 04:30:24] DONE cifar10/tslu_1/seed0: final=0.9022 best=0.9034 (took 26m 28s)
+    OVERALL   0.4% of all 523 runs done | time left ~54h 11m | est. finish Wed 2026-12-23 10:41
+    progress : 2/2 runs (100.0%)   time left: ~0s (est. finish Mon 2026-12-21 04:30)
+
+=== cifar100: test accuracy (%), mean +/- std over seeds ===
+activation  mean  std  count
+    tslu_1 65.21  NaN      1
+
+=== cifar10: test accuracy (%), mean +/- std over seeds ===
+activation  mean  std  count
+    tslu_1 90.22  NaN      1
+
+All done at 2026-12-21 04:30:25. Results in: C:\Users\DrTha\TsLU\results\results_repeat/
+Files: checkpoint.jsonl, raw_results.csv, summary_<dataset>.csv, history_long.csv, activation_stats.csv, q_history.csv
+
+# 2026-12-21T04:30:25.492126
+# C:\Users\DrTha\AppData\Local\Programs\Python\Python312\python.exe -u C:\Users\DrTha\TsLU\scripts\tslu_sobolev.py --outdir C:\Users\DrTha\TsLU\results\results_sobolev --activations tslu_0.45 tslu_0.52 tslu_0.58 tslu_0.65 tslu_0.7 --seeds 20
+device = cuda | outdir = C:\Users\DrTha\TsLU\results\results_sobolev | started 2026-12-21 04:30:27
+activations (5): tslu_0.45 tslu_0.52 tslu_0.58 tslu_0.65 tslu_0.7 | tasks sin1d gauss1d sincos2d | lambda 1 | steps 8000
+Starting fresh: 300 runs.
+[04:31:20] DONE sin1d/lam1/tslu_0.45/seed0: val_mse=1.687e-06 grad_mse=7.178e-06 (53s)   progress 1/300, time left ~3h 22m 25s (est. finish Mon 07:53)
+    OVERALL   0.6% of all 523 runs done | time left ~54h 35m | est. finish Wed 2026-12-23 11:06
+[04:32:08] DONE sin1d/lam1/tslu_0.52/seed0: val_mse=2.306e-06 grad_mse=9.350e-06 (48s)   progress 2/300, time left ~3h 21m 47s (est. finish Mon 07:53)
+    OVERALL   0.8% of all 523 runs done | time left ~54h 21m | est. finish Wed 2026-12-23 10:54
+[04:32:55] DONE sin1d/lam1/tslu_0.58/seed0: val_mse=1.634e-09 grad_mse=3.013e-07 (47s)   progress 3/300, time left ~3h 21m 9s (est. finish Mon 07:54)
+    OVERALL   1.0% of all 523 runs done | time left ~54h 15m | est. finish Wed 2026-12-23 10:48
+[04:33:41] DONE sin1d/lam1/tslu_0.65/seed0: val_mse=4.219e-08 grad_mse=9.875e-07 (46s)   progress 4/300, time left ~3h 20m 30s (est. finish Mon 07:54)
+    OVERALL   1.1% of all 523 runs done | time left ~54h 10m | est. finish Wed 2026-12-23 10:44
+[04:34:28] DONE sin1d/lam1/tslu_0.7/seed0: val_mse=1.767e-06 grad_mse=8.211e-06 (47s)   progress 5/300, time left ~3h 19m 51s (est. finish Mon 07:54)
+    OVERALL   1.3% of all 523 runs done | time left ~54h 08m | est. finish Wed 2026-12-23 10:42
+[04:35:20] DONE gauss1d/lam1/tslu_0.45/seed0: val_mse=2.424e-09 grad_mse=1.578e-07 (53s)   progress 6/300, time left ~3h 19m 15s (est. finish Mon 07:54)
+    OVERALL   1.5% of all 523 runs done | time left ~54h 11m | est. finish Wed 2026-12-23 10:46
+[04:36:08] DONE gauss1d/lam1/tslu_0.52/seed0: val_mse=2.600e-07 grad_mse=1.406e-07 (48s)   progress 7/300, time left ~3h 18m 37s (est. finish Mon 07:54)
+    OVERALL   1.7% of all 523 runs done | time left ~54h 09m | est. finish Wed 2026-12-23 10:45
+[04:36:54] DONE gauss1d/lam1/tslu_0.58/seed0: val_mse=2.763e-07 grad_mse=2.184e-07 (45s)   progress 8/300, time left ~3h 17m 57s (est. finish Mon 07:54)
+    OVERALL   1.9% of all 523 runs done | time left ~54h 06m | est. finish Wed 2026-12-23 10:43
+[04:37:40] DONE gauss1d/lam1/tslu_0.65/seed0: val_mse=3.208e-06 grad_mse=2.724e-06 (46s)   progress 9/300, time left ~3h 17m 19s (est. finish Mon 07:54)
+    OVERALL   2.1% of all 523 runs done | time left ~54h 04m | est. finish Wed 2026-12-23 10:42
+[04:38:27] DONE gauss1d/lam1/tslu_0.7/seed0: val_mse=4.797e-08 grad_mse=5.160e-08 (47s)   progress 10/300, time left ~3h 16m 40s (est. finish Mon 07:55)
+    OVERALL   2.3% of all 523 runs done | time left ~54h 03m | est. finish Wed 2026-12-23 10:41
+[04:39:21] DONE sincos2d/lam1/tslu_0.45/seed0: val_mse=1.444e-05 grad_mse=1.411e-03 (54s)   progress 11/300, time left ~3h 16m 4s (est. finish Mon 07:55)
+    OVERALL   2.5% of all 523 runs done | time left ~54h 05m | est. finish Wed 2026-12-23 10:44
+[04:40:10] DONE sincos2d/lam1/tslu_0.52/seed0: val_mse=5.936e-06 grad_mse=6.979e-04 (49s)   progress 12/300, time left ~3h 15m 26s (est. finish Mon 07:55)
+    OVERALL   2.7% of all 523 runs done | time left ~54h 04m | est. finish Wed 2026-12-23 10:44
+[04:40:55] DONE sincos2d/lam1/tslu_0.58/seed0: val_mse=1.307e-06 grad_mse=2.583e-04 (45s)   progress 13/300, time left ~3h 14m 47s (est. finish Mon 07:55)
+    OVERALL   2.9% of all 523 runs done | time left ~54h 02m | est. finish Wed 2026-12-23 10:43
+[04:41:38] DONE sincos2d/lam1/tslu_0.65/seed0: val_mse=8.175e-07 grad_mse=1.541e-04 (43s)   progress 14/300, time left ~3h 14m 7s (est. finish Mon 07:55)
+    OVERALL   3.1% of all 523 runs done | time left ~53h 59m | est. finish Wed 2026-12-23 10:41
+[04:42:25] DONE sincos2d/lam1/tslu_0.7/seed0: val_mse=1.128e-06 grad_mse=2.088e-04 (47s)   progress 15/300, time left ~3h 13m 28s (est. finish Mon 07:55)
+    OVERALL   3.3% of all 523 runs done | time left ~53h 58m | est. finish Wed 2026-12-23 10:40
+[04:43:18] DONE sin1d/lam1/tslu_0.45/seed1: val_mse=1.102e-06 grad_mse=5.728e-06 (53s)   progress 16/300, time left ~3h 12m 52s (est. finish Mon 07:56)
+    OVERALL   3.4% of all 523 runs done | time left ~53h 59m | est. finish Wed 2026-12-23 10:42
+[04:44:07] DONE sin1d/lam1/tslu_0.52/seed1: val_mse=8.773e-08 grad_mse=6.141e-07 (49s)   progress 17/300, time left ~3h 12m 14s (est. finish Mon 07:56)
+    OVERALL   3.6% of all 523 runs done | time left ~53h 58m | est. finish Wed 2026-12-23 10:42
+[04:44:55] DONE sin1d/lam1/tslu_0.58/seed1: val_mse=2.277e-06 grad_mse=1.079e-05 (48s)   progress 18/300, time left ~3h 11m 35s (est. finish Mon 07:56)
+    OVERALL   3.8% of all 523 runs done | time left ~53h 57m | est. finish Wed 2026-12-23 10:42
+[04:45:42] DONE sin1d/lam1/tslu_0.65/seed1: val_mse=4.149e-06 grad_mse=1.398e-05 (47s)   progress 19/300, time left ~3h 10m 56s (est. finish Mon 07:56)
+    OVERALL   4.0% of all 523 runs done | time left ~53h 56m | est. finish Wed 2026-12-23 10:42
+[04:46:27] DONE sin1d/lam1/tslu_0.7/seed1: val_mse=6.153e-07 grad_mse=3.145e-06 (45s)   progress 20/300, time left ~3h 10m 17s (est. finish Mon 07:56)
+    OVERALL   4.2% of all 523 runs done | time left ~53h 55m | est. finish Wed 2026-12-23 10:41
+[04:47:20] DONE gauss1d/lam1/tslu_0.45/seed1: val_mse=3.741e-07 grad_mse=2.686e-07 (53s)   progress 21/300, time left ~3h 9m 40s (est. finish Mon 07:57)
+    OVERALL   4.4% of all 523 runs done | time left ~53h 55m | est. finish Wed 2026-12-23 10:42
+[04:48:07] DONE gauss1d/lam1/tslu_0.52/seed1: val_mse=1.995e-05 grad_mse=2.381e-05 (47s)   progress 22/300, time left ~3h 9m 1s (est. finish Mon 07:57)
+    OVERALL   4.6% of all 523 runs done | time left ~53h 54m | est. finish Wed 2026-12-23 10:42
+[04:48:52] DONE gauss1d/lam1/tslu_0.58/seed1: val_mse=6.312e-07 grad_mse=1.213e-07 (45s)   progress 23/300, time left ~3h 8m 22s (est. finish Mon 07:57)
+    OVERALL   4.8% of all 523 runs done | time left ~53h 52m | est. finish Wed 2026-12-23 10:41
+[04:49:40] DONE gauss1d/lam1/tslu_0.65/seed1: val_mse=3.946e-10 grad_mse=2.448e-08 (48s)   progress 24/300, time left ~3h 7m 44s (est. finish Mon 07:57)
+    OVERALL   5.0% of all 523 runs done | time left ~53h 52m | est. finish Wed 2026-12-23 10:41
+[04:50:28] DONE gauss1d/lam1/tslu_0.7/seed1: val_mse=4.560e-10 grad_mse=3.357e-08 (48s)   progress 25/300, time left ~3h 7m 5s (est. finish Mon 07:57)
+    OVERALL   5.2% of all 523 runs done | time left ~53h 51m | est. finish Wed 2026-12-23 10:41
+[04:51:21] DONE sincos2d/lam1/tslu_0.45/seed1: val_mse=5.868e-06 grad_mse=3.438e-04 (53s)   progress 26/300, time left ~3h 6m 28s (est. finish Mon 07:57)
+    OVERALL   5.4% of all 523 runs done | time left ~53h 51m | est. finish Wed 2026-12-23 10:42
+[04:52:07] DONE sincos2d/lam1/tslu_0.52/seed1: val_mse=7.215e-07 grad_mse=1.678e-04 (46s)   progress 27/300, time left ~3h 5m 49s (est. finish Mon 07:57)
+    OVERALL   5.5% of all 523 runs done | time left ~53h 50m | est. finish Wed 2026-12-23 10:42
+[04:52:52] DONE sincos2d/lam1/tslu_0.58/seed1: val_mse=5.052e-06 grad_mse=7.070e-05 (45s)   progress 28/300, time left ~3h 5m 9s (est. finish Mon 07:58)
+    OVERALL   5.7% of all 523 runs done | time left ~53h 48m | est. finish Wed 2026-12-23 10:41
+[04:53:39] DONE sincos2d/lam1/tslu_0.65/seed1: val_mse=7.915e-06 grad_mse=5.769e-05 (47s)   progress 29/300, time left ~3h 4m 30s (est. finish Mon 07:58)
+    OVERALL   5.9% of all 523 runs done | time left ~53h 47m | est. finish Wed 2026-12-23 10:41
+[04:54:26] DONE sincos2d/lam1/tslu_0.7/seed1: val_mse=4.238e-05 grad_mse=6.991e-05 (46s)   progress 30/300, time left ~3h 3m 51s (est. finish Mon 07:58)
+    OVERALL   6.1% of all 523 runs done | time left ~53h 46m | est. finish Wed 2026-12-23 10:41
+[04:55:19] DONE sin1d/lam1/tslu_0.45/seed2: val_mse=9.064e-07 grad_mse=5.622e-06 (53s)   progress 31/300, time left ~3h 3m 14s (est. finish Mon 07:58)
+    OVERALL   6.3% of all 523 runs done | time left ~53h 46m | est. finish Wed 2026-12-23 10:42
+[04:56:05] DONE sin1d/lam1/tslu_0.52/seed2: val_mse=2.667e-08 grad_mse=7.011e-07 (46s)   progress 32/300, time left ~3h 2m 35s (est. finish Mon 07:58)
+    OVERALL   6.5% of all 523 runs done | time left ~53h 45m | est. finish Wed 2026-12-23 10:41
+[04:56:50] DONE sin1d/lam1/tslu_0.58/seed2: val_mse=8.940e-05 grad_mse=4.407e-04 (45s)   progress 33/300, time left ~3h 1m 55s (est. finish Mon 07:58)
+    OVERALL   6.7% of all 523 runs done | time left ~53h 44m | est. finish Wed 2026-12-23 10:41
+[04:57:35] DONE sin1d/lam1/tslu_0.65/seed2: val_mse=2.863e-06 grad_mse=7.146e-06 (45s)   progress 34/300, time left ~3h 1m 16s (est. finish Mon 07:58)
+    OVERALL   6.9% of all 523 runs done | time left ~53h 43m | est. finish Wed 2026-12-23 10:40
+[04:58:19] DONE sin1d/lam1/tslu_0.7/seed2: val_mse=5.739e-08 grad_mse=4.745e-07 (44s)   progress 35/300, time left ~3h 0m 36s (est. finish Mon 07:58)
+    OVERALL   7.1% of all 523 runs done | time left ~53h 42m | est. finish Wed 2026-12-23 10:40
+[04:59:09] DONE gauss1d/lam1/tslu_0.45/seed2: val_mse=5.919e-07 grad_mse=3.681e-07 (50s)   progress 36/300, time left ~2h 59m 58s (est. finish Mon 07:59)
+    OVERALL   7.3% of all 523 runs done | time left ~53h 41m | est. finish Wed 2026-12-23 10:40
+[04:59:57] DONE gauss1d/lam1/tslu_0.52/seed2: val_mse=1.258e-08 grad_mse=4.239e-08 (47s)   progress 37/300, time left ~2h 59m 19s (est. finish Mon 07:59)
+    OVERALL   7.5% of all 523 runs done | time left ~53h 40m | est. finish Wed 2026-12-23 10:40
+[05:00:45] DONE gauss1d/lam1/tslu_0.58/seed2: val_mse=1.404e-05 grad_mse=6.573e-06 (48s)   progress 38/300, time left ~2h 58m 40s (est. finish Mon 07:59)
+    OVERALL   7.6% of all 523 runs done | time left ~53h 39m | est. finish Wed 2026-12-23 10:40
+[05:01:33] DONE gauss1d/lam1/tslu_0.65/seed2: val_mse=7.812e-08 grad_mse=7.029e-08 (47s)   progress 39/300, time left ~2h 58m 1s (est. finish Mon 07:59)
+    OVERALL   7.8% of all 523 runs done | time left ~53h 38m | est. finish Wed 2026-12-23 10:40
+[05:02:19] DONE gauss1d/lam1/tslu_0.7/seed2: val_mse=2.086e-10 grad_mse=1.489e-08 (47s)   progress 40/300, time left ~2h 57m 22s (est. finish Mon 07:59)
+    OVERALL   8.0% of all 523 runs done | time left ~53h 38m | est. finish Wed 2026-12-23 10:40
+[05:03:13] DONE sincos2d/lam1/tslu_0.45/seed2: val_mse=4.016e-05 grad_mse=4.162e-03 (54s)   progress 41/300, time left ~2h 56m 45s (est. finish Mon 07:59)
+    OVERALL   8.2% of all 523 runs done | time left ~53h 37m | est. finish Wed 2026-12-23 10:41
+[05:04:02] DONE sincos2d/lam1/tslu_0.52/seed2: val_mse=2.991e-05 grad_mse=3.044e-03 (49s)   progress 42/300, time left ~2h 56m 6s (est. finish Mon 08:00)
+    OVERALL   8.4% of all 523 runs done | time left ~53h 37m | est. finish Wed 2026-12-23 10:41
+[05:04:50] DONE sincos2d/lam1/tslu_0.58/seed2: val_mse=1.452e-05 grad_mse=1.452e-03 (49s)   progress 43/300, time left ~2h 55m 27s (est. finish Mon 08:00)
+    OVERALL   8.6% of all 523 runs done | time left ~53h 36m | est. finish Wed 2026-12-23 10:41
+[05:05:36] DONE sincos2d/lam1/tslu_0.65/seed2: val_mse=4.649e-05 grad_mse=9.926e-04 (45s)   progress 44/300, time left ~2h 54m 48s (est. finish Mon 08:00)
+    OVERALL   8.8% of all 523 runs done | time left ~53h 35m | est. finish Wed 2026-12-23 10:41
+[05:06:20] DONE sincos2d/lam1/tslu_0.7/seed2: val_mse=9.550e-06 grad_mse=9.155e-04 (44s)   progress 45/300, time left ~2h 54m 8s (est. finish Mon 08:00)
+    OVERALL   9.0% of all 523 runs done | time left ~53h 34m | est. finish Wed 2026-12-23 10:40
+[05:07:14] DONE sin1d/lam1/tslu_0.45/seed3: val_mse=1.183e-06 grad_mse=1.198e-05 (53s)   progress 46/300, time left ~2h 53m 30s (est. finish Mon 08:00)
+    OVERALL   9.2% of all 523 runs done | time left ~53h 34m | est. finish Wed 2026-12-23 10:41
+[05:08:03] DONE sin1d/lam1/tslu_0.52/seed3: val_mse=5.895e-09 grad_mse=2.652e-06 (49s)   progress 47/300, time left ~2h 52m 52s (est. finish Mon 08:00)
+    OVERALL   9.4% of all 523 runs done | time left ~53h 33m | est. finish Wed 2026-12-23 10:41
+[05:08:50] DONE sin1d/lam1/tslu_0.58/seed3: val_mse=3.527e-09 grad_mse=3.663e-06 (47s)   progress 48/300, time left ~2h 52m 12s (est. finish Mon 08:01)
+    OVERALL   9.6% of all 523 runs done | time left ~53h 32m | est. finish Wed 2026-12-23 10:41
+[05:09:35] DONE sin1d/lam1/tslu_0.65/seed3: val_mse=5.952e-09 grad_mse=3.930e-06 (45s)   progress 49/300, time left ~2h 51m 32s (est. finish Mon 08:01)
+    OVERALL   9.8% of all 523 runs done | time left ~53h 31m | est. finish Wed 2026-12-23 10:40
+[05:10:18] DONE sin1d/lam1/tslu_0.7/seed3: val_mse=1.545e-09 grad_mse=4.014e-06 (43s)   progress 50/300, time left ~2h 50m 52s (est. finish Mon 08:01)
+    OVERALL   9.9% of all 523 runs done | time left ~53h 30m | est. finish Wed 2026-12-23 10:40
+[05:11:10] DONE gauss1d/lam1/tslu_0.45/seed3: val_mse=5.422e-10 grad_mse=7.331e-08 (51s)   progress 51/300, time left ~2h 50m 14s (est. finish Mon 08:01)
+    OVERALL  10.1% of all 523 runs done | time left ~53h 29m | est. finish Wed 2026-12-23 10:40
+[05:11:58] DONE gauss1d/lam1/tslu_0.52/seed3: val_mse=1.719e-10 grad_mse=2.697e-08 (49s)   progress 52/300, time left ~2h 49m 35s (est. finish Mon 08:01)
+    OVERALL  10.3% of all 523 runs done | time left ~53h 28m | est. finish Wed 2026-12-23 10:40
+[05:12:46] DONE gauss1d/lam1/tslu_0.58/seed3: val_mse=7.114e-07 grad_mse=6.212e-07 (48s)   progress 53/300, time left ~2h 48m 56s (est. finish Mon 08:01)
+    OVERALL  10.5% of all 523 runs done | time left ~53h 28m | est. finish Wed 2026-12-23 10:40
+[05:13:33] DONE gauss1d/lam1/tslu_0.65/seed3: val_mse=2.719e-08 grad_mse=4.034e-08 (47s)   progress 54/300, time left ~2h 48m 17s (est. finish Mon 08:01)
+    OVERALL  10.7% of all 523 runs done | time left ~53h 27m | est. finish Wed 2026-12-23 10:40
+[05:14:20] DONE gauss1d/lam1/tslu_0.7/seed3: val_mse=4.390e-10 grad_mse=1.774e-08 (47s)   progress 55/300, time left ~2h 47m 37s (est. finish Mon 08:01)
+    OVERALL  10.9% of all 523 runs done | time left ~53h 26m | est. finish Wed 2026-12-23 10:40
+[05:15:13] DONE sincos2d/lam1/tslu_0.45/seed3: val_mse=6.636e-05 grad_mse=5.240e-04 (53s)   progress 56/300, time left ~2h 46m 59s (est. finish Mon 08:02)
+    OVERALL  11.1% of all 523 runs done | time left ~53h 26m | est. finish Wed 2026-12-23 10:41
+[05:16:02] DONE sincos2d/lam1/tslu_0.52/seed3: val_mse=8.178e-07 grad_mse=2.465e-04 (49s)   progress 57/300, time left ~2h 46m 20s (est. finish Mon 08:02)
+    OVERALL  11.3% of all 523 runs done | time left ~53h 25m | est. finish Wed 2026-12-23 10:41
+[05:16:47] DONE sincos2d/lam1/tslu_0.58/seed3: val_mse=2.646e-07 grad_mse=4.757e-05 (45s)   progress 58/300, time left ~2h 45m 40s (est. finish Mon 08:02)
+    OVERALL  11.5% of all 523 runs done | time left ~53h 24m | est. finish Wed 2026-12-23 10:41
+[05:17:31] DONE sincos2d/lam1/tslu_0.65/seed3: val_mse=5.381e-05 grad_mse=7.056e-05 (44s)   progress 59/300, time left ~2h 45m 0s (est. finish Mon 08:02)
+    OVERALL  11.7% of all 523 runs done | time left ~53h 23m | est. finish Wed 2026-12-23 10:40
+[05:18:18] DONE sincos2d/lam1/tslu_0.7/seed3: val_mse=1.511e-04 grad_mse=1.259e-04 (46s)   progress 60/300, time left ~2h 44m 21s (est. finish Mon 08:02)
+    OVERALL  11.9% of all 523 runs done | time left ~53h 22m | est. finish Wed 2026-12-23 10:40
+[05:19:10] DONE sin1d/lam1/tslu_0.45/seed4: val_mse=3.323e-06 grad_mse=1.029e-05 (52s)   progress 61/300, time left ~2h 43m 42s (est. finish Mon 08:02)
+    OVERALL  12.0% of all 523 runs done | time left ~53h 21m | est. finish Wed 2026-12-23 10:40
+[05:19:59] DONE sin1d/lam1/tslu_0.52/seed4: val_mse=9.104e-06 grad_mse=5.419e-05 (49s)   progress 62/300, time left ~2h 43m 3s (est. finish Mon 08:03)
+    OVERALL  12.2% of all 523 runs done | time left ~53h 21m | est. finish Wed 2026-12-23 10:41
+[05:20:47] DONE sin1d/lam1/tslu_0.58/seed4: val_mse=3.333e-06 grad_mse=2.080e-05 (48s)   progress 63/300, time left ~2h 42m 24s (est. finish Mon 08:03)
+    OVERALL  12.4% of all 523 runs done | time left ~53h 20m | est. finish Wed 2026-12-23 10:41
+[05:21:31] DONE sin1d/lam1/tslu_0.65/seed4: val_mse=1.792e-06 grad_mse=4.062e-06 (44s)   progress 64/300, time left ~2h 41m 44s (est. finish Mon 08:03)
+    OVERALL  12.6% of all 523 runs done | time left ~53h 19m | est. finish Wed 2026-12-23 10:40
+[05:22:17] DONE sin1d/lam1/tslu_0.7/seed4: val_mse=3.292e-05 grad_mse=1.770e-04 (46s)   progress 65/300, time left ~2h 41m 4s (est. finish Mon 08:03)
+    OVERALL  12.8% of all 523 runs done | time left ~53h 18m | est. finish Wed 2026-12-23 10:40
+[05:23:10] DONE gauss1d/lam1/tslu_0.45/seed4: val_mse=6.806e-06 grad_mse=4.346e-06 (53s)   progress 66/300, time left ~2h 40m 26s (est. finish Mon 08:03)
+    OVERALL  13.0% of all 523 runs done | time left ~53h 17m | est. finish Wed 2026-12-23 10:41
+[05:24:00] DONE gauss1d/lam1/tslu_0.52/seed4: val_mse=2.985e-10 grad_mse=4.559e-08 (50s)   progress 67/300, time left ~2h 39m 47s (est. finish Mon 08:03)
+    OVERALL  13.2% of all 523 runs done | time left ~53h 17m | est. finish Wed 2026-12-23 10:41
+[05:24:48] DONE gauss1d/lam1/tslu_0.58/seed4: val_mse=8.525e-09 grad_mse=3.381e-08 (49s)   progress 68/300, time left ~2h 39m 8s (est. finish Mon 08:03)
+    OVERALL  13.4% of all 523 runs done | time left ~53h 16m | est. finish Wed 2026-12-23 10:41
+[05:25:36] DONE gauss1d/lam1/tslu_0.65/seed4: val_mse=6.793e-07 grad_mse=5.306e-07 (48s)   progress 69/300, time left ~2h 38m 28s (est. finish Mon 08:04)
+    OVERALL  13.6% of all 523 runs done | time left ~53h 15m | est. finish Wed 2026-12-23 10:41
+[05:26:23] DONE gauss1d/lam1/tslu_0.7/seed4: val_mse=5.930e-08 grad_mse=1.000e-07 (47s)   progress 70/300, time left ~2h 37m 49s (est. finish Mon 08:04)
+    OVERALL  13.8% of all 523 runs done | time left ~53h 14m | est. finish Wed 2026-12-23 10:41
+[05:27:15] DONE sincos2d/lam1/tslu_0.45/seed4: val_mse=4.684e-06 grad_mse=4.758e-04 (52s)   progress 71/300, time left ~2h 37m 10s (est. finish Mon 08:04)
+    OVERALL  14.0% of all 523 runs done | time left ~53h 14m | est. finish Wed 2026-12-23 10:41
+[05:28:02] DONE sincos2d/lam1/tslu_0.52/seed4: val_mse=2.903e-06 grad_mse=2.221e-04 (46s)   progress 72/300, time left ~2h 36m 30s (est. finish Mon 08:04)
+    OVERALL  14.1% of all 523 runs done | time left ~53h 13m | est. finish Wed 2026-12-23 10:41
+[05:28:48] DONE sincos2d/lam1/tslu_0.58/seed4: val_mse=9.002e-06 grad_mse=8.427e-05 (46s)   progress 73/300, time left ~2h 35m 50s (est. finish Mon 08:04)
+    OVERALL  14.3% of all 523 runs done | time left ~53h 12m | est. finish Wed 2026-12-23 10:41
+[05:29:33] DONE sincos2d/lam1/tslu_0.65/seed4: val_mse=2.296e-06 grad_mse=6.963e-05 (46s)   progress 74/300, time left ~2h 35m 10s (est. finish Mon 08:04)
+    OVERALL  14.5% of all 523 runs done | time left ~53h 11m | est. finish Wed 2026-12-23 10:41
+[05:30:21] DONE sincos2d/lam1/tslu_0.7/seed4: val_mse=2.752e-07 grad_mse=6.441e-05 (47s)   progress 75/300, time left ~2h 34m 30s (est. finish Mon 08:04)
+    OVERALL  14.7% of all 523 runs done | time left ~53h 10m | est. finish Wed 2026-12-23 10:41
+[05:31:14] DONE sin1d/lam1/tslu_0.45/seed5: val_mse=2.740e-05 grad_mse=1.719e-04 (53s)   progress 76/300, time left ~2h 33m 52s (est. finish Mon 08:05)
+    OVERALL  14.9% of all 523 runs done | time left ~53h 10m | est. finish Wed 2026-12-23 10:41
+[05:32:04] DONE sin1d/lam1/tslu_0.52/seed5: val_mse=8.679e-05 grad_mse=2.741e-04 (50s)   progress 77/300, time left ~2h 33m 13s (est. finish Mon 08:05)
+    OVERALL  15.1% of all 523 runs done | time left ~53h 09m | est. finish Wed 2026-12-23 10:41
+[05:32:48] DONE sin1d/lam1/tslu_0.58/seed5: val_mse=1.081e-09 grad_mse=2.153e-07 (45s)   progress 78/300, time left ~2h 32m 33s (est. finish Mon 08:05)
+    OVERALL  15.3% of all 523 runs done | time left ~53h 08m | est. finish Wed 2026-12-23 10:41
+[05:33:36] DONE sin1d/lam1/tslu_0.65/seed5: val_mse=4.259e-06 grad_mse=1.643e-05 (48s)   progress 79/300, time left ~2h 31m 53s (est. finish Mon 08:05)
+    OVERALL  15.5% of all 523 runs done | time left ~53h 07m | est. finish Wed 2026-12-23 10:41
+[05:34:23] DONE sin1d/lam1/tslu_0.7/seed5: val_mse=7.461e-05 grad_mse=2.322e-04 (47s)   progress 80/300, time left ~2h 31m 13s (est. finish Mon 08:05)
+    OVERALL  15.7% of all 523 runs done | time left ~53h 06m | est. finish Wed 2026-12-23 10:41
+[05:35:15] DONE gauss1d/lam1/tslu_0.45/seed5: val_mse=3.206e-09 grad_mse=1.302e-07 (52s)   progress 81/300, time left ~2h 30m 34s (est. finish Mon 08:05)
+    OVERALL  15.9% of all 523 runs done | time left ~53h 06m | est. finish Wed 2026-12-23 10:41
+[05:36:05] DONE gauss1d/lam1/tslu_0.52/seed5: val_mse=1.242e-08 grad_mse=4.961e-08 (50s)   progress 82/300, time left ~2h 29m 55s (est. finish Mon 08:06)
+    OVERALL  16.1% of all 523 runs done | time left ~53h 05m | est. finish Wed 2026-12-23 10:41
+[05:36:53] DONE gauss1d/lam1/tslu_0.58/seed5: val_mse=5.796e-09 grad_mse=4.421e-08 (48s)   progress 83/300, time left ~2h 29m 15s (est. finish Mon 08:06)
+    OVERALL  16.3% of all 523 runs done | time left ~53h 04m | est. finish Wed 2026-12-23 10:41
+[05:37:41] DONE gauss1d/lam1/tslu_0.65/seed5: val_mse=2.543e-10 grad_mse=2.484e-08 (48s)   progress 84/300, time left ~2h 28m 36s (est. finish Mon 08:06)
+    OVERALL  16.4% of all 523 runs done | time left ~53h 03m | est. finish Wed 2026-12-23 10:41
+[05:38:26] DONE gauss1d/lam1/tslu_0.7/seed5: val_mse=3.517e-09 grad_mse=2.314e-08 (45s)   progress 85/300, time left ~2h 27m 55s (est. finish Mon 08:06)
+    OVERALL  16.6% of all 523 runs done | time left ~53h 03m | est. finish Wed 2026-12-23 10:41
+[05:39:16] DONE sincos2d/lam1/tslu_0.45/seed5: val_mse=1.558e-06 grad_mse=3.343e-04 (50s)   progress 86/300, time left ~2h 27m 16s (est. finish Mon 08:06)
+    OVERALL  16.8% of all 523 runs done | time left ~53h 02m | est. finish Wed 2026-12-23 10:41
+[05:40:03] DONE sincos2d/lam1/tslu_0.52/seed5: val_mse=2.913e-05 grad_mse=1.577e-04 (47s)   progress 87/300, time left ~2h 26m 36s (est. finish Mon 08:06)
+    OVERALL  17.0% of all 523 runs done | time left ~53h 01m | est. finish Wed 2026-12-23 10:41
+[05:40:51] DONE sincos2d/lam1/tslu_0.58/seed5: val_mse=3.291e-07 grad_mse=5.456e-05 (48s)   progress 88/300, time left ~2h 25m 56s (est. finish Mon 08:06)
+    OVERALL  17.2% of all 523 runs done | time left ~53h 00m | est. finish Wed 2026-12-23 10:41
+[05:41:38] DONE sincos2d/lam1/tslu_0.65/seed5: val_mse=3.995e-07 grad_mse=5.800e-05 (47s)   progress 89/300, time left ~2h 25m 16s (est. finish Mon 08:06)
+    OVERALL  17.4% of all 523 runs done | time left ~52h 59m | est. finish Wed 2026-12-23 10:41
+[05:42:25] DONE sincos2d/lam1/tslu_0.7/seed5: val_mse=3.936e-07 grad_mse=6.222e-05 (47s)   progress 90/300, time left ~2h 24m 36s (est. finish Mon 08:07)
+    OVERALL  17.6% of all 523 runs done | time left ~52h 58m | est. finish Wed 2026-12-23 10:41
+[05:43:18] DONE sin1d/lam1/tslu_0.45/seed6: val_mse=1.563e-08 grad_mse=1.719e-06 (54s)   progress 91/300, time left ~2h 23m 58s (est. finish Mon 08:07)
+    OVERALL  17.8% of all 523 runs done | time left ~52h 58m | est. finish Wed 2026-12-23 10:41
+[05:44:07] DONE sin1d/lam1/tslu_0.52/seed6: val_mse=2.198e-08 grad_mse=5.322e-07 (49s)   progress 92/300, time left ~2h 23m 18s (est. finish Mon 08:07)
+    OVERALL  18.0% of all 523 runs done | time left ~52h 57m | est. finish Wed 2026-12-23 10:41
+[05:44:55] DONE sin1d/lam1/tslu_0.58/seed6: val_mse=6.736e-06 grad_mse=3.174e-05 (48s)   progress 93/300, time left ~2h 22m 38s (est. finish Mon 08:07)
+    OVERALL  18.2% of all 523 runs done | time left ~52h 56m | est. finish Wed 2026-12-23 10:41
+[05:45:42] DONE sin1d/lam1/tslu_0.65/seed6: val_mse=1.928e-06 grad_mse=6.412e-06 (47s)   progress 94/300, time left ~2h 21m 58s (est. finish Mon 08:07)
+    OVERALL  18.4% of all 523 runs done | time left ~52h 56m | est. finish Wed 2026-12-23 10:41
+[05:46:26] DONE sin1d/lam1/tslu_0.7/seed6: val_mse=1.427e-06 grad_mse=6.939e-06 (44s)   progress 95/300, time left ~2h 21m 17s (est. finish Mon 08:07)
+    OVERALL  18.5% of all 523 runs done | time left ~52h 55m | est. finish Wed 2026-12-23 10:41
+[05:47:19] DONE gauss1d/lam1/tslu_0.45/seed6: val_mse=7.853e-10 grad_mse=1.216e-07 (53s)   progress 96/300, time left ~2h 20m 38s (est. finish Mon 08:07)
+    OVERALL  18.7% of all 523 runs done | time left ~52h 54m | est. finish Wed 2026-12-23 10:41
+[05:48:08] DONE gauss1d/lam1/tslu_0.52/seed6: val_mse=1.050e-07 grad_mse=9.311e-08 (50s)   progress 97/300, time left ~2h 19m 59s (est. finish Mon 08:08)
+    OVERALL  18.9% of all 523 runs done | time left ~52h 53m | est. finish Wed 2026-12-23 10:41
+[05:48:56] DONE gauss1d/lam1/tslu_0.58/seed6: val_mse=6.408e-08 grad_mse=6.577e-08 (48s)   progress 98/300, time left ~2h 19m 19s (est. finish Mon 08:08)
+    OVERALL  19.1% of all 523 runs done | time left ~52h 52m | est. finish Wed 2026-12-23 10:41
+[05:49:42] DONE gauss1d/lam1/tslu_0.65/seed6: val_mse=2.579e-10 grad_mse=1.898e-08 (46s)   progress 99/300, time left ~2h 18m 38s (est. finish Mon 08:08)
+    OVERALL  19.3% of all 523 runs done | time left ~52h 52m | est. finish Wed 2026-12-23 10:41
+[05:50:26] DONE gauss1d/lam1/tslu_0.7/seed6: val_mse=5.923e-09 grad_mse=3.975e-08 (44s)   progress 100/300, time left ~2h 17m 58s (est. finish Mon 08:08)
+    OVERALL  19.5% of all 523 runs done | time left ~52h 51m | est. finish Wed 2026-12-23 10:41
+[05:51:17] DONE sincos2d/lam1/tslu_0.45/seed6: val_mse=1.306e-05 grad_mse=1.533e-03 (51s)   progress 101/300, time left ~2h 17m 18s (est. finish Mon 08:08)
+    OVERALL  19.7% of all 523 runs done | time left ~52h 50m | est. finish Wed 2026-12-23 10:41
+[05:52:05] DONE sincos2d/lam1/tslu_0.52/seed6: val_mse=7.721e-06 grad_mse=9.985e-04 (48s)   progress 102/300, time left ~2h 16m 38s (est. finish Mon 08:08)
+    OVERALL  19.9% of all 523 runs done | time left ~52h 49m | est. finish Wed 2026-12-23 10:41
+[05:52:53] DONE sincos2d/lam1/tslu_0.58/seed6: val_mse=4.098e-06 grad_mse=6.049e-04 (48s)   progress 103/300, time left ~2h 15m 58s (est. finish Mon 08:08)
+    OVERALL  20.1% of all 523 runs done | time left ~52h 48m | est. finish Wed 2026-12-23 10:41
+[05:53:39] DONE sincos2d/lam1/tslu_0.65/seed6: val_mse=3.158e-06 grad_mse=3.788e-04 (46s)   progress 104/300, time left ~2h 15m 18s (est. finish Mon 08:08)
+    OVERALL  20.3% of all 523 runs done | time left ~52h 47m | est. finish Wed 2026-12-23 10:41
+[05:54:27] DONE sincos2d/lam1/tslu_0.7/seed6: val_mse=8.990e-04 grad_mse=5.342e-04 (48s)   progress 105/300, time left ~2h 14m 38s (est. finish Mon 08:09)
+    OVERALL  20.5% of all 523 runs done | time left ~52h 47m | est. finish Wed 2026-12-23 10:41
+[05:55:21] DONE sin1d/lam1/tslu_0.45/seed7: val_mse=6.399e-08 grad_mse=3.374e-06 (54s)   progress 106/300, time left ~2h 13m 59s (est. finish Mon 08:09)
+    OVERALL  20.7% of all 523 runs done | time left ~52h 46m | est. finish Wed 2026-12-23 10:41
+[05:56:09] DONE sin1d/lam1/tslu_0.52/seed7: val_mse=1.183e-04 grad_mse=4.569e-04 (49s)   progress 107/300, time left ~2h 13m 19s (est. finish Mon 08:09)
+    OVERALL  20.8% of all 523 runs done | time left ~52h 45m | est. finish Wed 2026-12-23 10:41
+[05:56:56] DONE sin1d/lam1/tslu_0.58/seed7: val_mse=7.710e-06 grad_mse=2.141e-05 (46s)   progress 108/300, time left ~2h 12m 38s (est. finish Mon 08:09)
+    OVERALL  21.0% of all 523 runs done | time left ~52h 44m | est. finish Wed 2026-12-23 10:41
+[05:57:39] DONE sin1d/lam1/tslu_0.65/seed7: val_mse=6.910e-07 grad_mse=3.240e-06 (44s)   progress 109/300, time left ~2h 11m 57s (est. finish Mon 08:09)
+    OVERALL  21.2% of all 523 runs done | time left ~52h 43m | est. finish Wed 2026-12-23 10:41
+[05:58:23] DONE sin1d/lam1/tslu_0.7/seed7: val_mse=1.241e-08 grad_mse=1.193e-06 (44s)   progress 110/300, time left ~2h 11m 16s (est. finish Mon 08:09)
+    OVERALL  21.4% of all 523 runs done | time left ~52h 43m | est. finish Wed 2026-12-23 10:41
+[05:59:16] DONE gauss1d/lam1/tslu_0.45/seed7: val_mse=3.532e-07 grad_mse=6.406e-07 (53s)   progress 111/300, time left ~2h 10m 37s (est. finish Mon 08:09)
+    OVERALL  21.6% of all 523 runs done | time left ~52h 42m | est. finish Wed 2026-12-23 10:41
+[06:00:05] DONE gauss1d/lam1/tslu_0.52/seed7: val_mse=1.506e-05 grad_mse=1.656e-05 (49s)   progress 112/300, time left ~2h 9m 57s (est. finish Mon 08:10)
+    OVERALL  21.8% of all 523 runs done | time left ~52h 41m | est. finish Wed 2026-12-23 10:41
+[06:00:52] DONE gauss1d/lam1/tslu_0.58/seed7: val_mse=7.143e-08 grad_mse=1.262e-07 (47s)   progress 113/300, time left ~2h 9m 17s (est. finish Mon 08:10)
+    OVERALL  22.0% of all 523 runs done | time left ~52h 40m | est. finish Wed 2026-12-23 10:41
+[06:01:37] DONE gauss1d/lam1/tslu_0.65/seed7: val_mse=4.443e-06 grad_mse=2.063e-06 (45s)   progress 114/300, time left ~2h 8m 36s (est. finish Mon 08:10)
+    OVERALL  22.2% of all 523 runs done | time left ~52h 39m | est. finish Wed 2026-12-23 10:41
+[06:02:21] DONE gauss1d/lam1/tslu_0.7/seed7: val_mse=4.432e-06 grad_mse=4.043e-06 (44s)   progress 115/300, time left ~2h 7m 55s (est. finish Mon 08:10)
+    OVERALL  22.4% of all 523 runs done | time left ~52h 39m | est. finish Wed 2026-12-23 10:41
+[06:03:14] DONE sincos2d/lam1/tslu_0.45/seed7: val_mse=4.184e-07 grad_mse=1.169e-04 (53s)   progress 116/300, time left ~2h 7m 16s (est. finish Mon 08:10)
+    OVERALL  22.6% of all 523 runs done | time left ~52h 38m | est. finish Wed 2026-12-23 10:41
+[06:04:02] DONE sincos2d/lam1/tslu_0.52/seed7: val_mse=1.504e-06 grad_mse=6.352e-05 (48s)   progress 117/300, time left ~2h 6m 35s (est. finish Mon 08:10)
+    OVERALL  22.8% of all 523 runs done | time left ~52h 37m | est. finish Wed 2026-12-23 10:41
+[06:04:51] DONE sincos2d/lam1/tslu_0.58/seed7: val_mse=5.292e-05 grad_mse=8.504e-05 (49s)   progress 118/300, time left ~2h 5m 55s (est. finish Mon 08:10)
+    OVERALL  22.9% of all 523 runs done | time left ~52h 36m | est. finish Wed 2026-12-23 10:41
+[06:05:38] DONE sincos2d/lam1/tslu_0.65/seed7: val_mse=4.585e-07 grad_mse=3.481e-05 (47s)   progress 119/300, time left ~2h 5m 15s (est. finish Mon 08:10)
+    OVERALL  23.1% of all 523 runs done | time left ~52h 35m | est. finish Wed 2026-12-23 10:41
+[06:06:25] DONE sincos2d/lam1/tslu_0.7/seed7: val_mse=4.297e-07 grad_mse=3.904e-05 (47s)   progress 120/300, time left ~2h 4m 34s (est. finish Mon 08:11)
+    OVERALL  23.3% of all 523 runs done | time left ~52h 35m | est. finish Wed 2026-12-23 10:41
+[06:07:19] DONE sin1d/lam1/tslu_0.45/seed8: val_mse=2.227e-06 grad_mse=1.228e-05 (54s)   progress 121/300, time left ~2h 3m 55s (est. finish Mon 08:11)
+    OVERALL  23.5% of all 523 runs done | time left ~52h 34m | est. finish Wed 2026-12-23 10:41
+[06:08:05] DONE sin1d/lam1/tslu_0.52/seed8: val_mse=1.875e-09 grad_mse=3.205e-07 (46s)   progress 122/300, time left ~2h 3m 14s (est. finish Mon 08:11)
+    OVERALL  23.7% of all 523 runs done | time left ~52h 33m | est. finish Wed 2026-12-23 10:41
+[06:08:50] DONE sin1d/lam1/tslu_0.58/seed8: val_mse=6.851e-05 grad_mse=1.794e-04 (45s)   progress 123/300, time left ~2h 2m 33s (est. finish Mon 08:11)
+    OVERALL  23.9% of all 523 runs done | time left ~52h 32m | est. finish Wed 2026-12-23 10:41
+[06:09:34] DONE sin1d/lam1/tslu_0.65/seed8: val_mse=5.228e-05 grad_mse=1.740e-04 (44s)   progress 124/300, time left ~2h 1m 52s (est. finish Mon 08:11)
+    OVERALL  24.1% of all 523 runs done | time left ~52h 31m | est. finish Wed 2026-12-23 10:41
+[06:10:21] DONE sin1d/lam1/tslu_0.7/seed8: val_mse=9.410e-08 grad_mse=9.485e-07 (48s)   progress 125/300, time left ~2h 1m 12s (est. finish Mon 08:11)
+    OVERALL  24.3% of all 523 runs done | time left ~52h 31m | est. finish Wed 2026-12-23 10:41
+[06:11:14] DONE gauss1d/lam1/tslu_0.45/seed8: val_mse=5.891e-08 grad_mse=1.719e-07 (53s)   progress 126/300, time left ~2h 0m 32s (est. finish Mon 08:11)
+    OVERALL  24.5% of all 523 runs done | time left ~52h 30m | est. finish Wed 2026-12-23 10:41
+[06:12:03] DONE gauss1d/lam1/tslu_0.52/seed8: val_mse=1.176e-09 grad_mse=4.711e-08 (49s)   progress 127/300, time left ~1h 59m 52s (est. finish Mon 08:11)
+    OVERALL  24.7% of all 523 runs done | time left ~52h 29m | est. finish Wed 2026-12-23 10:41
+[06:12:50] DONE gauss1d/lam1/tslu_0.58/seed8: val_mse=5.702e-08 grad_mse=8.207e-08 (47s)   progress 128/300, time left ~1h 59m 11s (est. finish Mon 08:12)
+    OVERALL  24.9% of all 523 runs done | time left ~52h 28m | est. finish Wed 2026-12-23 10:41
+[06:13:35] DONE gauss1d/lam1/tslu_0.65/seed8: val_mse=1.437e-05 grad_mse=8.649e-06 (46s)   progress 129/300, time left ~1h 58m 31s (est. finish Mon 08:12)
+    OVERALL  25.0% of all 523 runs done | time left ~52h 27m | est. finish Wed 2026-12-23 10:41
+[06:14:22] DONE gauss1d/lam1/tslu_0.7/seed8: val_mse=5.413e-06 grad_mse=2.098e-06 (46s)   progress 130/300, time left ~1h 57m 50s (est. finish Mon 08:12)
+    OVERALL  25.2% of all 523 runs done | time left ~52h 27m | est. finish Wed 2026-12-23 10:41
+[06:15:13] DONE sincos2d/lam1/tslu_0.45/seed8: val_mse=3.504e-04 grad_mse=2.168e-03 (52s)   progress 131/300, time left ~1h 57m 10s (est. finish Mon 08:12)
+    OVERALL  25.4% of all 523 runs done | time left ~52h 26m | est. finish Wed 2026-12-23 10:41
+[06:16:02] DONE sincos2d/lam1/tslu_0.52/seed8: val_mse=1.714e-05 grad_mse=1.499e-03 (49s)   progress 132/300, time left ~1h 56m 30s (est. finish Mon 08:12)
+    OVERALL  25.6% of all 523 runs done | time left ~52h 25m | est. finish Wed 2026-12-23 10:41
+[06:16:50] DONE sincos2d/lam1/tslu_0.58/seed8: val_mse=4.912e-06 grad_mse=5.161e-04 (48s)   progress 133/300, time left ~1h 55m 49s (est. finish Mon 08:12)
+    OVERALL  25.8% of all 523 runs done | time left ~52h 24m | est. finish Wed 2026-12-23 10:41
+[06:17:38] DONE sincos2d/lam1/tslu_0.65/seed8: val_mse=1.206e-05 grad_mse=2.019e-04 (48s)   progress 134/300, time left ~1h 55m 9s (est. finish Mon 08:12)
+    OVERALL  26.0% of all 523 runs done | time left ~52h 23m | est. finish Wed 2026-12-23 10:41
+[06:18:25] DONE sincos2d/lam1/tslu_0.7/seed8: val_mse=2.024e-06 grad_mse=1.885e-04 (47s)   progress 135/300, time left ~1h 54m 28s (est. finish Mon 08:12)
+    OVERALL  26.2% of all 523 runs done | time left ~52h 23m | est. finish Wed 2026-12-23 10:41
+[06:19:16] DONE sin1d/lam1/tslu_0.45/seed9: val_mse=1.834e-06 grad_mse=8.685e-06 (51s)   progress 136/300, time left ~1h 53m 48s (est. finish Mon 08:13)
+    OVERALL  26.4% of all 523 runs done | time left ~52h 22m | est. finish Wed 2026-12-23 10:41
+[06:20:02] DONE sin1d/lam1/tslu_0.52/seed9: val_mse=7.567e-05 grad_mse=3.720e-04 (46s)   progress 137/300, time left ~1h 53m 7s (est. finish Mon 08:13)
+    OVERALL  26.6% of all 523 runs done | time left ~52h 21m | est. finish Wed 2026-12-23 10:41
+[06:20:48] DONE sin1d/lam1/tslu_0.58/seed9: val_mse=6.279e-05 grad_mse=3.126e-04 (46s)   progress 138/300, time left ~1h 52m 26s (est. finish Mon 08:13)
+    OVERALL  26.8% of all 523 runs done | time left ~52h 20m | est. finish Wed 2026-12-23 10:41
+[06:21:35] DONE sin1d/lam1/tslu_0.65/seed9: val_mse=1.649e-07 grad_mse=8.447e-07 (47s)   progress 139/300, time left ~1h 51m 45s (est. finish Mon 08:13)
+    OVERALL  27.0% of all 523 runs done | time left ~52h 19m | est. finish Wed 2026-12-23 10:41
+[06:22:22] DONE sin1d/lam1/tslu_0.7/seed9: val_mse=4.718e-05 grad_mse=1.179e-04 (47s)   progress 140/300, time left ~1h 51m 4s (est. finish Mon 08:13)
+    OVERALL  27.2% of all 523 runs done | time left ~52h 19m | est. finish Wed 2026-12-23 10:41
+[06:23:16] DONE gauss1d/lam1/tslu_0.45/seed9: val_mse=1.038e-08 grad_mse=1.086e-07 (54s)   progress 141/300, time left ~1h 50m 25s (est. finish Mon 08:13)
+    OVERALL  27.3% of all 523 runs done | time left ~52h 18m | est. finish Wed 2026-12-23 10:41
+[06:24:07] DONE gauss1d/lam1/tslu_0.52/seed9: val_mse=2.177e-06 grad_mse=5.107e-07 (50s)   progress 142/300, time left ~1h 49m 45s (est. finish Mon 08:13)
+    OVERALL  27.5% of all 523 runs done | time left ~52h 17m | est. finish Wed 2026-12-23 10:41
+[06:24:54] DONE gauss1d/lam1/tslu_0.58/seed9: val_mse=4.639e-07 grad_mse=3.475e-07 (48s)   progress 143/300, time left ~1h 49m 4s (est. finish Mon 08:13)
+    OVERALL  27.7% of all 523 runs done | time left ~52h 16m | est. finish Wed 2026-12-23 10:41
+[06:25:42] DONE gauss1d/lam1/tslu_0.65/seed9: val_mse=3.197e-09 grad_mse=2.136e-08 (47s)   progress 144/300, time left ~1h 48m 23s (est. finish Mon 08:14)
+    OVERALL  27.9% of all 523 runs done | time left ~52h 16m | est. finish Wed 2026-12-23 10:41
+[06:26:27] DONE gauss1d/lam1/tslu_0.7/seed9: val_mse=1.335e-08 grad_mse=2.214e-08 (45s)   progress 145/300, time left ~1h 47m 42s (est. finish Mon 08:14)
+    OVERALL  28.1% of all 523 runs done | time left ~52h 15m | est. finish Wed 2026-12-23 10:41
+[06:27:18] DONE sincos2d/lam1/tslu_0.45/seed9: val_mse=1.345e-05 grad_mse=7.665e-04 (52s)   progress 146/300, time left ~1h 47m 2s (est. finish Mon 08:14)
+    OVERALL  28.3% of all 523 runs done | time left ~52h 14m | est. finish Wed 2026-12-23 10:41
+[06:28:08] DONE sincos2d/lam1/tslu_0.52/seed9: val_mse=2.606e-06 grad_mse=4.323e-04 (50s)   progress 147/300, time left ~1h 46m 21s (est. finish Mon 08:14)
+    OVERALL  28.5% of all 523 runs done | time left ~52h 13m | est. finish Wed 2026-12-23 10:41
+[06:28:56] DONE sincos2d/lam1/tslu_0.58/seed9: val_mse=2.198e-06 grad_mse=1.990e-04 (47s)   progress 148/300, time left ~1h 45m 40s (est. finish Mon 08:14)
+    OVERALL  28.7% of all 523 runs done | time left ~52h 12m | est. finish Wed 2026-12-23 10:41
+[06:29:43] DONE sincos2d/lam1/tslu_0.65/seed9: val_mse=4.920e-07 grad_mse=1.111e-04 (48s)   progress 149/300, time left ~1h 45m 0s (est. finish Mon 08:14)
+    OVERALL  28.9% of all 523 runs done | time left ~52h 12m | est. finish Wed 2026-12-23 10:41
+[06:30:27] DONE sincos2d/lam1/tslu_0.7/seed9: val_mse=4.885e-07 grad_mse=1.069e-04 (44s)   progress 150/300, time left ~1h 44m 18s (est. finish Mon 08:14)
+    OVERALL  29.1% of all 523 runs done | time left ~52h 11m | est. finish Wed 2026-12-23 10:41
+[06:31:18] DONE sin1d/lam1/tslu_0.45/seed10: val_mse=2.781e-07 grad_mse=3.181e-06 (51s)   progress 151/300, time left ~1h 43m 38s (est. finish Mon 08:14)
+    OVERALL  29.3% of all 523 runs done | time left ~52h 10m | est. finish Wed 2026-12-23 10:41
+[06:32:06] DONE sin1d/lam1/tslu_0.52/seed10: val_mse=8.880e-06 grad_mse=4.040e-05 (48s)   progress 152/300, time left ~1h 42m 57s (est. finish Mon 08:15)
+    OVERALL  29.4% of all 523 runs done | time left ~52h 09m | est. finish Wed 2026-12-23 10:41
+[06:32:54] DONE sin1d/lam1/tslu_0.58/seed10: val_mse=4.395e-06 grad_mse=2.065e-05 (48s)   progress 153/300, time left ~1h 42m 16s (est. finish Mon 08:15)
+    OVERALL  29.6% of all 523 runs done | time left ~52h 08m | est. finish Wed 2026-12-23 10:41
+[06:33:41] DONE sin1d/lam1/tslu_0.65/seed10: val_mse=1.577e-05 grad_mse=3.985e-05 (47s)   progress 154/300, time left ~1h 41m 35s (est. finish Mon 08:15)
+    OVERALL  29.8% of all 523 runs done | time left ~52h 08m | est. finish Wed 2026-12-23 10:41
+[06:34:27] DONE sin1d/lam1/tslu_0.7/seed10: val_mse=1.991e-08 grad_mse=3.451e-06 (46s)   progress 155/300, time left ~1h 40m 54s (est. finish Mon 08:15)
+    OVERALL  30.0% of all 523 runs done | time left ~52h 07m | est. finish Wed 2026-12-23 10:41
+[06:35:21] DONE gauss1d/lam1/tslu_0.45/seed10: val_mse=7.945e-09 grad_mse=1.345e-07 (53s)   progress 156/300, time left ~1h 40m 14s (est. finish Mon 08:15)
+    OVERALL  30.2% of all 523 runs done | time left ~52h 06m | est. finish Wed 2026-12-23 10:41
+[06:36:09] DONE gauss1d/lam1/tslu_0.52/seed10: val_mse=3.337e-10 grad_mse=3.898e-08 (48s)   progress 157/300, time left ~1h 39m 33s (est. finish Mon 08:15)
+    OVERALL  30.4% of all 523 runs done | time left ~52h 05m | est. finish Wed 2026-12-23 10:41
+[06:36:57] DONE gauss1d/lam1/tslu_0.58/seed10: val_mse=2.518e-10 grad_mse=2.875e-08 (48s)   progress 158/300, time left ~1h 38m 52s (est. finish Mon 08:15)
+    OVERALL  30.6% of all 523 runs done | time left ~52h 04m | est. finish Wed 2026-12-23 10:41
+[06:37:41] DONE gauss1d/lam1/tslu_0.65/seed10: val_mse=9.108e-07 grad_mse=1.046e-06 (44s)   progress 159/300, time left ~1h 38m 11s (est. finish Mon 08:15)
+    OVERALL  30.8% of all 523 runs done | time left ~52h 04m | est. finish Wed 2026-12-23 10:41
+[06:38:24] DONE gauss1d/lam1/tslu_0.7/seed10: val_mse=3.468e-10 grad_mse=2.839e-08 (43s)   progress 160/300, time left ~1h 37m 29s (est. finish Mon 08:15)
+    OVERALL  31.0% of all 523 runs done | time left ~52h 03m | est. finish Wed 2026-12-23 10:41
+[06:39:16] DONE sincos2d/lam1/tslu_0.45/seed10: val_mse=4.271e-04 grad_mse=9.508e-04 (52s)   progress 161/300, time left ~1h 36m 49s (est. finish Mon 08:16)
+    OVERALL  31.2% of all 523 runs done | time left ~52h 02m | est. finish Wed 2026-12-23 10:41
+[06:40:06] DONE sincos2d/lam1/tslu_0.52/seed10: val_mse=2.948e-06 grad_mse=5.035e-04 (50s)   progress 162/300, time left ~1h 36m 8s (est. finish Mon 08:16)
+    OVERALL  31.4% of all 523 runs done | time left ~52h 01m | est. finish Wed 2026-12-23 10:41
+[06:40:54] DONE sincos2d/lam1/tslu_0.58/seed10: val_mse=1.056e-06 grad_mse=1.936e-04 (48s)   progress 163/300, time left ~1h 35m 27s (est. finish Mon 08:16)
+    OVERALL  31.5% of all 523 runs done | time left ~52h 00m | est. finish Wed 2026-12-23 10:41
+[06:41:41] DONE sincos2d/lam1/tslu_0.65/seed10: val_mse=5.348e-06 grad_mse=1.203e-04 (47s)   progress 164/300, time left ~1h 34m 46s (est. finish Mon 08:16)
+    OVERALL  31.7% of all 523 runs done | time left ~52h 00m | est. finish Wed 2026-12-23 10:41
+[06:42:24] DONE sincos2d/lam1/tslu_0.7/seed10: val_mse=5.007e-06 grad_mse=1.131e-04 (43s)   progress 165/300, time left ~1h 34m 5s (est. finish Mon 08:16)
+    OVERALL  31.9% of all 523 runs done | time left ~51h 59m | est. finish Wed 2026-12-23 10:41
+[06:43:17] DONE sin1d/lam1/tslu_0.45/seed11: val_mse=5.103e-05 grad_mse=2.161e-04 (53s)   progress 166/300, time left ~1h 33m 24s (est. finish Mon 08:16)
+    OVERALL  32.1% of all 523 runs done | time left ~51h 58m | est. finish Wed 2026-12-23 10:41
+[06:44:06] DONE sin1d/lam1/tslu_0.52/seed11: val_mse=6.037e-08 grad_mse=8.555e-07 (49s)   progress 167/300, time left ~1h 32m 43s (est. finish Mon 08:16)
+    OVERALL  32.3% of all 523 runs done | time left ~51h 57m | est. finish Wed 2026-12-23 10:41
+[06:44:55] DONE sin1d/lam1/tslu_0.58/seed11: val_mse=4.327e-07 grad_mse=1.316e-06 (48s)   progress 168/300, time left ~1h 32m 2s (est. finish Mon 08:16)
+    OVERALL  32.5% of all 523 runs done | time left ~51h 56m | est. finish Wed 2026-12-23 10:41
+[06:45:42] DONE sin1d/lam1/tslu_0.65/seed11: val_mse=1.132e-05 grad_mse=4.400e-05 (47s)   progress 169/300, time left ~1h 31m 21s (est. finish Mon 08:17)
+    OVERALL  32.7% of all 523 runs done | time left ~51h 56m | est. finish Wed 2026-12-23 10:41
+[06:46:29] DONE sin1d/lam1/tslu_0.7/seed11: val_mse=2.386e-08 grad_mse=7.762e-07 (47s)   progress 170/300, time left ~1h 30m 40s (est. finish Mon 08:17)
+    OVERALL  32.9% of all 523 runs done | time left ~51h 55m | est. finish Wed 2026-12-23 10:41
+[06:47:22] DONE gauss1d/lam1/tslu_0.45/seed11: val_mse=2.033e-07 grad_mse=2.844e-07 (54s)   progress 171/300, time left ~1h 30m 0s (est. finish Mon 08:17)
+    OVERALL  33.1% of all 523 runs done | time left ~51h 54m | est. finish Wed 2026-12-23 10:41
+[06:48:10] DONE gauss1d/lam1/tslu_0.52/seed11: val_mse=1.025e-06 grad_mse=9.916e-07 (48s)   progress 172/300, time left ~1h 29m 19s (est. finish Mon 08:17)
+    OVERALL  33.3% of all 523 runs done | time left ~51h 53m | est. finish Wed 2026-12-23 10:41
+[06:48:56] DONE gauss1d/lam1/tslu_0.58/seed11: val_mse=2.374e-07 grad_mse=1.278e-07 (46s)   progress 173/300, time left ~1h 28m 37s (est. finish Mon 08:17)
+    OVERALL  33.5% of all 523 runs done | time left ~51h 52m | est. finish Wed 2026-12-23 10:41
+[06:49:40] DONE gauss1d/lam1/tslu_0.65/seed11: val_mse=2.713e-06 grad_mse=2.133e-06 (44s)   progress 174/300, time left ~1h 27m 56s (est. finish Mon 08:17)
+    OVERALL  33.7% of all 523 runs done | time left ~51h 51m | est. finish Wed 2026-12-23 10:41
+[06:50:26] DONE gauss1d/lam1/tslu_0.7/seed11: val_mse=7.888e-06 grad_mse=9.746e-06 (46s)   progress 175/300, time left ~1h 27m 14s (est. finish Mon 08:17)
+    OVERALL  33.8% of all 523 runs done | time left ~51h 51m | est. finish Wed 2026-12-23 10:41
+[06:51:20] DONE sincos2d/lam1/tslu_0.45/seed11: val_mse=6.387e-06 grad_mse=8.465e-04 (54s)   progress 176/300, time left ~1h 26m 34s (est. finish Mon 08:17)
+    OVERALL  34.0% of all 523 runs done | time left ~51h 50m | est. finish Wed 2026-12-23 10:41
+[06:52:08] DONE sincos2d/lam1/tslu_0.52/seed11: val_mse=5.123e-06 grad_mse=6.173e-04 (48s)   progress 177/300, time left ~1h 25m 53s (est. finish Mon 08:18)
+    OVERALL  34.2% of all 523 runs done | time left ~51h 49m | est. finish Wed 2026-12-23 10:41
+[06:52:56] DONE sincos2d/lam1/tslu_0.58/seed11: val_mse=1.926e-04 grad_mse=4.765e-04 (48s)   progress 178/300, time left ~1h 25m 12s (est. finish Mon 08:18)
+    OVERALL  34.4% of all 523 runs done | time left ~51h 48m | est. finish Wed 2026-12-23 10:41
+[06:53:42] DONE sincos2d/lam1/tslu_0.65/seed11: val_mse=1.697e-06 grad_mse=1.997e-04 (45s)   progress 179/300, time left ~1h 24m 30s (est. finish Mon 08:18)
+    OVERALL  34.6% of all 523 runs done | time left ~51h 48m | est. finish Wed 2026-12-23 10:41
+[06:54:28] DONE sincos2d/lam1/tslu_0.7/seed11: val_mse=1.345e-06 grad_mse=1.711e-04 (47s)   progress 180/300, time left ~1h 23m 49s (est. finish Mon 08:18)
+    OVERALL  34.8% of all 523 runs done | time left ~51h 47m | est. finish Wed 2026-12-23 10:41
+[06:55:22] DONE sin1d/lam1/tslu_0.45/seed12: val_mse=5.011e-08 grad_mse=1.585e-06 (54s)   progress 181/300, time left ~1h 23m 8s (est. finish Mon 08:18)
+    OVERALL  35.0% of all 523 runs done | time left ~51h 46m | est. finish Wed 2026-12-23 10:41
+[06:56:10] DONE sin1d/lam1/tslu_0.52/seed12: val_mse=1.514e-09 grad_mse=3.107e-07 (48s)   progress 182/300, time left ~1h 22m 27s (est. finish Mon 08:18)
+    OVERALL  35.2% of all 523 runs done | time left ~51h 45m | est. finish Wed 2026-12-23 10:41
+[06:56:58] DONE sin1d/lam1/tslu_0.58/seed12: val_mse=8.495e-08 grad_mse=5.826e-07 (48s)   progress 183/300, time left ~1h 21m 46s (est. finish Mon 08:18)
+    OVERALL  35.4% of all 523 runs done | time left ~51h 44m | est. finish Wed 2026-12-23 10:41
+[06:57:45] DONE sin1d/lam1/tslu_0.65/seed12: val_mse=8.237e-07 grad_mse=3.620e-06 (48s)   progress 184/300, time left ~1h 21m 5s (est. finish Mon 08:18)
+    OVERALL  35.6% of all 523 runs done | time left ~51h 44m | est. finish Wed 2026-12-23 10:41
+[06:58:32] DONE sin1d/lam1/tslu_0.7/seed12: val_mse=1.415e-07 grad_mse=1.074e-06 (47s)   progress 185/300, time left ~1h 20m 23s (est. finish Mon 08:18)
+    OVERALL  35.8% of all 523 runs done | time left ~51h 43m | est. finish Wed 2026-12-23 10:41
+[06:59:25] DONE gauss1d/lam1/tslu_0.45/seed12: val_mse=2.222e-09 grad_mse=6.306e-08 (52s)   progress 186/300, time left ~1h 19m 42s (est. finish Mon 08:19)
+    OVERALL  35.9% of all 523 runs done | time left ~51h 42m | est. finish Wed 2026-12-23 10:41
+[07:00:12] DONE gauss1d/lam1/tslu_0.52/seed12: val_mse=3.573e-10 grad_mse=4.612e-08 (47s)   progress 187/300, time left ~1h 19m 1s (est. finish Mon 08:19)
+    OVERALL  36.1% of all 523 runs done | time left ~51h 41m | est. finish Wed 2026-12-23 10:41
+[07:00:57] DONE gauss1d/lam1/tslu_0.58/seed12: val_mse=2.156e-10 grad_mse=1.989e-08 (46s)   progress 188/300, time left ~1h 18m 19s (est. finish Mon 08:19)
+    OVERALL  36.3% of all 523 runs done | time left ~51h 40m | est. finish Wed 2026-12-23 10:41
+[07:01:45] DONE gauss1d/lam1/tslu_0.65/seed12: val_mse=1.599e-10 grad_mse=1.520e-08 (47s)   progress 189/300, time left ~1h 17m 38s (est. finish Mon 08:19)
+    OVERALL  36.5% of all 523 runs done | time left ~51h 40m | est. finish Wed 2026-12-23 10:41
+[07:02:32] DONE gauss1d/lam1/tslu_0.7/seed12: val_mse=1.981e-08 grad_mse=4.314e-08 (47s)   progress 190/300, time left ~1h 16m 57s (est. finish Mon 08:19)
+    OVERALL  36.7% of all 523 runs done | time left ~51h 39m | est. finish Wed 2026-12-23 10:41
+[07:03:26] DONE sincos2d/lam1/tslu_0.45/seed12: val_mse=3.108e-06 grad_mse=3.456e-04 (54s)   progress 191/300, time left ~1h 16m 16s (est. finish Mon 08:19)
+    OVERALL  36.9% of all 523 runs done | time left ~51h 38m | est. finish Wed 2026-12-23 10:41
+[07:04:15] DONE sincos2d/lam1/tslu_0.52/seed12: val_mse=9.367e-07 grad_mse=1.707e-04 (49s)   progress 192/300, time left ~1h 15m 35s (est. finish Mon 08:19)
+    OVERALL  37.1% of all 523 runs done | time left ~51h 37m | est. finish Wed 2026-12-23 10:41
+[07:05:04] DONE sincos2d/lam1/tslu_0.58/seed12: val_mse=7.814e-04 grad_mse=2.853e-04 (48s)   progress 193/300, time left ~1h 14m 53s (est. finish Mon 08:19)
+    OVERALL  37.3% of all 523 runs done | time left ~51h 36m | est. finish Wed 2026-12-23 10:41
+[07:05:51] DONE sincos2d/lam1/tslu_0.65/seed12: val_mse=8.656e-05 grad_mse=1.222e-04 (47s)   progress 194/300, time left ~1h 14m 12s (est. finish Mon 08:20)
+    OVERALL  37.5% of all 523 runs done | time left ~51h 36m | est. finish Wed 2026-12-23 10:41
+[07:06:36] DONE sincos2d/lam1/tslu_0.7/seed12: val_mse=5.052e-04 grad_mse=4.094e-04 (45s)   progress 195/300, time left ~1h 13m 30s (est. finish Mon 08:20)
+    OVERALL  37.7% of all 523 runs done | time left ~51h 35m | est. finish Wed 2026-12-23 10:41
+[07:07:28] DONE sin1d/lam1/tslu_0.45/seed13: val_mse=1.194e-08 grad_mse=1.754e-06 (52s)   progress 196/300, time left ~1h 12m 49s (est. finish Mon 08:20)
+    OVERALL  37.9% of all 523 runs done | time left ~51h 34m | est. finish Wed 2026-12-23 10:41
+[07:08:15] DONE sin1d/lam1/tslu_0.52/seed13: val_mse=5.852e-05 grad_mse=1.554e-04 (47s)   progress 197/300, time left ~1h 12m 8s (est. finish Mon 08:20)
+    OVERALL  38.0% of all 523 runs done | time left ~51h 33m | est. finish Wed 2026-12-23 10:41
+[07:09:03] DONE sin1d/lam1/tslu_0.58/seed13: val_mse=8.487e-09 grad_mse=3.781e-07 (48s)   progress 198/300, time left ~1h 11m 26s (est. finish Mon 08:20)
+    OVERALL  38.2% of all 523 runs done | time left ~51h 32m | est. finish Wed 2026-12-23 10:41
+[07:09:50] DONE sin1d/lam1/tslu_0.65/seed13: val_mse=1.737e-09 grad_mse=4.727e-07 (47s)   progress 199/300, time left ~1h 10m 45s (est. finish Mon 08:20)
+    OVERALL  38.4% of all 523 runs done | time left ~51h 32m | est. finish Wed 2026-12-23 10:41
+[07:10:36] DONE sin1d/lam1/tslu_0.7/seed13: val_mse=4.330e-09 grad_mse=4.169e-07 (46s)   progress 200/300, time left ~1h 10m 3s (est. finish Mon 08:20)
+    OVERALL  38.6% of all 523 runs done | time left ~51h 31m | est. finish Wed 2026-12-23 10:41
+[07:11:28] DONE gauss1d/lam1/tslu_0.45/seed13: val_mse=3.945e-06 grad_mse=1.799e-06 (52s)   progress 201/300, time left ~1h 9m 22s (est. finish Mon 08:20)
+    OVERALL  38.8% of all 523 runs done | time left ~51h 30m | est. finish Wed 2026-12-23 10:41
+[07:12:15] DONE gauss1d/lam1/tslu_0.52/seed13: val_mse=1.651e-08 grad_mse=3.331e-08 (47s)   progress 202/300, time left ~1h 8m 40s (est. finish Mon 08:20)
+    OVERALL  39.0% of all 523 runs done | time left ~51h 29m | est. finish Wed 2026-12-23 10:41
+[07:13:03] DONE gauss1d/lam1/tslu_0.58/seed13: val_mse=1.318e-05 grad_mse=1.462e-05 (48s)   progress 203/300, time left ~1h 7m 59s (est. finish Mon 08:21)
+    OVERALL  39.2% of all 523 runs done | time left ~51h 28m | est. finish Wed 2026-12-23 10:41
+[07:13:50] DONE gauss1d/lam1/tslu_0.65/seed13: val_mse=1.152e-07 grad_mse=1.263e-07 (47s)   progress 204/300, time left ~1h 7m 17s (est. finish Mon 08:21)
+    OVERALL  39.4% of all 523 runs done | time left ~51h 28m | est. finish Wed 2026-12-23 10:41
+[07:14:36] DONE gauss1d/lam1/tslu_0.7/seed13: val_mse=7.416e-09 grad_mse=2.466e-08 (47s)   progress 205/300, time left ~1h 6m 36s (est. finish Mon 08:21)
+    OVERALL  39.6% of all 523 runs done | time left ~51h 27m | est. finish Wed 2026-12-23 10:41
+[07:15:30] DONE sincos2d/lam1/tslu_0.45/seed13: val_mse=4.255e-06 grad_mse=4.493e-04 (54s)   progress 206/300, time left ~1h 5m 55s (est. finish Mon 08:21)
+    OVERALL  39.8% of all 523 runs done | time left ~51h 26m | est. finish Wed 2026-12-23 10:41
+[07:16:19] DONE sincos2d/lam1/tslu_0.52/seed13: val_mse=2.231e-05 grad_mse=3.418e-04 (48s)   progress 207/300, time left ~1h 5m 13s (est. finish Mon 08:21)
+    OVERALL  40.0% of all 523 runs done | time left ~51h 25m | est. finish Wed 2026-12-23 10:42
+[07:17:06] DONE sincos2d/lam1/tslu_0.58/seed13: val_mse=1.668e-04 grad_mse=1.839e-04 (48s)   progress 208/300, time left ~1h 4m 32s (est. finish Mon 08:21)
+    OVERALL  40.2% of all 523 runs done | time left ~51h 24m | est. finish Wed 2026-12-23 10:41
+[07:17:50] DONE sincos2d/lam1/tslu_0.65/seed13: val_mse=2.012e-05 grad_mse=8.315e-05 (44s)   progress 209/300, time left ~1h 3m 50s (est. finish Mon 08:21)
+    OVERALL  40.3% of all 523 runs done | time left ~51h 24m | est. finish Wed 2026-12-23 10:41
+[07:18:34] DONE sincos2d/lam1/tslu_0.7/seed13: val_mse=3.310e-07 grad_mse=8.171e-05 (43s)   progress 210/300, time left ~1h 3m 8s (est. finish Mon 08:21)
+    OVERALL  40.5% of all 523 runs done | time left ~51h 23m | est. finish Wed 2026-12-23 10:41
+[07:19:27] DONE sin1d/lam1/tslu_0.45/seed14: val_mse=6.513e-07 grad_mse=2.032e-06 (54s)   progress 211/300, time left ~1h 2m 27s (est. finish Mon 08:21)
+    OVERALL  40.7% of all 523 runs done | time left ~51h 22m | est. finish Wed 2026-12-23 10:41
+[07:20:15] DONE sin1d/lam1/tslu_0.52/seed14: val_mse=1.573e-04 grad_mse=5.645e-04 (48s)   progress 212/300, time left ~1h 1m 45s (est. finish Mon 08:22)
+    OVERALL  40.9% of all 523 runs done | time left ~51h 21m | est. finish Wed 2026-12-23 10:41
+[07:21:02] DONE sin1d/lam1/tslu_0.58/seed14: val_mse=1.367e-06 grad_mse=9.059e-06 (47s)   progress 213/300, time left ~1h 1m 3s (est. finish Mon 08:22)
+    OVERALL  41.1% of all 523 runs done | time left ~51h 20m | est. finish Wed 2026-12-23 10:41
+[07:21:49] DONE sin1d/lam1/tslu_0.65/seed14: val_mse=6.276e-05 grad_mse=1.319e-04 (47s)   progress 214/300, time left ~1h 0m 22s (est. finish Mon 08:22)
+    OVERALL  41.3% of all 523 runs done | time left ~51h 20m | est. finish Wed 2026-12-23 10:41
+[07:22:35] DONE sin1d/lam1/tslu_0.7/seed14: val_mse=2.168e-07 grad_mse=1.737e-06 (45s)   progress 215/300, time left ~59m 40s (est. finish Mon 08:22)
+    OVERALL  41.5% of all 523 runs done | time left ~51h 19m | est. finish Wed 2026-12-23 10:41
+[07:23:29] DONE gauss1d/lam1/tslu_0.45/seed14: val_mse=1.745e-09 grad_mse=8.475e-08 (54s)   progress 216/300, time left ~58m 59s (est. finish Mon 08:22)
+    OVERALL  41.7% of all 523 runs done | time left ~51h 18m | est. finish Wed 2026-12-23 10:41
+[07:24:18] DONE gauss1d/lam1/tslu_0.52/seed14: val_mse=4.807e-07 grad_mse=2.361e-07 (49s)   progress 217/300, time left ~58m 17s (est. finish Mon 08:22)
+    OVERALL  41.9% of all 523 runs done | time left ~51h 17m | est. finish Wed 2026-12-23 10:41
+[07:25:01] DONE gauss1d/lam1/tslu_0.58/seed14: val_mse=3.189e-09 grad_mse=4.622e-08 (44s)   progress 218/300, time left ~57m 35s (est. finish Mon 08:22)
+    OVERALL  42.1% of all 523 runs done | time left ~51h 16m | est. finish Wed 2026-12-23 10:41
+[07:25:48] DONE gauss1d/lam1/tslu_0.65/seed14: val_mse=1.519e-10 grad_mse=1.400e-08 (47s)   progress 219/300, time left ~56m 53s (est. finish Mon 08:22)
+    OVERALL  42.3% of all 523 runs done | time left ~51h 16m | est. finish Wed 2026-12-23 10:41
+[07:26:34] DONE gauss1d/lam1/tslu_0.7/seed14: val_mse=1.445e-09 grad_mse=2.730e-08 (46s)   progress 220/300, time left ~56m 11s (est. finish Mon 08:22)
+    OVERALL  42.4% of all 523 runs done | time left ~51h 15m | est. finish Wed 2026-12-23 10:41
+[07:27:29] DONE sincos2d/lam1/tslu_0.45/seed14: val_mse=3.285e-06 grad_mse=4.366e-04 (55s)   progress 221/300, time left ~55m 30s (est. finish Mon 08:22)
+    OVERALL  42.6% of all 523 runs done | time left ~51h 14m | est. finish Wed 2026-12-23 10:41
+[07:28:15] DONE sincos2d/lam1/tslu_0.52/seed14: val_mse=2.130e-06 grad_mse=2.392e-04 (47s)   progress 222/300, time left ~54m 48s (est. finish Mon 08:23)
+    OVERALL  42.8% of all 523 runs done | time left ~51h 13m | est. finish Wed 2026-12-23 10:41
+[07:28:59] DONE sincos2d/lam1/tslu_0.58/seed14: val_mse=2.624e-06 grad_mse=7.659e-05 (43s)   progress 223/300, time left ~54m 6s (est. finish Mon 08:23)
+    OVERALL  43.0% of all 523 runs done | time left ~51h 12m | est. finish Wed 2026-12-23 10:41
+[07:29:42] DONE sincos2d/lam1/tslu_0.65/seed14: val_mse=2.942e-07 grad_mse=4.854e-05 (44s)   progress 224/300, time left ~53m 24s (est. finish Mon 08:23)
+    OVERALL  43.2% of all 523 runs done | time left ~51h 12m | est. finish Wed 2026-12-23 10:41
+[07:30:28] DONE sincos2d/lam1/tslu_0.7/seed14: val_mse=1.091e-04 grad_mse=1.034e-04 (46s)   progress 225/300, time left ~52m 42s (est. finish Mon 08:23)
+    OVERALL  43.4% of all 523 runs done | time left ~51h 11m | est. finish Wed 2026-12-23 10:41
+[07:31:22] DONE sin1d/lam1/tslu_0.45/seed15: val_mse=2.275e-07 grad_mse=3.014e-06 (53s)   progress 226/300, time left ~52m 1s (est. finish Mon 08:23)
+    OVERALL  43.6% of all 523 runs done | time left ~51h 10m | est. finish Wed 2026-12-23 10:41
+[07:32:13] DONE sin1d/lam1/tslu_0.52/seed15: val_mse=4.024e-05 grad_mse=1.119e-04 (51s)   progress 227/300, time left ~51m 19s (est. finish Mon 08:23)
+    OVERALL  43.8% of all 523 runs done | time left ~51h 09m | est. finish Wed 2026-12-23 10:41
+[07:33:01] DONE sin1d/lam1/tslu_0.58/seed15: val_mse=3.980e-07 grad_mse=2.783e-06 (48s)   progress 228/300, time left ~50m 38s (est. finish Mon 08:23)
+    OVERALL  44.0% of all 523 runs done | time left ~51h 08m | est. finish Wed 2026-12-23 10:41
+[07:33:47] DONE sin1d/lam1/tslu_0.65/seed15: val_mse=2.513e-06 grad_mse=8.529e-06 (46s)   progress 229/300, time left ~49m 56s (est. finish Mon 08:23)
+    OVERALL  44.2% of all 523 runs done | time left ~51h 08m | est. finish Wed 2026-12-23 10:41
+[07:34:34] DONE sin1d/lam1/tslu_0.7/seed15: val_mse=1.461e-07 grad_mse=3.150e-06 (46s)   progress 230/300, time left ~49m 14s (est. finish Mon 08:23)
+    OVERALL  44.4% of all 523 runs done | time left ~51h 07m | est. finish Wed 2026-12-23 10:41
+[07:35:27] DONE gauss1d/lam1/tslu_0.45/seed15: val_mse=2.364e-08 grad_mse=1.276e-07 (53s)   progress 231/300, time left ~48m 32s (est. finish Mon 08:23)
+    OVERALL  44.6% of all 523 runs done | time left ~51h 06m | est. finish Wed 2026-12-23 10:41
+[07:36:12] DONE gauss1d/lam1/tslu_0.52/seed15: val_mse=7.398e-10 grad_mse=4.689e-08 (46s)   progress 232/300, time left ~47m 50s (est. finish Mon 08:24)
+    OVERALL  44.7% of all 523 runs done | time left ~51h 05m | est. finish Wed 2026-12-23 10:41
+[07:36:58] DONE gauss1d/lam1/tslu_0.58/seed15: val_mse=2.229e-07 grad_mse=2.098e-07 (45s)   progress 233/300, time left ~47m 8s (est. finish Mon 08:24)
+    OVERALL  44.9% of all 523 runs done | time left ~51h 04m | est. finish Wed 2026-12-23 10:41
+[07:37:45] DONE gauss1d/lam1/tslu_0.65/seed15: val_mse=2.499e-10 grad_mse=2.207e-08 (47s)   progress 234/300, time left ~46m 26s (est. finish Mon 08:24)
+    OVERALL  45.1% of all 523 runs done | time left ~51h 04m | est. finish Wed 2026-12-23 10:41
+[07:38:32] DONE gauss1d/lam1/tslu_0.7/seed15: val_mse=2.446e-09 grad_mse=2.072e-08 (47s)   progress 235/300, time left ~45m 44s (est. finish Mon 08:24)
+    OVERALL  45.3% of all 523 runs done | time left ~51h 03m | est. finish Wed 2026-12-23 10:41
+[07:39:28] DONE sincos2d/lam1/tslu_0.45/seed15: val_mse=2.565e-05 grad_mse=1.830e-03 (56s)   progress 236/300, time left ~45m 3s (est. finish Mon 08:24)
+    OVERALL  45.5% of all 523 runs done | time left ~51h 02m | est. finish Wed 2026-12-23 10:41
+[07:40:14] DONE sincos2d/lam1/tslu_0.52/seed15: val_mse=9.227e-06 grad_mse=1.114e-03 (47s)   progress 237/300, time left ~44m 21s (est. finish Mon 08:24)
+    OVERALL  45.7% of all 523 runs done | time left ~51h 01m | est. finish Wed 2026-12-23 10:41
+[07:41:01] DONE sincos2d/lam1/tslu_0.58/seed15: val_mse=3.152e-06 grad_mse=3.757e-04 (46s)   progress 238/300, time left ~43m 39s (est. finish Mon 08:24)
+    OVERALL  45.9% of all 523 runs done | time left ~51h 00m | est. finish Wed 2026-12-23 10:41
+[07:41:47] DONE sincos2d/lam1/tslu_0.65/seed15: val_mse=2.072e-06 grad_mse=2.855e-04 (46s)   progress 239/300, time left ~42m 57s (est. finish Mon 08:24)
+    OVERALL  46.1% of all 523 runs done | time left ~51h 00m | est. finish Wed 2026-12-23 10:41
+[07:42:33] DONE sincos2d/lam1/tslu_0.7/seed15: val_mse=2.962e-06 grad_mse=2.813e-04 (46s)   progress 240/300, time left ~42m 15s (est. finish Mon 08:24)
+    OVERALL  46.3% of all 523 runs done | time left ~50h 59m | est. finish Wed 2026-12-23 10:41
+[07:43:27] DONE sin1d/lam1/tslu_0.45/seed16: val_mse=2.534e-07 grad_mse=2.872e-06 (54s)   progress 241/300, time left ~41m 33s (est. finish Mon 08:25)
+    OVERALL  46.5% of all 523 runs done | time left ~50h 58m | est. finish Wed 2026-12-23 10:41
+[07:44:17] DONE sin1d/lam1/tslu_0.52/seed16: val_mse=9.641e-06 grad_mse=5.516e-05 (50s)   progress 242/300, time left ~40m 51s (est. finish Mon 08:25)
+    OVERALL  46.7% of all 523 runs done | time left ~50h 57m | est. finish Wed 2026-12-23 10:41
+[07:45:05] DONE sin1d/lam1/tslu_0.58/seed16: val_mse=3.109e-05 grad_mse=1.935e-04 (48s)   progress 243/300, time left ~40m 9s (est. finish Mon 08:25)
+    OVERALL  46.8% of all 523 runs done | time left ~50h 56m | est. finish Wed 2026-12-23 10:41
+[07:45:52] DONE sin1d/lam1/tslu_0.65/seed16: val_mse=5.902e-06 grad_mse=4.282e-05 (47s)   progress 244/300, time left ~39m 27s (est. finish Mon 08:25)
+    OVERALL  47.0% of all 523 runs done | time left ~50h 56m | est. finish Wed 2026-12-23 10:41
+[07:46:36] DONE sin1d/lam1/tslu_0.7/seed16: val_mse=1.643e-07 grad_mse=1.681e-06 (44s)   progress 245/300, time left ~38m 45s (est. finish Mon 08:25)
+    OVERALL  47.2% of all 523 runs done | time left ~50h 55m | est. finish Wed 2026-12-23 10:41
+[07:47:28] DONE gauss1d/lam1/tslu_0.45/seed16: val_mse=8.030e-09 grad_mse=8.394e-08 (52s)   progress 246/300, time left ~38m 3s (est. finish Mon 08:25)
+    OVERALL  47.4% of all 523 runs done | time left ~50h 54m | est. finish Wed 2026-12-23 10:41
+[07:48:15] DONE gauss1d/lam1/tslu_0.52/seed16: val_mse=6.224e-07 grad_mse=3.302e-07 (47s)   progress 247/300, time left ~37m 21s (est. finish Mon 08:25)
+    OVERALL  47.6% of all 523 runs done | time left ~50h 53m | est. finish Wed 2026-12-23 10:41
+[07:49:03] DONE gauss1d/lam1/tslu_0.58/seed16: val_mse=1.940e-09 grad_mse=2.600e-08 (48s)   progress 248/300, time left ~36m 39s (est. finish Mon 08:25)
+    OVERALL  47.8% of all 523 runs done | time left ~50h 52m | est. finish Wed 2026-12-23 10:41
+[07:49:51] DONE gauss1d/lam1/tslu_0.65/seed16: val_mse=3.784e-09 grad_mse=2.314e-08 (48s)   progress 249/300, time left ~35m 57s (est. finish Mon 08:25)
+    OVERALL  48.0% of all 523 runs done | time left ~50h 52m | est. finish Wed 2026-12-23 10:41
+[07:50:37] DONE gauss1d/lam1/tslu_0.7/seed16: val_mse=9.577e-09 grad_mse=2.537e-08 (46s)   progress 250/300, time left ~35m 15s (est. finish Mon 08:25)
+    OVERALL  48.2% of all 523 runs done | time left ~50h 51m | est. finish Wed 2026-12-23 10:41
+[07:51:31] DONE sincos2d/lam1/tslu_0.45/seed16: val_mse=2.947e-04 grad_mse=4.662e-04 (54s)   progress 251/300, time left ~34m 33s (est. finish Mon 08:26)
+    OVERALL  48.4% of all 523 runs done | time left ~50h 50m | est. finish Wed 2026-12-23 10:41
+[07:52:19] DONE sincos2d/lam1/tslu_0.52/seed16: val_mse=2.574e-05 grad_mse=2.289e-04 (48s)   progress 252/300, time left ~33m 51s (est. finish Mon 08:26)
+    OVERALL  48.6% of all 523 runs done | time left ~50h 49m | est. finish Wed 2026-12-23 10:41
+[07:53:07] DONE sincos2d/lam1/tslu_0.58/seed16: val_mse=8.872e-05 grad_mse=9.969e-05 (48s)   progress 253/300, time left ~33m 9s (est. finish Mon 08:26)
+    OVERALL  48.8% of all 523 runs done | time left ~50h 48m | est. finish Wed 2026-12-23 10:41
+[07:53:53] DONE sincos2d/lam1/tslu_0.65/seed16: val_mse=3.387e-07 grad_mse=4.186e-05 (46s)   progress 254/300, time left ~32m 27s (est. finish Mon 08:26)
+    OVERALL  48.9% of all 523 runs done | time left ~50h 48m | est. finish Wed 2026-12-23 10:41
+[07:54:38] DONE sincos2d/lam1/tslu_0.7/seed16: val_mse=1.241e-05 grad_mse=4.657e-05 (46s)   progress 255/300, time left ~31m 45s (est. finish Mon 08:26)
+    OVERALL  49.1% of all 523 runs done | time left ~50h 47m | est. finish Wed 2026-12-23 10:41
+[07:55:32] DONE sin1d/lam1/tslu_0.45/seed17: val_mse=1.594e-08 grad_mse=3.547e-06 (54s)   progress 256/300, time left ~31m 3s (est. finish Mon 08:26)
+    OVERALL  49.3% of all 523 runs done | time left ~50h 46m | est. finish Wed 2026-12-23 10:41
+[07:56:21] DONE sin1d/lam1/tslu_0.52/seed17: val_mse=4.351e-07 grad_mse=5.064e-06 (49s)   progress 257/300, time left ~30m 21s (est. finish Mon 08:26)
+    OVERALL  49.5% of all 523 runs done | time left ~50h 45m | est. finish Wed 2026-12-23 10:41
+[07:57:08] DONE sin1d/lam1/tslu_0.58/seed17: val_mse=4.977e-07 grad_mse=3.837e-06 (48s)   progress 258/300, time left ~29m 39s (est. finish Mon 08:26)
+    OVERALL  49.7% of all 523 runs done | time left ~50h 44m | est. finish Wed 2026-12-23 10:41
+[07:57:53] DONE sin1d/lam1/tslu_0.65/seed17: val_mse=2.386e-06 grad_mse=9.395e-06 (44s)   progress 259/300, time left ~28m 57s (est. finish Mon 08:26)
+    OVERALL  49.9% of all 523 runs done | time left ~50h 44m | est. finish Wed 2026-12-23 10:41
+[07:58:36] DONE sin1d/lam1/tslu_0.7/seed17: val_mse=3.175e-06 grad_mse=1.675e-05 (43s)   progress 260/300, time left ~28m 14s (est. finish Mon 08:26)
+    OVERALL  50.1% of all 523 runs done | time left ~50h 43m | est. finish Wed 2026-12-23 10:41
+[07:59:28] DONE gauss1d/lam1/tslu_0.45/seed17: val_mse=1.751e-09 grad_mse=2.039e-07 (52s)   progress 261/300, time left ~27m 32s (est. finish Mon 08:27)
+    OVERALL  50.3% of all 523 runs done | time left ~50h 42m | est. finish Wed 2026-12-23 10:41
+[08:00:18] DONE gauss1d/lam1/tslu_0.52/seed17: val_mse=6.594e-10 grad_mse=6.123e-08 (50s)   progress 262/300, time left ~26m 50s (est. finish Mon 08:27)
+    OVERALL  50.5% of all 523 runs done | time left ~50h 41m | est. finish Wed 2026-12-23 10:41
+[08:01:07] DONE gauss1d/lam1/tslu_0.58/seed17: val_mse=1.082e-08 grad_mse=4.266e-08 (49s)   progress 263/300, time left ~26m 8s (est. finish Mon 08:27)
+    OVERALL  50.7% of all 523 runs done | time left ~50h 40m | est. finish Wed 2026-12-23 10:41
+[08:01:54] DONE gauss1d/lam1/tslu_0.65/seed17: val_mse=6.459e-07 grad_mse=5.526e-07 (47s)   progress 264/300, time left ~25m 26s (est. finish Mon 08:27)
+    OVERALL  50.9% of all 523 runs done | time left ~50h 40m | est. finish Wed 2026-12-23 10:41
+[08:02:41] DONE gauss1d/lam1/tslu_0.7/seed17: val_mse=1.195e-10 grad_mse=1.470e-08 (47s)   progress 265/300, time left ~24m 43s (est. finish Mon 08:27)
+    OVERALL  51.1% of all 523 runs done | time left ~50h 39m | est. finish Wed 2026-12-23 10:41
+[08:03:34] DONE sincos2d/lam1/tslu_0.45/seed17: val_mse=2.455e-06 grad_mse=5.133e-04 (53s)   progress 266/300, time left ~24m 1s (est. finish Mon 08:27)
+    OVERALL  51.2% of all 523 runs done | time left ~50h 38m | est. finish Wed 2026-12-23 10:41
+[08:04:23] DONE sincos2d/lam1/tslu_0.52/seed17: val_mse=1.743e-06 grad_mse=3.468e-04 (49s)   progress 267/300, time left ~23m 19s (est. finish Mon 08:27)
+    OVERALL  51.4% of all 523 runs done | time left ~50h 37m | est. finish Wed 2026-12-23 10:41
+[08:05:07] DONE sincos2d/lam1/tslu_0.58/seed17: val_mse=5.310e-07 grad_mse=1.343e-04 (45s)   progress 268/300, time left ~22m 37s (est. finish Mon 08:27)
+    OVERALL  51.6% of all 523 runs done | time left ~50h 36m | est. finish Wed 2026-12-23 10:41
+[08:05:51] DONE sincos2d/lam1/tslu_0.65/seed17: val_mse=4.852e-04 grad_mse=1.614e-04 (44s)   progress 269/300, time left ~21m 55s (est. finish Mon 08:27)
+    OVERALL  51.8% of all 523 runs done | time left ~50h 36m | est. finish Wed 2026-12-23 10:41
+[08:06:39] DONE sincos2d/lam1/tslu_0.7/seed17: val_mse=3.503e-07 grad_mse=7.095e-05 (48s)   progress 270/300, time left ~21m 12s (est. finish Mon 08:27)
+    OVERALL  52.0% of all 523 runs done | time left ~50h 35m | est. finish Wed 2026-12-23 10:41
+[08:07:33] DONE sin1d/lam1/tslu_0.45/seed18: val_mse=1.654e-06 grad_mse=6.791e-06 (53s)   progress 271/300, time left ~20m 30s (est. finish Mon 08:28)
+    OVERALL  52.2% of all 523 runs done | time left ~50h 34m | est. finish Wed 2026-12-23 10:41
+[08:08:22] DONE sin1d/lam1/tslu_0.52/seed18: val_mse=1.526e-06 grad_mse=5.222e-06 (49s)   progress 272/300, time left ~19m 48s (est. finish Mon 08:28)
+    OVERALL  52.4% of all 523 runs done | time left ~50h 33m | est. finish Wed 2026-12-23 10:41
+[08:09:07] DONE sin1d/lam1/tslu_0.58/seed18: val_mse=2.653e-06 grad_mse=7.270e-06 (45s)   progress 273/300, time left ~19m 6s (est. finish Mon 08:28)
+    OVERALL  52.6% of all 523 runs done | time left ~50h 32m | est. finish Wed 2026-12-23 10:41
+[08:09:51] DONE sin1d/lam1/tslu_0.65/seed18: val_mse=7.354e-06 grad_mse=3.092e-05 (43s)   progress 274/300, time left ~18m 23s (est. finish Mon 08:28)
+    OVERALL  52.8% of all 523 runs done | time left ~50h 31m | est. finish Wed 2026-12-23 10:41
+[08:10:36] DONE sin1d/lam1/tslu_0.7/seed18: val_mse=2.539e-09 grad_mse=1.379e-06 (46s)   progress 275/300, time left ~17m 41s (est. finish Mon 08:28)
+    OVERALL  53.0% of all 523 runs done | time left ~50h 31m | est. finish Wed 2026-12-23 10:41
+[08:11:30] DONE gauss1d/lam1/tslu_0.45/seed18: val_mse=2.721e-08 grad_mse=1.239e-07 (53s)   progress 276/300, time left ~16m 59s (est. finish Mon 08:28)
+    OVERALL  53.2% of all 523 runs done | time left ~50h 30m | est. finish Wed 2026-12-23 10:41
+[08:12:18] DONE gauss1d/lam1/tslu_0.52/seed18: val_mse=7.273e-08 grad_mse=7.949e-08 (48s)   progress 277/300, time left ~16m 16s (est. finish Mon 08:28)
+    OVERALL  53.3% of all 523 runs done | time left ~50h 29m | est. finish Wed 2026-12-23 10:41
+[08:13:06] DONE gauss1d/lam1/tslu_0.58/seed18: val_mse=4.312e-09 grad_mse=2.989e-08 (48s)   progress 278/300, time left ~15m 34s (est. finish Mon 08:28)
+    OVERALL  53.5% of all 523 runs done | time left ~50h 28m | est. finish Wed 2026-12-23 10:41
+[08:13:53] DONE gauss1d/lam1/tslu_0.65/seed18: val_mse=5.364e-10 grad_mse=3.716e-08 (47s)   progress 279/300, time left ~14m 52s (est. finish Mon 08:28)
+    OVERALL  53.7% of all 523 runs done | time left ~50h 27m | est. finish Wed 2026-12-23 10:41
+[08:14:40] DONE gauss1d/lam1/tslu_0.7/seed18: val_mse=7.963e-07 grad_mse=6.258e-07 (47s)   progress 280/300, time left ~14m 9s (est. finish Mon 08:28)
+    OVERALL  53.9% of all 523 runs done | time left ~50h 27m | est. finish Wed 2026-12-23 10:41
+[08:15:32] DONE sincos2d/lam1/tslu_0.45/seed18: val_mse=2.571e-06 grad_mse=3.918e-04 (53s)   progress 281/300, time left ~13m 27s (est. finish Mon 08:28)
+    OVERALL  54.1% of all 523 runs done | time left ~50h 26m | est. finish Wed 2026-12-23 10:41
+[08:16:19] DONE sincos2d/lam1/tslu_0.52/seed18: val_mse=7.569e-07 grad_mse=2.285e-04 (46s)   progress 282/300, time left ~12m 44s (est. finish Mon 08:29)
+    OVERALL  54.3% of all 523 runs done | time left ~50h 25m | est. finish Wed 2026-12-23 10:41
+[08:17:04] DONE sincos2d/lam1/tslu_0.58/seed18: val_mse=1.683e-05 grad_mse=1.070e-04 (45s)   progress 283/300, time left ~12m 2s (est. finish Mon 08:29)
+    OVERALL  54.5% of all 523 runs done | time left ~50h 24m | est. finish Wed 2026-12-23 10:41
+[08:17:50] DONE sincos2d/lam1/tslu_0.65/seed18: val_mse=2.691e-07 grad_mse=6.273e-05 (46s)   progress 284/300, time left ~11m 20s (est. finish Mon 08:29)
+    OVERALL  54.7% of all 523 runs done | time left ~50h 23m | est. finish Wed 2026-12-23 10:41
+[08:18:37] DONE sincos2d/lam1/tslu_0.7/seed18: val_mse=4.350e-07 grad_mse=7.066e-05 (47s)   progress 285/300, time left ~10m 37s (est. finish Mon 08:29)
+    OVERALL  54.9% of all 523 runs done | time left ~50h 23m | est. finish Wed 2026-12-23 10:41
+[08:19:32] DONE sin1d/lam1/tslu_0.45/seed19: val_mse=1.464e-05 grad_mse=8.826e-05 (54s)   progress 286/300, time left ~9m 55s (est. finish Mon 08:29)
+    OVERALL  55.1% of all 523 runs done | time left ~50h 22m | est. finish Wed 2026-12-23 10:41
+[08:20:21] DONE sin1d/lam1/tslu_0.52/seed19: val_mse=2.806e-05 grad_mse=1.448e-04 (49s)   progress 287/300, time left ~9m 12s (est. finish Mon 08:29)
+    OVERALL  55.3% of all 523 runs done | time left ~50h 21m | est. finish Wed 2026-12-23 10:41
+[08:21:05] DONE sin1d/lam1/tslu_0.58/seed19: val_mse=1.536e-06 grad_mse=8.090e-06 (44s)   progress 288/300, time left ~8m 30s (est. finish Mon 08:29)
+    OVERALL  55.4% of all 523 runs done | time left ~50h 20m | est. finish Wed 2026-12-23 10:41
+[08:21:52] DONE sin1d/lam1/tslu_0.65/seed19: val_mse=2.505e-09 grad_mse=4.164e-07 (47s)   progress 289/300, time left ~7m 48s (est. finish Mon 08:29)
+    OVERALL  55.6% of all 523 runs done | time left ~50h 19m | est. finish Wed 2026-12-23 10:41
+[08:22:39] DONE sin1d/lam1/tslu_0.7/seed19: val_mse=9.966e-09 grad_mse=3.758e-07 (47s)   progress 290/300, time left ~7m 5s (est. finish Mon 08:29)
+    OVERALL  55.8% of all 523 runs done | time left ~50h 19m | est. finish Wed 2026-12-23 10:41
+[08:23:33] DONE gauss1d/lam1/tslu_0.45/seed19: val_mse=9.336e-10 grad_mse=7.222e-08 (54s)   progress 291/300, time left ~6m 23s (est. finish Mon 08:29)
+    OVERALL  56.0% of all 523 runs done | time left ~50h 18m | est. finish Wed 2026-12-23 10:41
+[08:24:23] DONE gauss1d/lam1/tslu_0.52/seed19: val_mse=6.917e-10 grad_mse=2.684e-08 (50s)   progress 292/300, time left ~5m 40s (est. finish Mon 08:30)
+    OVERALL  56.2% of all 523 runs done | time left ~50h 17m | est. finish Wed 2026-12-23 10:41
+[08:25:11] DONE gauss1d/lam1/tslu_0.58/seed19: val_mse=9.002e-10 grad_mse=2.325e-08 (48s)   progress 293/300, time left ~4m 58s (est. finish Mon 08:30)
+    OVERALL  56.4% of all 523 runs done | time left ~50h 16m | est. finish Wed 2026-12-23 10:41
+[08:25:57] DONE gauss1d/lam1/tslu_0.65/seed19: val_mse=4.606e-10 grad_mse=1.591e-08 (47s)   progress 294/300, time left ~4m 15s (est. finish Mon 08:30)
+    OVERALL  56.6% of all 523 runs done | time left ~50h 15m | est. finish Wed 2026-12-23 10:41
+[08:26:43] DONE gauss1d/lam1/tslu_0.7/seed19: val_mse=1.483e-09 grad_mse=2.132e-08 (46s)   progress 295/300, time left ~3m 33s (est. finish Mon 08:30)
+    OVERALL  56.8% of all 523 runs done | time left ~50h 15m | est. finish Wed 2026-12-23 10:41
+[08:27:35] DONE sincos2d/lam1/tslu_0.45/seed19: val_mse=2.295e-05 grad_mse=2.504e-03 (52s)   progress 296/300, time left ~2m 50s (est. finish Mon 08:30)
+    OVERALL  57.0% of all 523 runs done | time left ~50h 14m | est. finish Wed 2026-12-23 10:41
+[08:28:21] DONE sincos2d/lam1/tslu_0.52/seed19: val_mse=1.210e-05 grad_mse=1.528e-03 (46s)   progress 297/300, time left ~2m 8s (est. finish Mon 08:30)
+    OVERALL  57.2% of all 523 runs done | time left ~50h 13m | est. finish Wed 2026-12-23 10:41
+[08:29:08] DONE sincos2d/lam1/tslu_0.58/seed19: val_mse=7.070e-06 grad_mse=5.481e-04 (47s)   progress 298/300, time left ~1m 25s (est. finish Mon 08:30)
+    OVERALL  57.4% of all 523 runs done | time left ~50h 12m | est. finish Wed 2026-12-23 10:41
+[08:29:56] DONE sincos2d/lam1/tslu_0.65/seed19: val_mse=6.140e-06 grad_mse=4.359e-04 (47s)   progress 299/300, time left ~43s (est. finish Mon 08:30)
+    OVERALL  57.6% of all 523 runs done | time left ~50h 11m | est. finish Wed 2026-12-23 10:41
+[08:30:44] DONE sincos2d/lam1/tslu_0.7/seed19: val_mse=2.586e-06 grad_mse=3.578e-04 (48s)   progress 300/300, time left ~0s (est. finish Mon 08:30)
+    OVERALL  57.7% of all 523 runs done | time left ~50h 11m | est. finish Wed 2026-12-23 10:41
+
+=== gauss1d: gradient-matching MSE (mean over seeds) ===
+lam  activation
+1.0  elu           7.110e-06
+     gelu          8.799e-07
+     relu          2.671e-03
+     tslu_0.4      1.970e-06
+     tslu_0.45     4.682e-07
+     tslu_0.5      3.287e-07
+     tslu_0.52     2.161e-06
+     tslu_0.55     9.213e-07
+     tslu_0.58     1.171e-06
+     tslu_0.6      9.177e-07
+     tslu_0.65     9.076e-07
+     tslu_0.7      8.511e-07
+     tslu_1        1.821e-06
+     tslu_2d3      1.182e-06
+     tslu_3d2      1.663e-06
+     tslu_3d4      7.276e-07
+     tslu_5d4      7.947e-07
+     tslu_7d4      1.260e-06
+     tslu_7d8      1.225e-06
+
+=== sin1d: gradient-matching MSE (mean over seeds) ===
+lam  activation
+1.0  elu           2.946e-04
+     gelu          8.802e-05
+     relu          2.935e-01
+     tslu_0.4      6.500e-05
+     tslu_0.45     2.839e-05
+     tslu_0.5      7.027e-05
+     tslu_0.52     1.127e-04
+     tslu_0.55     3.471e-05
+     tslu_0.58     6.345e-05
+     tslu_0.6      2.172e-05
+     tslu_0.65     2.715e-05
+     tslu_0.7      2.914e-05
+     tslu_1        6.338e-05
+     tslu_2d3      7.336e-05
+     tslu_3d2      7.902e-05
+     tslu_3d4      6.026e-05
+     tslu_5d4      6.123e-05
+     tslu_7d4      2.073e-05
+     tslu_7d8      3.496e-05
+
+=== sincos2d: gradient-matching MSE (mean over seeds) ===
+lam  activation
+1.0  elu           2.463e-03
+     gelu          1.104e-04
+     relu          1.002e-01
+     tslu_0.4      1.155e-03
+     tslu_0.45     1.028e-03
+     tslu_0.5      8.203e-04
+     tslu_0.52     6.424e-04
+     tslu_0.55     4.550e-04
+     tslu_0.58     2.926e-04
+     tslu_0.6      2.310e-04
+     tslu_0.65     1.845e-04
+     tslu_0.7      2.011e-04
+     tslu_1        3.230e-04
+     tslu_2d3      1.773e-04
+     tslu_3d2      6.617e-04
+     tslu_3d4      1.981e-04
+     tslu_5d4      4.467e-04
+     tslu_7d4      7.022e-04
+     tslu_7d8      2.617e-04
+
+All done at 2026-12-21 08:30:44. Results in: C:\Users\DrTha\TsLU\results\results_sobolev/
+
+# 2026-12-21T08:30:44.865171
+# C:\Users\DrTha\AppData\Local\Programs\Python\Python312\python.exe -u C:\Users\DrTha\TsLU\scripts\tslu_eikonal.py --outdir C:\Users\DrTha\TsLU\results\results_eikonal --shapes lshape --activations tslu_2d3 tslu_3d4 tslu_7d8 tslu_1 tslu_5d4 tslu_3d2 tslu_7d4 relu gelu elu tslu_1_s0.5 tslu_3d2_s0.5 tslu_learn --seeds 10
+device = cuda | outdir = C:\Users\DrTha\TsLU\results\results_eikonal | started 2026-12-21 08:31:02
+activations (13): tslu_2d3 tslu_3d4 tslu_7d8 tslu_1 tslu_5d4 tslu_3d2 tslu_7d4 relu gelu elu tslu_1_s0.5 tslu_3d2_s0.5 tslu_learn | shapes lshape | steps 5000
+Starting fresh: 130 runs (about 1h 48m 20s at 50 s per run).
+C:\Users\DrTha\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\autograd\graph.py:825: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\cuda\CublasHandlePool.cpp:135.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[08:31:58] DONE lshape/tslu_2d3/seed0: sdf_mae 0.01669 eik 0.00906 (54 s)   progress 1/130, time left ~1h 44m 53s (est. finish Mon 10:16)
+    OVERALL  57.9% of all 523 runs done | time left ~50h 08m | est. finish Wed 2026-12-23 10:40
+[08:32:50] DONE lshape/tslu_3d4/seed0: sdf_mae 0.01552 eik 0.00736 (53 s)   progress 2/130, time left ~1h 44m 6s (est. finish Mon 10:16)
+    OVERALL  58.1% of all 523 runs done | time left ~50h 06m | est. finish Wed 2026-12-23 10:38
+[08:33:43] DONE lshape/tslu_7d8/seed0: sdf_mae 0.01619 eik 0.00752 (53 s)   progress 3/130, time left ~1h 43m 20s (est. finish Mon 10:17)
+    OVERALL  58.3% of all 523 runs done | time left ~50h 04m | est. finish Wed 2026-12-23 10:38
+[08:34:27] DONE lshape/tslu_1/seed0: sdf_mae 0.01370 eik 0.00500 (44 s)   progress 4/130, time left ~1h 42m 28s (est. finish Mon 10:16)
+    OVERALL  58.5% of all 523 runs done | time left ~49h 59m | est. finish Wed 2026-12-23 10:33
+[08:35:17] DONE lshape/tslu_5d4/seed0: sdf_mae 0.01392 eik 0.00565 (50 s)   progress 5/130, time left ~1h 41m 40s (est. finish Mon 10:16)
+    OVERALL  58.7% of all 523 runs done | time left ~49h 57m | est. finish Wed 2026-12-23 10:33
+[08:36:07] DONE lshape/tslu_3d2/seed0: sdf_mae 0.01613 eik 0.00751 (50 s)   progress 6/130, time left ~1h 40m 52s (est. finish Mon 10:16)
+    OVERALL  58.9% of all 523 runs done | time left ~49h 56m | est. finish Wed 2026-12-23 10:32
+[08:36:55] DONE lshape/tslu_7d4/seed0: sdf_mae 0.02377 eik 0.01138 (48 s)   progress 7/130, time left ~1h 40m 3s (est. finish Mon 10:16)
+    OVERALL  59.1% of all 523 runs done | time left ~49h 55m | est. finish Wed 2026-12-23 10:32
+[08:37:15] DONE lshape/relu/seed0: sdf_mae 0.02144 eik 0.00759 (20 s)   progress 8/130, time left ~1h 39m 1s (est. finish Mon 10:16)
+    OVERALL  59.3% of all 523 runs done | time left ~49h 46m | est. finish Wed 2026-12-23 10:23
+[08:37:39] DONE lshape/gelu/seed0: sdf_mae 0.01911 eik 0.01057 (24 s)   progress 9/130, time left ~1h 38m 1s (est. finish Mon 10:15)
+    OVERALL  59.5% of all 523 runs done | time left ~49h 40m | est. finish Wed 2026-12-23 10:18
+[08:38:04] DONE lshape/elu/seed0: sdf_mae 0.02715 eik 0.00734 (25 s)   progress 10/130, time left ~1h 37m 2s (est. finish Mon 10:15)
+    OVERALL  59.7% of all 523 runs done | time left ~49h 36m | est. finish Wed 2026-12-23 10:14
+[08:38:49] DONE lshape/tslu_1_s0.5/seed0: sdf_mae 0.01203 eik 0.00388 (45 s)   progress 11/130, time left ~1h 36m 12s (est. finish Mon 10:15)
+    OVERALL  59.8% of all 523 runs done | time left ~49h 36m | est. finish Wed 2026-12-23 10:14
+[08:39:41] DONE lshape/tslu_3d2_s0.5/seed0: sdf_mae 0.01149 eik 0.00401 (53 s)   progress 12/130, time left ~1h 35m 25s (est. finish Mon 10:15)
+    OVERALL  60.0% of all 523 runs done | time left ~49h 37m | est. finish Wed 2026-12-23 10:16
+[08:41:38] DONE lshape/tslu_learn/seed0: sdf_mae 0.01474 eik 0.00479 (117 s)  q = 0.933 1.273 1.429   progress 13/130, time left ~1h 35m 6s (est. finish Mon 10:16)
+    OVERALL  60.2% of all 523 runs done | time left ~49h 47m | est. finish Wed 2026-12-23 10:29
+[08:42:27] DONE lshape/tslu_2d3/seed1: sdf_mae 0.01787 eik 0.01039 (49 s)   progress 14/130, time left ~1h 34m 17s (est. finish Mon 10:16)
+    OVERALL  60.4% of all 523 runs done | time left ~49h 46m | est. finish Wed 2026-12-23 10:29
+[08:43:18] DONE lshape/tslu_3d4/seed1: sdf_mae 0.01793 eik 0.00886 (51 s)   progress 15/130, time left ~1h 33m 29s (est. finish Mon 10:16)
+    OVERALL  60.6% of all 523 runs done | time left ~49h 46m | est. finish Wed 2026-12-23 10:29
+[08:44:13] DONE lshape/tslu_7d8/seed1: sdf_mae 0.01338 eik 0.00737 (54 s)   progress 16/130, time left ~1h 32m 43s (est. finish Mon 10:16)
+    OVERALL  60.8% of all 523 runs done | time left ~49h 45m | est. finish Wed 2026-12-23 10:30
+[08:44:58] DONE lshape/tslu_1/seed1: sdf_mae 0.01234 eik 0.00659 (45 s)   progress 17/130, time left ~1h 31m 52s (est. finish Mon 10:16)
+    OVERALL  61.0% of all 523 runs done | time left ~49h 44m | est. finish Wed 2026-12-23 10:29
+[08:45:44] DONE lshape/tslu_5d4/seed1: sdf_mae 0.01591 eik 0.00902 (46 s)   progress 18/130, time left ~1h 31m 3s (est. finish Mon 10:16)
+    OVERALL  61.2% of all 523 runs done | time left ~49h 43m | est. finish Wed 2026-12-23 10:29
+[08:46:31] DONE lshape/tslu_3d2/seed1: sdf_mae 0.02043 eik 0.01111 (47 s)   progress 19/130, time left ~1h 30m 13s (est. finish Mon 10:16)
+    OVERALL  61.4% of all 523 runs done | time left ~49h 42m | est. finish Wed 2026-12-23 10:28
+[08:47:20] DONE lshape/tslu_7d4/seed1: sdf_mae 0.01992 eik 0.01095 (48 s)   progress 20/130, time left ~1h 29m 24s (est. finish Mon 10:16)
+    OVERALL  61.6% of all 523 runs done | time left ~49h 41m | est. finish Wed 2026-12-23 10:28
+[08:47:42] DONE lshape/relu/seed1: sdf_mae 0.02355 eik 0.01316 (22 s)   progress 21/130, time left ~1h 28m 25s (est. finish Mon 10:16)
+    OVERALL  61.8% of all 523 runs done | time left ~49h 38m | est. finish Wed 2026-12-23 10:26
+[08:48:07] DONE lshape/gelu/seed1: sdf_mae 0.01692 eik 0.00875 (25 s)   progress 22/130, time left ~1h 27m 27s (est. finish Mon 10:15)
+    OVERALL  62.0% of all 523 runs done | time left ~49h 35m | est. finish Wed 2026-12-23 10:23
+[08:48:30] DONE lshape/elu/seed1: sdf_mae 0.03256 eik 0.00618 (24 s)   progress 23/130, time left ~1h 26m 29s (est. finish Mon 10:15)
+    OVERALL  62.1% of all 523 runs done | time left ~49h 33m | est. finish Wed 2026-12-23 10:21
+[08:49:15] DONE lshape/tslu_1_s0.5/seed1: sdf_mae 0.01211 eik 0.00510 (45 s)   progress 24/130, time left ~1h 25m 39s (est. finish Mon 10:14)
+    OVERALL  62.3% of all 523 runs done | time left ~49h 32m | est. finish Wed 2026-12-23 10:21
+[08:50:04] DONE lshape/tslu_3d2_s0.5/seed1: sdf_mae 0.01411 eik 0.00640 (49 s)   progress 25/130, time left ~1h 24m 51s (est. finish Mon 10:14)
+    OVERALL  62.5% of all 523 runs done | time left ~49h 31m | est. finish Wed 2026-12-23 10:21
+[08:52:04] DONE lshape/tslu_learn/seed1: sdf_mae 0.01223 eik 0.00587 (120 s)  q = 0.871 1.346 1.162   progress 26/130, time left ~1h 24m 29s (est. finish Mon 10:16)
+    OVERALL  62.7% of all 523 runs done | time left ~49h 36m | est. finish Wed 2026-12-23 10:28
+[08:52:54] DONE lshape/tslu_2d3/seed2: sdf_mae 0.01676 eik 0.00989 (50 s)   progress 27/130, time left ~1h 23m 40s (est. finish Mon 10:16)
+    OVERALL  62.9% of all 523 runs done | time left ~49h 35m | est. finish Wed 2026-12-23 10:28
+[08:53:44] DONE lshape/tslu_3d4/seed2: sdf_mae 0.01874 eik 0.01007 (50 s)   progress 28/130, time left ~1h 22m 52s (est. finish Mon 10:16)
+    OVERALL  63.1% of all 523 runs done | time left ~49h 34m | est. finish Wed 2026-12-23 10:28
+[08:54:33] DONE lshape/tslu_7d8/seed2: sdf_mae 0.01661 eik 0.00883 (49 s)   progress 29/130, time left ~1h 22m 3s (est. finish Mon 10:16)
+    OVERALL  63.3% of all 523 runs done | time left ~49h 33m | est. finish Wed 2026-12-23 10:28
+[08:55:18] DONE lshape/tslu_1/seed2: sdf_mae 0.01570 eik 0.00715 (44 s)   progress 30/130, time left ~1h 21m 13s (est. finish Mon 10:16)
+    OVERALL  63.5% of all 523 runs done | time left ~49h 32m | est. finish Wed 2026-12-23 10:28
+[08:56:08] DONE lshape/tslu_5d4/seed2: sdf_mae 0.01759 eik 0.00779 (50 s)   progress 31/130, time left ~1h 20m 25s (est. finish Mon 10:16)
+    OVERALL  63.7% of all 523 runs done | time left ~49h 32m | est. finish Wed 2026-12-23 10:28
+[08:56:55] DONE lshape/tslu_3d2/seed2: sdf_mae 0.02351 eik 0.01167 (47 s)   progress 32/130, time left ~1h 19m 36s (est. finish Mon 10:16)
+    OVERALL  63.9% of all 523 runs done | time left ~49h 31m | est. finish Wed 2026-12-23 10:28
+[08:57:43] DONE lshape/tslu_7d4/seed2: sdf_mae 0.02526 eik 0.01191 (48 s)   progress 33/130, time left ~1h 18m 47s (est. finish Mon 10:16)
+    OVERALL  64.1% of all 523 runs done | time left ~49h 30m | est. finish Wed 2026-12-23 10:28
+[08:58:05] DONE lshape/relu/seed2: sdf_mae 0.01620 eik 0.00100 (22 s)   progress 34/130, time left ~1h 17m 49s (est. finish Mon 10:15)
+    OVERALL  64.2% of all 523 runs done | time left ~49h 28m | est. finish Wed 2026-12-23 10:26
+[08:58:29] DONE lshape/gelu/seed2: sdf_mae 0.01759 eik 0.00944 (24 s)   progress 35/130, time left ~1h 16m 53s (est. finish Mon 10:15)
+    OVERALL  64.4% of all 523 runs done | time left ~49h 26m | est. finish Wed 2026-12-23 10:24
+[08:58:52] DONE lshape/elu/seed2: sdf_mae 0.02758 eik 0.00883 (23 s)   progress 36/130, time left ~1h 15m 56s (est. finish Mon 10:14)
+    OVERALL  64.6% of all 523 runs done | time left ~49h 24m | est. finish Wed 2026-12-23 10:23
+[08:59:41] DONE lshape/tslu_1_s0.5/seed2: sdf_mae 0.01365 eik 0.00519 (49 s)   progress 37/130, time left ~1h 15m 8s (est. finish Mon 10:14)
+    OVERALL  64.8% of all 523 runs done | time left ~49h 23m | est. finish Wed 2026-12-23 10:23
+[09:00:33] DONE lshape/tslu_3d2_s0.5/seed2: sdf_mae 0.01419 eik 0.00508 (53 s)   progress 38/130, time left ~1h 14m 20s (est. finish Mon 10:14)
+    OVERALL  65.0% of all 523 runs done | time left ~49h 23m | est. finish Wed 2026-12-23 10:23
+[09:02:31] DONE lshape/tslu_learn/seed2: sdf_mae 0.01498 eik 0.00672 (118 s)  q = 0.901 1.256 1.253   progress 39/130, time left ~1h 13m 53s (est. finish Mon 10:16)
+    OVERALL  65.2% of all 523 runs done | time left ~49h 25m | est. finish Wed 2026-12-23 10:27
+[09:03:24] DONE lshape/tslu_2d3/seed3: sdf_mae 0.01381 eik 0.00816 (53 s)   progress 40/130, time left ~1h 13m 6s (est. finish Mon 10:16)
+    OVERALL  65.4% of all 523 runs done | time left ~49h 24m | est. finish Wed 2026-12-23 10:28
+[09:04:15] DONE lshape/tslu_3d4/seed3: sdf_mae 0.01302 eik 0.00599 (51 s)   progress 41/130, time left ~1h 12m 18s (est. finish Mon 10:16)
+    OVERALL  65.6% of all 523 runs done | time left ~49h 24m | est. finish Wed 2026-12-23 10:28
+[09:05:05] DONE lshape/tslu_7d8/seed3: sdf_mae 0.01280 eik 0.00599 (50 s)   progress 42/130, time left ~1h 11m 29s (est. finish Mon 10:16)
+    OVERALL  65.8% of all 523 runs done | time left ~49h 23m | est. finish Wed 2026-12-23 10:28
+[09:05:48] DONE lshape/tslu_1/seed3: sdf_mae 0.01301 eik 0.00606 (42 s)   progress 43/130, time left ~1h 10m 39s (est. finish Mon 10:16)
+    OVERALL  66.0% of all 523 runs done | time left ~49h 22m | est. finish Wed 2026-12-23 10:28
+[09:06:34] DONE lshape/tslu_5d4/seed3: sdf_mae 0.01408 eik 0.00602 (47 s)   progress 44/130, time left ~1h 9m 49s (est. finish Mon 10:16)
+    OVERALL  66.2% of all 523 runs done | time left ~49h 21m | est. finish Wed 2026-12-23 10:27
+[09:07:22] DONE lshape/tslu_3d2/seed3: sdf_mae 0.01525 eik 0.00698 (48 s)   progress 45/130, time left ~1h 9m 0s (est. finish Mon 10:16)
+    OVERALL  66.3% of all 523 runs done | time left ~49h 20m | est. finish Wed 2026-12-23 10:27
+[09:08:14] DONE lshape/tslu_7d4/seed3: sdf_mae 0.01749 eik 0.00828 (51 s)   progress 46/130, time left ~1h 8m 12s (est. finish Mon 10:16)
+    OVERALL  66.5% of all 523 runs done | time left ~49h 19m | est. finish Wed 2026-12-23 10:28
+[09:08:36] DONE lshape/relu/seed3: sdf_mae 0.11467 eik 0.16747 (22 s)   progress 47/130, time left ~1h 7m 17s (est. finish Mon 10:15)
+    OVERALL  66.7% of all 523 runs done | time left ~49h 18m | est. finish Wed 2026-12-23 10:26
+[09:09:02] DONE lshape/gelu/seed3: sdf_mae 0.01703 eik 0.00914 (25 s)   progress 48/130, time left ~1h 6m 22s (est. finish Mon 10:15)
+    OVERALL  66.9% of all 523 runs done | time left ~49h 16m | est. finish Wed 2026-12-23 10:25
+[09:09:24] DONE lshape/elu/seed3: sdf_mae 0.02995 eik 0.00657 (22 s)   progress 49/130, time left ~1h 5m 26s (est. finish Mon 10:14)
+    OVERALL  67.1% of all 523 runs done | time left ~49h 15m | est. finish Wed 2026-12-23 10:24
+[09:10:08] DONE lshape/tslu_1_s0.5/seed3: sdf_mae 0.01229 eik 0.00380 (44 s)   progress 50/130, time left ~1h 4m 37s (est. finish Mon 10:14)
+    OVERALL  67.3% of all 523 runs done | time left ~49h 14m | est. finish Wed 2026-12-23 10:24
+[09:10:57] DONE lshape/tslu_3d2_s0.5/seed3: sdf_mae 0.01241 eik 0.00437 (49 s)   progress 51/130, time left ~1h 3m 48s (est. finish Mon 10:14)
+    OVERALL  67.5% of all 523 runs done | time left ~49h 13m | est. finish Wed 2026-12-23 10:24
+[09:12:58] DONE lshape/tslu_learn/seed3: sdf_mae 0.01287 eik 0.00553 (122 s)  q = 0.903 1.312 1.235   progress 52/130, time left ~1h 3m 18s (est. finish Mon 10:16)
+    OVERALL  67.7% of all 523 runs done | time left ~49h 14m | est. finish Wed 2026-12-23 10:27
+[09:13:48] DONE lshape/tslu_2d3/seed4: sdf_mae 0.01763 eik 0.01050 (50 s)   progress 53/130, time left ~1h 2m 30s (est. finish Mon 10:16)
+    OVERALL  67.9% of all 523 runs done | time left ~49h 14m | est. finish Wed 2026-12-23 10:27
+[09:14:40] DONE lshape/tslu_3d4/seed4: sdf_mae 0.01654 eik 0.00917 (52 s)   progress 54/130, time left ~1h 1m 42s (est. finish Mon 10:16)
+    OVERALL  68.1% of all 523 runs done | time left ~49h 13m | est. finish Wed 2026-12-23 10:28
+[09:15:31] DONE lshape/tslu_7d8/seed4: sdf_mae 0.01614 eik 0.00784 (51 s)   progress 55/130, time left ~1h 0m 54s (est. finish Mon 10:16)
+    OVERALL  68.3% of all 523 runs done | time left ~49h 12m | est. finish Wed 2026-12-23 10:28
+[09:16:15] DONE lshape/tslu_1/seed4: sdf_mae 0.01538 eik 0.00733 (44 s)   progress 56/130, time left ~1h 0m 4s (est. finish Mon 10:16)
+    OVERALL  68.5% of all 523 runs done | time left ~49h 11m | est. finish Wed 2026-12-23 10:27
+[09:17:02] DONE lshape/tslu_5d4/seed4: sdf_mae 0.01371 eik 0.00646 (47 s)   progress 57/130, time left ~59m 15s (est. finish Mon 10:16)
+    OVERALL  68.6% of all 523 runs done | time left ~49h 10m | est. finish Wed 2026-12-23 10:27
+[09:17:49] DONE lshape/tslu_3d2/seed4: sdf_mae 0.01467 eik 0.00632 (47 s)   progress 58/130, time left ~58m 26s (est. finish Mon 10:16)
+    OVERALL  68.8% of all 523 runs done | time left ~49h 10m | est. finish Wed 2026-12-23 10:27
+[09:18:36] DONE lshape/tslu_7d4/seed4: sdf_mae 0.01516 eik 0.00619 (47 s)   progress 59/130, time left ~57m 37s (est. finish Mon 10:16)
+    OVERALL  69.0% of all 523 runs done | time left ~49h 09m | est. finish Wed 2026-12-23 10:27
+[09:18:59] DONE lshape/relu/seed4: sdf_mae 0.01805 eik 0.00533 (23 s)   progress 60/130, time left ~56m 42s (est. finish Mon 10:15)
+    OVERALL  69.2% of all 523 runs done | time left ~49h 07m | est. finish Wed 2026-12-23 10:26
+[09:19:24] DONE lshape/gelu/seed4: sdf_mae 0.01533 eik 0.00844 (25 s)   progress 61/130, time left ~55m 49s (est. finish Mon 10:15)
+    OVERALL  69.4% of all 523 runs done | time left ~49h 06m | est. finish Wed 2026-12-23 10:26
+[09:19:48] DONE lshape/elu/seed4: sdf_mae 0.02594 eik 0.00775 (24 s)   progress 62/130, time left ~54m 55s (est. finish Mon 10:14)
+    OVERALL  69.6% of all 523 runs done | time left ~49h 05m | est. finish Wed 2026-12-23 10:25
+[09:20:35] DONE lshape/tslu_1_s0.5/seed4: sdf_mae 0.01223 eik 0.00468 (47 s)   progress 63/130, time left ~54m 6s (est. finish Mon 10:14)
+    OVERALL  69.8% of all 523 runs done | time left ~49h 04m | est. finish Wed 2026-12-23 10:25
+[09:21:24] DONE lshape/tslu_3d2_s0.5/seed4: sdf_mae 0.01192 eik 0.00385 (48 s)   progress 64/130, time left ~53m 18s (est. finish Mon 10:14)
+    OVERALL  70.0% of all 523 runs done | time left ~49h 03m | est. finish Wed 2026-12-23 10:25
+[09:23:17] DONE lshape/tslu_learn/seed4: sdf_mae 0.01486 eik 0.00695 (114 s)  q = 0.899 1.276 1.175   progress 65/130, time left ~52m 42s (est. finish Mon 10:15)
+    OVERALL  70.2% of all 523 runs done | time left ~49h 04m | est. finish Wed 2026-12-23 10:27
+[09:24:09] DONE lshape/tslu_2d3/seed5: sdf_mae 0.01328 eik 0.00860 (52 s)   progress 66/130, time left ~51m 54s (est. finish Mon 10:16)
+    OVERALL  70.4% of all 523 runs done | time left ~49h 03m | est. finish Wed 2026-12-23 10:27
+[09:25:02] DONE lshape/tslu_3d4/seed5: sdf_mae 0.01505 eik 0.00864 (53 s)   progress 67/130, time left ~51m 6s (est. finish Mon 10:16)
+    OVERALL  70.6% of all 523 runs done | time left ~49h 02m | est. finish Wed 2026-12-23 10:27
+[09:25:54] DONE lshape/tslu_7d8/seed5: sdf_mae 0.01432 eik 0.00771 (53 s)   progress 68/130, time left ~50m 18s (est. finish Mon 10:16)
+    OVERALL  70.7% of all 523 runs done | time left ~49h 02m | est. finish Wed 2026-12-23 10:27
+[09:26:37] DONE lshape/tslu_1/seed5: sdf_mae 0.01499 eik 0.00779 (42 s)   progress 69/130, time left ~49m 29s (est. finish Mon 10:16)
+    OVERALL  70.9% of all 523 runs done | time left ~49h 01m | est. finish Wed 2026-12-23 10:27
+[09:27:28] DONE lshape/tslu_5d4/seed5: sdf_mae 0.01654 eik 0.00943 (51 s)   progress 70/130, time left ~48m 40s (est. finish Mon 10:16)
+    OVERALL  71.1% of all 523 runs done | time left ~49h 00m | est. finish Wed 2026-12-23 10:27
+[09:28:16] DONE lshape/tslu_3d2/seed5: sdf_mae 0.01752 eik 0.00984 (48 s)   progress 71/130, time left ~47m 51s (est. finish Mon 10:16)
+    OVERALL  71.3% of all 523 runs done | time left ~48h 59m | est. finish Wed 2026-12-23 10:27
+[09:29:04] DONE lshape/tslu_7d4/seed5: sdf_mae 0.01827 eik 0.00906 (48 s)   progress 72/130, time left ~47m 3s (est. finish Mon 10:16)
+    OVERALL  71.5% of all 523 runs done | time left ~48h 58m | est. finish Wed 2026-12-23 10:27
+[09:29:26] DONE lshape/relu/seed5: sdf_mae 0.02041 eik 0.00348 (22 s)   progress 73/130, time left ~46m 10s (est. finish Mon 10:15)
+    OVERALL  71.7% of all 523 runs done | time left ~48h 57m | est. finish Wed 2026-12-23 10:27
+[09:29:52] DONE lshape/gelu/seed5: sdf_mae 0.01652 eik 0.00902 (26 s)   progress 74/130, time left ~45m 17s (est. finish Mon 10:15)
+    OVERALL  71.9% of all 523 runs done | time left ~48h 56m | est. finish Wed 2026-12-23 10:26
+[09:30:17] DONE lshape/elu/seed5: sdf_mae 0.03140 eik 0.00673 (25 s)   progress 75/130, time left ~44m 25s (est. finish Mon 10:14)
+    OVERALL  72.1% of all 523 runs done | time left ~48h 55m | est. finish Wed 2026-12-23 10:25
+[09:31:02] DONE lshape/tslu_1_s0.5/seed5: sdf_mae 0.01167 eik 0.00514 (45 s)   progress 76/130, time left ~43m 36s (est. finish Mon 10:14)
+    OVERALL  72.3% of all 523 runs done | time left ~48h 54m | est. finish Wed 2026-12-23 10:25
+[09:31:56] DONE lshape/tslu_3d2_s0.5/seed5: sdf_mae 0.01256 eik 0.00569 (54 s)   progress 77/130, time left ~42m 48s (est. finish Mon 10:14)
+    OVERALL  72.5% of all 523 runs done | time left ~48h 53m | est. finish Wed 2026-12-23 10:25
+[09:33:50] DONE lshape/tslu_learn/seed5: sdf_mae 0.01424 eik 0.00694 (114 s)  q = 0.966 1.292 1.284   progress 78/130, time left ~42m 10s (est. finish Mon 10:16)
+    OVERALL  72.7% of all 523 runs done | time left ~48h 53m | est. finish Wed 2026-12-23 10:27
+[09:34:39] DONE lshape/tslu_2d3/seed6: sdf_mae 0.01318 eik 0.00535 (49 s)   progress 79/130, time left ~41m 21s (est. finish Mon 10:16)
+    OVERALL  72.8% of all 523 runs done | time left ~48h 53m | est. finish Wed 2026-12-23 10:27
+[09:35:33] DONE lshape/tslu_3d4/seed6: sdf_mae 0.01293 eik 0.00552 (54 s)   progress 80/130, time left ~40m 33s (est. finish Mon 10:16)
+    OVERALL  73.0% of all 523 runs done | time left ~48h 52m | est. finish Wed 2026-12-23 10:27
+[09:36:29] DONE lshape/tslu_7d8/seed6: sdf_mae 0.01305 eik 0.00569 (56 s)   progress 81/130, time left ~39m 46s (est. finish Mon 10:16)
+    OVERALL  73.2% of all 523 runs done | time left ~48h 51m | est. finish Wed 2026-12-23 10:28
+[09:37:14] DONE lshape/tslu_1/seed6: sdf_mae 0.01696 eik 0.00788 (45 s)   progress 82/130, time left ~38m 56s (est. finish Mon 10:16)
+    OVERALL  73.4% of all 523 runs done | time left ~48h 50m | est. finish Wed 2026-12-23 10:27
+[09:37:59] DONE lshape/tslu_5d4/seed6: sdf_mae 0.01276 eik 0.00561 (45 s)   progress 83/130, time left ~38m 7s (est. finish Mon 10:16)
+    OVERALL  73.6% of all 523 runs done | time left ~48h 49m | est. finish Wed 2026-12-23 10:27
+[09:38:45] DONE lshape/tslu_3d2/seed6: sdf_mae 0.02025 eik 0.01181 (46 s)   progress 84/130, time left ~37m 18s (est. finish Mon 10:16)
+    OVERALL  73.8% of all 523 runs done | time left ~48h 49m | est. finish Wed 2026-12-23 10:27
+[09:39:34] DONE lshape/tslu_7d4/seed6: sdf_mae 0.02546 eik 0.01375 (49 s)   progress 85/130, time left ~36m 30s (est. finish Mon 10:16)
+    OVERALL  74.0% of all 523 runs done | time left ~48h 48m | est. finish Wed 2026-12-23 10:27
+[09:39:57] DONE lshape/relu/seed6: sdf_mae 0.01690 eik 0.00184 (22 s)   progress 86/130, time left ~35m 38s (est. finish Mon 10:15)
+    OVERALL  74.2% of all 523 runs done | time left ~48h 47m | est. finish Wed 2026-12-23 10:27
+[09:40:22] DONE lshape/gelu/seed6: sdf_mae 0.01680 eik 0.00978 (25 s)   progress 87/130, time left ~34m 46s (est. finish Mon 10:15)
+    OVERALL  74.4% of all 523 runs done | time left ~48h 46m | est. finish Wed 2026-12-23 10:26
+[09:40:47] DONE lshape/elu/seed6: sdf_mae 0.03053 eik 0.00935 (25 s)   progress 88/130, time left ~33m 55s (est. finish Mon 10:14)
+    OVERALL  74.6% of all 523 runs done | time left ~48h 45m | est. finish Wed 2026-12-23 10:26
+[09:41:32] DONE lshape/tslu_1_s0.5/seed6: sdf_mae 0.01127 eik 0.00391 (46 s)   progress 89/130, time left ~33m 6s (est. finish Mon 10:14)
+    OVERALL  74.8% of all 523 runs done | time left ~48h 44m | est. finish Wed 2026-12-23 10:26
+[09:42:22] DONE lshape/tslu_3d2_s0.5/seed6: sdf_mae 0.01139 eik 0.00300 (49 s)   progress 90/130, time left ~32m 18s (est. finish Mon 10:14)
+    OVERALL  75.0% of all 523 runs done | time left ~48h 43m | est. finish Wed 2026-12-23 10:26
+[09:44:19] DONE lshape/tslu_learn/seed6: sdf_mae 0.01694 eik 0.00749 (118 s)  q = 0.890 1.198 1.197   progress 91/130, time left ~31m 37s (est. finish Mon 10:15)
+    OVERALL  75.1% of all 523 runs done | time left ~48h 43m | est. finish Wed 2026-12-23 10:27
+[09:45:10] DONE lshape/tslu_2d3/seed7: sdf_mae 0.01878 eik 0.00955 (50 s)   progress 92/130, time left ~30m 48s (est. finish Mon 10:15)
+    OVERALL  75.3% of all 523 runs done | time left ~48h 42m | est. finish Wed 2026-12-23 10:27
+[09:46:00] DONE lshape/tslu_3d4/seed7: sdf_mae 0.01489 eik 0.00728 (50 s)   progress 93/130, time left ~30m 0s (est. finish Mon 10:16)
+    OVERALL  75.5% of all 523 runs done | time left ~48h 41m | est. finish Wed 2026-12-23 10:27
+[09:46:52] DONE lshape/tslu_7d8/seed7: sdf_mae 0.01402 eik 0.00641 (52 s)   progress 94/130, time left ~29m 12s (est. finish Mon 10:16)
+    OVERALL  75.7% of all 523 runs done | time left ~48h 41m | est. finish Wed 2026-12-23 10:27
+[09:47:38] DONE lshape/tslu_1/seed7: sdf_mae 0.01417 eik 0.00650 (46 s)   progress 95/130, time left ~28m 23s (est. finish Mon 10:16)
+    OVERALL  75.9% of all 523 runs done | time left ~48h 40m | est. finish Wed 2026-12-23 10:27
+[09:48:28] DONE lshape/tslu_5d4/seed7: sdf_mae 0.01420 eik 0.00784 (50 s)   progress 96/130, time left ~27m 34s (est. finish Mon 10:16)
+    OVERALL  76.1% of all 523 runs done | time left ~48h 39m | est. finish Wed 2026-12-23 10:27
+[09:49:14] DONE lshape/tslu_3d2/seed7: sdf_mae 0.02206 eik 0.01268 (47 s)   progress 97/130, time left ~26m 45s (est. finish Mon 10:16)
+    OVERALL  76.3% of all 523 runs done | time left ~48h 38m | est. finish Wed 2026-12-23 10:27
+[09:50:00] DONE lshape/tslu_7d4/seed7: sdf_mae 0.02454 eik 0.01231 (46 s)   progress 98/130, time left ~25m 57s (est. finish Mon 10:15)
+    OVERALL  76.5% of all 523 runs done | time left ~48h 37m | est. finish Wed 2026-12-23 10:27
+[09:50:22] DONE lshape/relu/seed7: sdf_mae 0.02502 eik 0.00804 (22 s)   progress 99/130, time left ~25m 6s (est. finish Mon 10:15)
+    OVERALL  76.7% of all 523 runs done | time left ~48h 36m | est. finish Wed 2026-12-23 10:27
+[09:50:46] DONE lshape/gelu/seed7: sdf_mae 0.01614 eik 0.00987 (24 s)   progress 100/130, time left ~24m 15s (est. finish Mon 10:15)
+    OVERALL  76.9% of all 523 runs done | time left ~48h 35m | est. finish Wed 2026-12-23 10:26
+[09:51:10] DONE lshape/elu/seed7: sdf_mae 0.02943 eik 0.00787 (24 s)   progress 101/130, time left ~23m 24s (est. finish Mon 10:14)
+    OVERALL  77.1% of all 523 runs done | time left ~48h 35m | est. finish Wed 2026-12-23 10:26
+[09:51:57] DONE lshape/tslu_1_s0.5/seed7: sdf_mae 0.01130 eik 0.00475 (47 s)   progress 102/130, time left ~22m 36s (est. finish Mon 10:14)
+    OVERALL  77.2% of all 523 runs done | time left ~48h 34m | est. finish Wed 2026-12-23 10:26
+[09:52:48] DONE lshape/tslu_3d2_s0.5/seed7: sdf_mae 0.02366 eik 0.00764 (51 s)   progress 103/130, time left ~21m 48s (est. finish Mon 10:14)
+    OVERALL  77.4% of all 523 runs done | time left ~48h 33m | est. finish Wed 2026-12-23 10:26
+[09:54:46] DONE lshape/tslu_learn/seed7: sdf_mae 0.01431 eik 0.00596 (118 s)  q = 0.899 1.322 1.261   progress 104/130, time left ~21m 4s (est. finish Mon 10:15)
+    OVERALL  77.6% of all 523 runs done | time left ~48h 32m | est. finish Wed 2026-12-23 10:27
+[09:55:40] DONE lshape/tslu_2d3/seed8: sdf_mae 0.01694 eik 0.01092 (53 s)   progress 105/130, time left ~20m 16s (est. finish Mon 10:15)
+    OVERALL  77.8% of all 523 runs done | time left ~48h 32m | est. finish Wed 2026-12-23 10:27
+[09:56:30] DONE lshape/tslu_3d4/seed8: sdf_mae 0.01446 eik 0.00878 (51 s)   progress 106/130, time left ~19m 27s (est. finish Mon 10:15)
+    OVERALL  78.0% of all 523 runs done | time left ~48h 31m | est. finish Wed 2026-12-23 10:27
+[09:57:21] DONE lshape/tslu_7d8/seed8: sdf_mae 0.01290 eik 0.00695 (50 s)   progress 107/130, time left ~18m 39s (est. finish Mon 10:16)
+    OVERALL  78.2% of all 523 runs done | time left ~48h 30m | est. finish Wed 2026-12-23 10:27
+[09:58:05] DONE lshape/tslu_1/seed8: sdf_mae 0.01226 eik 0.00635 (44 s)   progress 108/130, time left ~17m 50s (est. finish Mon 10:15)
+    OVERALL  78.4% of all 523 runs done | time left ~48h 29m | est. finish Wed 2026-12-23 10:27
+[09:58:53] DONE lshape/tslu_5d4/seed8: sdf_mae 0.01251 eik 0.00595 (48 s)   progress 109/130, time left ~17m 1s (est. finish Mon 10:15)
+    OVERALL  78.6% of all 523 runs done | time left ~48h 28m | est. finish Wed 2026-12-23 10:27
+[09:59:43] DONE lshape/tslu_3d2/seed8: sdf_mae 0.01234 eik 0.00574 (50 s)   progress 110/130, time left ~16m 13s (est. finish Mon 10:15)
+    OVERALL  78.8% of all 523 runs done | time left ~48h 28m | est. finish Wed 2026-12-23 10:27
+[10:00:31] DONE lshape/tslu_7d4/seed8: sdf_mae 0.01244 eik 0.00555 (49 s)   progress 111/130, time left ~15m 24s (est. finish Mon 10:15)
+    OVERALL  79.0% of all 523 runs done | time left ~48h 27m | est. finish Wed 2026-12-23 10:27
+[10:00:53] DONE lshape/relu/seed8: sdf_mae 0.02116 eik 0.00374 (22 s)   progress 112/130, time left ~14m 34s (est. finish Mon 10:15)
+    OVERALL  79.2% of all 523 runs done | time left ~48h 26m | est. finish Wed 2026-12-23 10:27
+[10:01:17] DONE lshape/gelu/seed8: sdf_mae 0.01520 eik 0.00913 (23 s)   progress 113/130, time left ~13m 44s (est. finish Mon 10:15)
+    OVERALL  79.3% of all 523 runs done | time left ~48h 25m | est. finish Wed 2026-12-23 10:26
+[10:01:39] DONE lshape/elu/seed8: sdf_mae 0.02884 eik 0.00855 (23 s)   progress 114/130, time left ~12m 55s (est. finish Mon 10:14)
+    OVERALL  79.5% of all 523 runs done | time left ~48h 24m | est. finish Wed 2026-12-23 10:26
+[10:02:23] DONE lshape/tslu_1_s0.5/seed8: sdf_mae 0.01165 eik 0.00421 (44 s)   progress 115/130, time left ~12m 6s (est. finish Mon 10:14)
+    OVERALL  79.7% of all 523 runs done | time left ~48h 23m | est. finish Wed 2026-12-23 10:26
+[10:03:13] DONE lshape/tslu_3d2_s0.5/seed8: sdf_mae 0.01168 eik 0.00342 (50 s)   progress 116/130, time left ~11m 18s (est. finish Mon 10:14)
+    OVERALL  79.9% of all 523 runs done | time left ~48h 23m | est. finish Wed 2026-12-23 10:26
+[10:05:14] DONE lshape/tslu_learn/seed8: sdf_mae 0.01207 eik 0.00576 (122 s)  q = 0.881 1.272 1.234   progress 117/130, time left ~10m 32s (est. finish Mon 10:15)
+    OVERALL  80.1% of all 523 runs done | time left ~48h 22m | est. finish Wed 2026-12-23 10:27
+[10:06:04] DONE lshape/tslu_2d3/seed9: sdf_mae 0.01693 eik 0.00874 (50 s)   progress 118/130, time left ~9m 43s (est. finish Mon 10:15)
+    OVERALL  80.3% of all 523 runs done | time left ~48h 21m | est. finish Wed 2026-12-23 10:27
+[10:06:53] DONE lshape/tslu_3d4/seed9: sdf_mae 0.01471 eik 0.00684 (50 s)   progress 119/130, time left ~8m 55s (est. finish Mon 10:15)
+    OVERALL  80.5% of all 523 runs done | time left ~48h 20m | est. finish Wed 2026-12-23 10:27
+[10:07:46] DONE lshape/tslu_7d8/seed9: sdf_mae 0.01260 eik 0.00572 (53 s)   progress 120/130, time left ~8m 6s (est. finish Mon 10:15)
+    OVERALL  80.7% of all 523 runs done | time left ~48h 20m | est. finish Wed 2026-12-23 10:27
+[10:08:28] DONE lshape/tslu_1/seed9: sdf_mae 0.01462 eik 0.00742 (42 s)   progress 121/130, time left ~7m 18s (est. finish Mon 10:15)
+    OVERALL  80.9% of all 523 runs done | time left ~48h 19m | est. finish Wed 2026-12-23 10:27
+[10:09:16] DONE lshape/tslu_5d4/seed9: sdf_mae 0.01650 eik 0.00858 (48 s)   progress 122/130, time left ~6m 29s (est. finish Mon 10:15)
+    OVERALL  81.1% of all 523 runs done | time left ~48h 18m | est. finish Wed 2026-12-23 10:27
+[10:10:03] DONE lshape/tslu_3d2/seed9: sdf_mae 0.01791 eik 0.00951 (47 s)   progress 123/130, time left ~5m 40s (est. finish Mon 10:15)
+    OVERALL  81.3% of all 523 runs done | time left ~48h 17m | est. finish Wed 2026-12-23 10:27
+[10:10:51] DONE lshape/tslu_7d4/seed9: sdf_mae 0.01834 eik 0.00917 (48 s)   progress 124/130, time left ~4m 52s (est. finish Mon 10:15)
+    OVERALL  81.5% of all 523 runs done | time left ~48h 16m | est. finish Wed 2026-12-23 10:27
+[10:11:13] DONE lshape/relu/seed9: sdf_mae 0.24084 eik 0.33352 (22 s)   progress 125/130, time left ~4m 3s (est. finish Mon 10:15)
+    OVERALL  81.6% of all 523 runs done | time left ~48h 16m | est. finish Wed 2026-12-23 10:27
+[10:11:37] DONE lshape/gelu/seed9: sdf_mae 0.01619 eik 0.00790 (24 s)   progress 126/130, time left ~3m 14s (est. finish Mon 10:14)
+    OVERALL  81.8% of all 523 runs done | time left ~48h 15m | est. finish Wed 2026-12-23 10:26
+[10:12:00] DONE lshape/elu/seed9: sdf_mae 0.02739 eik 0.00664 (23 s)   progress 127/130, time left ~2m 25s (est. finish Mon 10:14)
+    OVERALL  82.0% of all 523 runs done | time left ~48h 14m | est. finish Wed 2026-12-23 10:26
+[10:12:45] DONE lshape/tslu_1_s0.5/seed9: sdf_mae 0.01139 eik 0.00451 (45 s)   progress 128/130, time left ~1m 37s (est. finish Mon 10:14)
+    OVERALL  82.2% of all 523 runs done | time left ~48h 13m | est. finish Wed 2026-12-23 10:26
+[10:13:34] DONE lshape/tslu_3d2_s0.5/seed9: sdf_mae 0.01156 eik 0.00415 (48 s)   progress 129/130, time left ~48s (est. finish Mon 10:14)
+    OVERALL  82.4% of all 523 runs done | time left ~48h 12m | est. finish Wed 2026-12-23 10:26
+[10:15:33] DONE lshape/tslu_learn/seed9: sdf_mae 0.01435 eik 0.00690 (119 s)  q = 0.895 1.181 1.310   progress 130/130, time left ~0s (est. finish Mon 10:15)
+    OVERALL  82.6% of all 523 runs done | time left ~48h 12m | est. finish Wed 2026-12-23 10:27
+
+=== lshape: SDF error x1e-3 (mean +/- std), Eikonal residual x1e-4, surface error x1e-4 ===
+  tslu_1_s0.5      n=10  sdf  11.96 +/-  0.71   eik  45.17 +/-  5.43   surf  33.50   flipped 0
+  tslu_3d2_s0.5    n=10  sdf  13.50 +/-  3.71   eik  47.62 +/- 14.44   surf  38.23   flipped 0
+  tslu_learn       n=10  sdf  14.16 +/-  1.46   eik  62.89 +/-  8.33   surf  52.49   flipped 0
+  tslu_7d8         n=10  sdf  14.20 +/-  1.56   eik  70.03 +/- 10.38   surf  55.21   flipped 0
+  tslu_1           n=10  sdf  14.31 +/-  1.52   eik  68.07 +/-  8.86   surf  55.92   flipped 0
+  tslu_5d4         n=10  sdf  14.77 +/-  1.74   eik  72.36 +/- 14.67   surf  62.93   flipped 0
+  tslu_3d4         n=10  sdf  15.38 +/-  1.90   eik  78.50 +/- 14.77   surf  64.78   flipped 0
+  tslu_2d3         n=10  sdf  16.19 +/-  2.01   eik  91.15 +/- 16.01   surf  70.41   flipped 0
+  gelu             n=10  sdf  16.68 +/-  1.13   eik  92.04 +/-  7.64   surf  73.73   flipped 0
+  tslu_3d2         n=10  sdf  18.01 +/-  3.53   eik  93.18 +/- 25.18   surf  81.42   flipped 0
+  tslu_7d4         n=10  sdf  20.06 +/-  4.53   eik  98.55 +/- 26.77   surf  92.38   flipped 0
+  elu              n=10  sdf  29.08 +/-  2.09   eik  75.81 +/- 10.76   surf 108.65   flipped 0
+  relu             n=10  sdf  51.82 +/- 72.78   eik 545.16 +/- 1105.12   surf  58.18   flipped 0
+
+All done at 2026-12-21 10:15:33. Results in: C:\Users\DrTha\TsLU\results\results_eikonal/
+
+# 2026-12-21T10:15:33.501149
+# C:\Users\DrTha\AppData\Local\Programs\Python\Python312\python.exe -u C:\Users\DrTha\TsLU\scripts\tslu_compact_cnn.py --outdir C:\Users\DrTha\TsLU\results\results_learnq_wide --activations tslu_learnw --seeds 5 --datasets cifar100 cifar10 --data-root C:\Users\DrTha\TsLU\scripts\..\data
+device = cuda | outdir = C:\Users\DrTha\TsLU\results\results_learnq_wide | started 2026-12-21 10:15:37
+activations (1): tslu_learnw
+Starting fresh: 10 runs to perform (about 4h 50m 0s at 29 min per run).
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 11:08:45] DONE cifar100/tslu_learnw/seed0: final=0.6465 best=0.6468 (took 53m 8s)  q = 0.427 0.423 0.623 0.786 0.639 0.566 1.421  dead-zone 0.0%-3.9%
+    OVERALL  82.8% of all 523 runs done | time left ~46h 40m | est. finish Wed 2026-12-23 09:48
+    progress : 1/10 runs (10.0%)   time left: ~7h 58m 12s (est. finish Mon 2026-12-21 19:06)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 12:01:50] DONE cifar10/tslu_learnw/seed0: final=0.9038 best=0.9047 (took 53m 4s)  q = 0.456 0.457 0.541 0.723 0.505 0.486 1.147  dead-zone 0.0%-6.3%
+    OVERALL  83.0% of all 523 runs done | time left ~45h 46m | est. finish Wed 2026-12-23 09:48
+    progress : 2/10 runs (20.0%)   time left: ~7h 4m 50s (est. finish Mon 2026-12-21 19:06)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 12:54:59] DONE cifar100/tslu_learnw/seed1: final=0.6435 best=0.6467 (took 53m 9s)  q = 0.424 0.496 0.565 0.763 0.621 0.579 1.434  dead-zone 0.0%-3.1%
+    OVERALL  83.2% of all 523 runs done | time left ~44h 53m | est. finish Wed 2026-12-23 09:48
+    progress : 3/10 runs (30.0%)   time left: ~6h 11m 51s (est. finish Mon 2026-12-21 19:06)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 13:48:18] DONE cifar10/tslu_learnw/seed1: final=0.9043 best=0.9055 (took 53m 19s)  q = 0.418 0.419 0.525 0.725 0.528 0.513 1.199  dead-zone 0.0%-5.3%
+    OVERALL  83.4% of all 523 runs done | time left ~44h 01m | est. finish Wed 2026-12-23 09:49
+    progress : 4/10 runs (40.0%)   time left: ~5h 19m 2s (est. finish Mon 2026-12-21 19:07)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 14:41:40] DONE cifar100/tslu_learnw/seed2: final=0.6539 best=0.6539 (took 53m 22s)  q = 0.422 0.434 0.593 0.737 0.629 0.586 1.471  dead-zone 0.0%-3.6%
+    OVERALL  83.6% of all 523 runs done | time left ~43h 08m | est. finish Wed 2026-12-23 09:49
+    progress : 5/10 runs (50.0%)   time left: ~4h 26m 3s (est. finish Mon 2026-12-21 19:07)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 15:35:16] DONE cifar10/tslu_learnw/seed2: final=0.9064 best=0.9068 (took 53m 36s)  q = 0.401 0.425 0.533 0.733 0.513 0.510 1.178  dead-zone 0.0%-6.0%
+    OVERALL  83.7% of all 523 runs done | time left ~42h 15m | est. finish Wed 2026-12-23 09:50
+    progress : 6/10 runs (60.0%)   time left: ~3h 33m 6s (est. finish Mon 2026-12-21 19:08)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 16:28:59] DONE cifar100/tslu_learnw/seed3: final=0.6475 best=0.6486 (took 53m 43s)  q = 0.406 0.443 0.612 0.751 0.626 0.581 1.450  dead-zone 0.0%-3.4%
+    OVERALL  83.9% of all 523 runs done | time left ~41h 22m | est. finish Wed 2026-12-23 09:50
+    progress : 7/10 runs (70.0%)   time left: ~2h 40m 1s (est. finish Mon 2026-12-21 19:08)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 17:22:30] DONE cifar10/tslu_learnw/seed3: final=0.9027 best=0.9040 (took 53m 31s)  q = 0.406 0.466 0.543 0.730 0.507 0.495 1.140  dead-zone 0.0%-6.4%
+    OVERALL  84.1% of all 523 runs done | time left ~40h 28m | est. finish Wed 2026-12-23 09:51
+    progress : 8/10 runs (80.0%)   time left: ~1h 46m 43s (est. finish Mon 2026-12-21 19:09)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 18:15:54] DONE cifar100/tslu_learnw/seed4: final=0.6477 best=0.6478 (took 53m 24s)  q = 0.384 0.420 0.601 0.752 0.624 0.564 1.391  dead-zone 0.0%-3.8%
+    OVERALL  84.3% of all 523 runs done | time left ~39h 35m | est. finish Wed 2026-12-23 09:51
+    progress : 9/10 runs (90.0%)   time left: ~53m 22s (est. finish Mon 2026-12-21 19:09)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 19:09:11] DONE cifar10/tslu_learnw/seed4: final=0.9046 best=0.9053 (took 53m 17s)  q = 0.429 0.415 0.560 0.716 0.502 0.489 1.126  dead-zone 0.0%-6.6%
+    OVERALL  84.5% of all 523 runs done | time left ~38h 42m | est. finish Wed 2026-12-23 09:51
+    progress : 10/10 runs (100.0%)   time left: ~0s (est. finish Mon 2026-12-21 19:09)
+
+=== cifar100: test accuracy (%), mean +/- std over seeds ===
+ activation  mean  std  count
+tslu_learnw 64.78 0.38      5
+
+=== cifar10: test accuracy (%), mean +/- std over seeds ===
+ activation  mean  std  count
+tslu_learnw 90.44 0.14      5
+
+=== learnable q: final value per layer (median over seeds) ===
+dataset   activation   layer
+cifar10   tslu_learnw  1        0.418
+                       2        0.425
+                       3        0.541
+                       4        0.725
+                       5        0.507
+                       6        0.495
+                       7        1.147
+cifar100  tslu_learnw  1        0.422
+                       2        0.434
+                       3        0.601
+                       4        0.752
+                       5        0.626
+                       6        0.579
+                       7        1.434
+
+All done at 2026-12-21 19:09:12. Results in: C:\Users\DrTha\TsLU\results\results_learnq_wide/
+Files: checkpoint.jsonl, raw_results.csv, summary_<dataset>.csv, history_long.csv, activation_stats.csv, q_history.csv
+
+# 2026-12-21T19:09:12.518504
+# C:\Users\DrTha\AppData\Local\Programs\Python\Python312\python.exe -u C:\Users\DrTha\TsLU\scripts\tslu_compact_cnn.py --outdir C:\Users\DrTha\TsLU\results\results_compact --activations tslu_2d3 tslu_3d4 tslu_7d8 tslu_1 tslu_5d4 tslu_3d2 tslu_7d4 relu gelu elu tslu_1_s0.5 tslu_1_s2 tslu_3d2_s0.5 tslu_3d2_s2 tslu_learn swish --seed-start 5 --seeds 5 --datasets cifar100 --data-root C:\Users\DrTha\TsLU\scripts\..\data
+device = cuda | outdir = C:\Users\DrTha\TsLU\results\results_compact | started 2026-12-21 19:09:30
+activations (16): tslu_2d3 tslu_3d4 tslu_7d8 tslu_1 tslu_5d4 tslu_3d2 tslu_7d4 relu gelu elu tslu_1_s0.5 tslu_1_s2 tslu_3d2_s0.5 tslu_3d2_s2 tslu_learn swish
+Starting fresh: 80 runs to perform (about 38h 40m 0s at 29 min per run).
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 19:37:54] DONE cifar100/tslu_2d3/seed5: final=0.6401 best=0.6433 (took 28m 24s)  dead-zone 0.2%-35.8%
+    OVERALL  84.7% of all 523 runs done | time left ~37h 25m | est. finish Wed 2026-12-23 09:03
+    progress : 1/80 runs (1.2%)   time left: ~37h 35m 42s (est. finish Wed 2026-12-23 09:13)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 20:06:17] DONE cifar100/tslu_3d4/seed5: final=0.6488 best=0.6504 (took 28m 23s)  dead-zone 0.0%-21.6%
+    OVERALL  84.9% of all 523 runs done | time left ~36h 56m | est. finish Wed 2026-12-23 09:02
+    progress : 2/80 runs (2.5%)   time left: ~37h 7m 4s (est. finish Wed 2026-12-23 09:13)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 20:34:41] DONE cifar100/tslu_7d8/seed5: final=0.6549 best=0.6562 (took 28m 24s)  dead-zone 0.0%-2.3%
+    OVERALL  85.1% of all 523 runs done | time left ~36h 28m | est. finish Wed 2026-12-23 09:03
+    progress : 3/80 runs (3.8%)   time left: ~36h 38m 27s (est. finish Wed 2026-12-23 09:13)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 21:01:31] DONE cifar100/tslu_1/seed5: final=0.6525 best=0.6530 (took 26m 50s)
+    OVERALL  85.3% of all 523 runs done | time left ~35h 30m | est. finish Wed 2026-12-23 08:31
+    progress : 4/80 runs (5.0%)   time left: ~36h 9m 6s (est. finish Wed 2026-12-23 09:10)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 21:29:16] DONE cifar100/tslu_5d4/seed5: final=0.6518 best=0.6541 (took 27m 44s)
+    OVERALL  85.5% of all 523 runs done | time left ~34h 58m | est. finish Wed 2026-12-23 08:27
+    progress : 5/80 runs (6.2%)   time left: ~35h 40m 12s (est. finish Wed 2026-12-23 09:09)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 21:56:59] DONE cifar100/tslu_3d2/seed5: final=0.6566 best=0.6586 (took 27m 43s)
+    OVERALL  85.7% of all 523 runs done | time left ~34h 27m | est. finish Wed 2026-12-23 08:24
+    progress : 6/80 runs (7.5%)   time left: ~35h 11m 17s (est. finish Wed 2026-12-23 09:08)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 22:24:44] DONE cifar100/tslu_7d4/seed5: final=0.6561 best=0.6605 (took 27m 46s)
+    OVERALL  85.9% of all 523 runs done | time left ~33h 58m | est. finish Wed 2026-12-23 08:22
+    progress : 7/80 runs (8.8%)   time left: ~34h 42m 25s (est. finish Wed 2026-12-23 09:07)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 22:44:39] DONE cifar100/relu/seed5: final=0.6278 best=0.6301 (took 19m 55s)
+    OVERALL  86.0% of all 523 runs done | time left ~32h 18m | est. finish Wed 2026-12-23 07:03
+    progress : 8/80 runs (10.0%)   time left: ~34h 10m 12s (est. finish Wed 2026-12-23 08:54)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 23:04:38] DONE cifar100/gelu/seed5: final=0.6512 best=0.6528 (took 19m 59s)
+    OVERALL  86.2% of all 523 runs done | time left ~30h 56m | est. finish Wed 2026-12-23 06:01
+    progress : 9/80 runs (11.2%)   time left: ~33h 38m 10s (est. finish Wed 2026-12-23 08:42)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 23:24:45] DONE cifar100/elu/seed5: final=0.6636 best=0.6655 (took 20m 7s)
+    OVERALL  86.4% of all 523 runs done | time left ~29h 48m | est. finish Wed 2026-12-23 05:13
+    progress : 10/80 runs (12.5%)   time left: ~33h 6m 19s (est. finish Wed 2026-12-23 08:31)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-21 23:51:58] DONE cifar100/tslu_1_s0.5/seed5: final=0.6399 best=0.6418 (took 27m 13s)
+    OVERALL  86.6% of all 523 runs done | time left ~29h 33m | est. finish Wed 2026-12-23 05:25
+    progress : 11/80 runs (13.8%)   time left: ~32h 37m 28s (est. finish Wed 2026-12-23 08:29)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 00:19:13] DONE cifar100/tslu_1_s2/seed5: final=0.6496 best=0.6502 (took 27m 15s)
+    OVERALL  86.8% of all 523 runs done | time left ~29h 17m | est. finish Wed 2026-12-23 05:36
+    progress : 12/80 runs (15.0%)   time left: ~32h 8m 40s (est. finish Wed 2026-12-23 08:27)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 00:47:34] DONE cifar100/tslu_3d2_s0.5/seed5: final=0.6539 best=0.6556 (took 28m 22s)
+    OVERALL  87.0% of all 523 runs done | time left ~29h 04m | est. finish Wed 2026-12-23 05:52
+    progress : 13/80 runs (16.2%)   time left: ~31h 40m 18s (est. finish Wed 2026-12-23 08:27)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 01:15:55] DONE cifar100/tslu_3d2_s2/seed5: final=0.6576 best=0.6589 (took 28m 21s)
+    OVERALL  87.2% of all 523 runs done | time left ~28h 49m | est. finish Wed 2026-12-23 06:05
+    progress : 14/80 runs (17.5%)   time left: ~31h 11m 56s (est. finish Wed 2026-12-23 08:27)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 02:08:52] DONE cifar100/tslu_learn/seed5: final=0.6528 best=0.6542 (took 52m 57s)  q = 0.546 0.585 0.641 0.746 0.633 0.613 1.478  dead-zone 0.0%-1.9%
+    OVERALL  87.4% of all 523 runs done | time left ~30h 19m | est. finish Wed 2026-12-23 08:28
+    progress : 15/80 runs (18.8%)   time left: ~30h 52m 42s (est. finish Wed 2026-12-23 09:01)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 02:28:52] DONE cifar100/swish/seed5: final=0.6560 best=0.6584 (took 20m 0s)
+    OVERALL  87.6% of all 523 runs done | time left ~29h 19m | est. finish Wed 2026-12-23 07:48
+    progress : 16/80 runs (20.0%)   time left: ~30h 21m 6s (est. finish Wed 2026-12-23 08:49)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 02:57:12] DONE cifar100/tslu_2d3/seed6: final=0.6523 best=0.6527 (took 28m 20s)  dead-zone 0.3%-37.2%
+    OVERALL  87.8% of all 523 runs done | time left ~28h 55m | est. finish Wed 2026-12-23 07:52
+    progress : 17/80 runs (21.2%)   time left: ~29h 52m 36s (est. finish Wed 2026-12-23 08:49)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 03:25:31] DONE cifar100/tslu_3d4/seed6: final=0.6513 best=0.6526 (took 28m 20s)  dead-zone 0.1%-24.5%
+    OVERALL  88.0% of all 523 runs done | time left ~28h 30m | est. finish Wed 2026-12-23 07:56
+    progress : 18/80 runs (22.5%)   time left: ~29h 24m 6s (est. finish Wed 2026-12-23 08:49)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 03:53:52] DONE cifar100/tslu_7d8/seed6: final=0.6530 best=0.6531 (took 28m 21s)  dead-zone 0.0%-2.4%
+    OVERALL  88.1% of all 523 runs done | time left ~28h 05m | est. finish Wed 2026-12-23 07:59
+    progress : 19/80 runs (23.8%)   time left: ~28h 55m 37s (est. finish Wed 2026-12-23 08:49)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 04:20:37] DONE cifar100/tslu_1/seed6: final=0.6496 best=0.6500 (took 26m 45s)
+    OVERALL  88.3% of all 523 runs done | time left ~27h 35m | est. finish Wed 2026-12-23 07:56
+    progress : 20/80 runs (25.0%)   time left: ~28h 26m 36s (est. finish Wed 2026-12-23 08:47)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 04:48:20] DONE cifar100/tslu_5d4/seed6: final=0.6536 best=0.6558 (took 27m 42s)
+    OVERALL  88.5% of all 523 runs done | time left ~27h 08m | est. finish Wed 2026-12-23 07:56
+    progress : 21/80 runs (26.2%)   time left: ~27h 57m 55s (est. finish Wed 2026-12-23 08:46)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 05:16:01] DONE cifar100/tslu_3d2/seed6: final=0.6585 best=0.6594 (took 27m 41s)
+    OVERALL  88.7% of all 523 runs done | time left ~26h 41m | est. finish Wed 2026-12-23 07:57
+    progress : 22/80 runs (27.5%)   time left: ~27h 29m 14s (est. finish Wed 2026-12-23 08:45)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 05:43:41] DONE cifar100/tslu_7d4/seed6: final=0.6566 best=0.6587 (took 27m 40s)
+    OVERALL  88.9% of all 523 runs done | time left ~26h 13m | est. finish Wed 2026-12-23 07:57
+    progress : 23/80 runs (28.8%)   time left: ~27h 0m 33s (est. finish Wed 2026-12-23 08:44)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 06:03:51] DONE cifar100/relu/seed6: final=0.6296 best=0.6298 (took 20m 10s)
+    OVERALL  89.1% of all 523 runs done | time left ~25h 28m | est. finish Wed 2026-12-23 07:32
+    progress : 24/80 runs (30.0%)   time left: ~26h 29m 37s (est. finish Wed 2026-12-23 08:33)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 06:23:56] DONE cifar100/gelu/seed6: final=0.6474 best=0.6505 (took 20m 5s)
+    OVERALL  89.3% of all 523 runs done | time left ~24h 45m | est. finish Wed 2026-12-23 07:09
+    progress : 25/80 runs (31.2%)   time left: ~25h 58m 45s (est. finish Wed 2026-12-23 08:22)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 06:44:00] DONE cifar100/elu/seed6: final=0.6607 best=0.6625 (took 20m 4s)
+    OVERALL  89.5% of all 523 runs done | time left ~24h 04m | est. finish Wed 2026-12-23 06:48
+    progress : 26/80 runs (32.5%)   time left: ~25h 28m 1s (est. finish Wed 2026-12-23 08:12)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 07:11:12] DONE cifar100/tslu_1_s0.5/seed6: final=0.6527 best=0.6529 (took 27m 12s)
+    OVERALL  89.7% of all 523 runs done | time left ~23h 38m | est. finish Wed 2026-12-23 06:49
+    progress : 27/80 runs (33.8%)   time left: ~24h 59m 24s (est. finish Wed 2026-12-23 08:10)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 07:38:26] DONE cifar100/tslu_1_s2/seed6: final=0.6479 best=0.6497 (took 27m 15s)
+    OVERALL  89.9% of all 523 runs done | time left ~23h 12m | est. finish Wed 2026-12-23 06:51
+    progress : 28/80 runs (35.0%)   time left: ~24h 30m 50s (est. finish Wed 2026-12-23 08:09)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 08:06:41] DONE cifar100/tslu_3d2_s0.5/seed6: final=0.6462 best=0.6487 (took 28m 14s)
+    OVERALL  90.1% of all 523 runs done | time left ~22h 48m | est. finish Wed 2026-12-23 06:55
+    progress : 29/80 runs (36.2%)   time left: ~24h 2m 32s (est. finish Wed 2026-12-23 08:09)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 08:34:54] DONE cifar100/tslu_3d2_s2/seed6: final=0.6638 best=0.6643 (took 28m 14s)
+    OVERALL  90.2% of all 523 runs done | time left ~22h 24m | est. finish Wed 2026-12-23 06:59
+    progress : 30/80 runs (37.5%)   time left: ~23h 34m 14s (est. finish Wed 2026-12-23 08:09)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 09:27:37] DONE cifar100/tslu_learn/seed6: final=0.6502 best=0.6508 (took 52m 43s)  q = 0.546 0.600 0.642 0.750 0.644 0.606 1.433  dead-zone 0.0%-2.0%
+    OVERALL  90.4% of all 523 runs done | time left ~22h 38m | est. finish Wed 2026-12-23 08:06
+    progress : 31/80 runs (38.8%)   time left: ~23h 12m 13s (est. finish Wed 2026-12-23 08:39)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 09:47:44] DONE cifar100/swish/seed6: final=0.6476 best=0.6491 (took 20m 6s)
+    OVERALL  90.6% of all 523 runs done | time left ~21h 59m | est. finish Wed 2026-12-23 07:47
+    progress : 32/80 runs (40.0%)   time left: ~22h 41m 43s (est. finish Wed 2026-12-23 08:29)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 10:16:04] DONE cifar100/tslu_2d3/seed7: final=0.6539 best=0.6547 (took 28m 20s)  dead-zone 0.2%-34.4%
+    OVERALL  90.8% of all 523 runs done | time left ~21h 33m | est. finish Wed 2026-12-23 07:49
+    progress : 33/80 runs (41.2%)   time left: ~22h 13m 21s (est. finish Wed 2026-12-23 08:29)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 10:44:24] DONE cifar100/tslu_3d4/seed7: final=0.6463 best=0.6473 (took 28m 20s)  dead-zone 0.0%-23.0%
+    OVERALL  91.0% of all 523 runs done | time left ~21h 06m | est. finish Wed 2026-12-23 07:51
+    progress : 34/80 runs (42.5%)   time left: ~21h 44m 58s (est. finish Wed 2026-12-23 08:29)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 11:12:47] DONE cifar100/tslu_7d8/seed7: final=0.6454 best=0.6468 (took 28m 23s)  dead-zone 0.0%-1.9%
+    OVERALL  91.2% of all 523 runs done | time left ~20h 40m | est. finish Wed 2026-12-23 07:53
+    progress : 35/80 runs (43.8%)   time left: ~21h 16m 36s (est. finish Wed 2026-12-23 08:29)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 11:39:38] DONE cifar100/tslu_1/seed7: final=0.6518 best=0.6527 (took 26m 51s)
+    OVERALL  91.4% of all 523 runs done | time left ~20h 12m | est. finish Wed 2026-12-23 07:51
+    progress : 36/80 runs (45.0%)   time left: ~20h 47m 54s (est. finish Wed 2026-12-23 08:27)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 12:07:28] DONE cifar100/tslu_5d4/seed7: final=0.6501 best=0.6516 (took 27m 50s)
+    OVERALL  91.6% of all 523 runs done | time left ~19h 45m | est. finish Wed 2026-12-23 07:52
+    progress : 37/80 runs (46.2%)   time left: ~20h 19m 25s (est. finish Wed 2026-12-23 08:26)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 12:35:18] DONE cifar100/tslu_3d2/seed7: final=0.6551 best=0.6555 (took 27m 50s)
+    OVERALL  91.8% of all 523 runs done | time left ~19h 17m | est. finish Wed 2026-12-23 07:53
+    progress : 38/80 runs (47.5%)   time left: ~19h 50m 57s (est. finish Wed 2026-12-23 08:26)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 13:03:27] DONE cifar100/tslu_7d4/seed7: final=0.6495 best=0.6521 (took 28m 9s)
+    OVERALL  92.0% of all 523 runs done | time left ~18h 51m | est. finish Wed 2026-12-23 07:54
+    progress : 39/80 runs (48.8%)   time left: ~19h 22m 33s (est. finish Wed 2026-12-23 08:26)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 13:23:29] DONE cifar100/relu/seed7: final=0.6284 best=0.6300 (took 20m 2s)
+    OVERALL  92.2% of all 523 runs done | time left ~18h 16m | est. finish Wed 2026-12-23 07:39
+    progress : 40/80 runs (50.0%)   time left: ~18h 52m 32s (est. finish Wed 2026-12-23 08:16)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 13:43:31] DONE cifar100/gelu/seed7: final=0.6488 best=0.6502 (took 20m 2s)
+    OVERALL  92.4% of all 523 runs done | time left ~17h 41m | est. finish Wed 2026-12-23 07:25
+    progress : 41/80 runs (51.2%)   time left: ~18h 22m 37s (est. finish Wed 2026-12-23 08:06)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 14:03:33] DONE cifar100/elu/seed7: final=0.6583 best=0.6597 (took 20m 2s)
+    OVERALL  92.5% of all 523 runs done | time left ~17h 08m | est. finish Wed 2026-12-23 07:11
+    progress : 42/80 runs (52.5%)   time left: ~17h 52m 47s (est. finish Wed 2026-12-23 07:56)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 14:31:09] DONE cifar100/tslu_1_s0.5/seed7: final=0.6480 best=0.6486 (took 27m 36s)
+    OVERALL  92.7% of all 523 runs done | time left ~16h 41m | est. finish Wed 2026-12-23 07:12
+    progress : 43/80 runs (53.8%)   time left: ~17h 24m 26s (est. finish Wed 2026-12-23 07:55)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 14:58:51] DONE cifar100/tslu_1_s2/seed7: final=0.6520 best=0.6527 (took 27m 42s)
+    OVERALL  92.9% of all 523 runs done | time left ~16h 15m | est. finish Wed 2026-12-23 07:13
+    progress : 44/80 runs (55.0%)   time left: ~16h 56m 7s (est. finish Wed 2026-12-23 07:54)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 15:27:54] DONE cifar100/tslu_3d2_s0.5/seed7: final=0.6515 best=0.6531 (took 29m 3s)
+    OVERALL  93.1% of all 523 runs done | time left ~15h 49m | est. finish Wed 2026-12-23 07:17
+    progress : 45/80 runs (56.2%)   time left: ~16h 28m 2s (est. finish Wed 2026-12-23 07:55)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 15:57:10] DONE cifar100/tslu_3d2_s2/seed7: final=0.6536 best=0.6547 (took 29m 15s)
+    OVERALL  93.3% of all 523 runs done | time left ~15h 24m | est. finish Wed 2026-12-23 07:21
+    progress : 46/80 runs (57.5%)   time left: ~15h 59m 58s (est. finish Wed 2026-12-23 07:57)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 16:58:02] DONE cifar100/tslu_learn/seed7: final=0.6514 best=0.6535 (took 1h 0m 53s)  q = 0.563 0.569 0.702 0.764 0.641 0.614 1.454  dead-zone 0.0%-2.0%
+    OVERALL  93.5% of all 523 runs done | time left ~15h 20m | est. finish Wed 2026-12-23 08:18
+    progress : 47/80 runs (58.8%)   time left: ~15h 36m 57s (est. finish Wed 2026-12-23 08:34)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 17:18:16] DONE cifar100/swish/seed7: final=0.6486 best=0.6514 (took 20m 14s)
+    OVERALL  93.7% of all 523 runs done | time left ~14h 47m | est. finish Wed 2026-12-23 08:06
+    progress : 48/80 runs (60.0%)   time left: ~15h 7m 18s (est. finish Wed 2026-12-23 08:25)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 17:46:35] DONE cifar100/tslu_2d3/seed8: final=0.6452 best=0.6457 (took 28m 19s)  dead-zone 0.3%-34.4%
+    OVERALL  93.9% of all 523 runs done | time left ~14h 20m | est. finish Wed 2026-12-23 08:07
+    progress : 49/80 runs (61.2%)   time left: ~14h 38m 56s (est. finish Wed 2026-12-23 08:25)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 18:14:54] DONE cifar100/tslu_3d4/seed8: final=0.6482 best=0.6501 (took 28m 19s)  dead-zone 0.1%-21.7%
+    OVERALL  94.1% of all 523 runs done | time left ~13h 53m | est. finish Wed 2026-12-23 08:08
+    progress : 50/80 runs (62.5%)   time left: ~14h 10m 35s (est. finish Wed 2026-12-23 08:25)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 18:43:12] DONE cifar100/tslu_7d8/seed8: final=0.6516 best=0.6547 (took 28m 19s)  dead-zone 0.0%-2.4%
+    OVERALL  94.3% of all 523 runs done | time left ~13h 25m | est. finish Wed 2026-12-23 08:09
+    progress : 51/80 runs (63.8%)   time left: ~13h 42m 13s (est. finish Wed 2026-12-23 08:25)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 19:09:57] DONE cifar100/tslu_1/seed8: final=0.6485 best=0.6498 (took 26m 44s)
+    OVERALL  94.5% of all 523 runs done | time left ~12h 57m | est. finish Wed 2026-12-23 08:07
+    progress : 52/80 runs (65.0%)   time left: ~13h 13m 39s (est. finish Wed 2026-12-23 08:23)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 19:37:44] DONE cifar100/tslu_5d4/seed8: final=0.6543 best=0.6564 (took 27m 47s)
+    OVERALL  94.6% of all 523 runs done | time left ~12h 29m | est. finish Wed 2026-12-23 08:07
+    progress : 53/80 runs (66.2%)   time left: ~12h 45m 14s (est. finish Wed 2026-12-23 08:22)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 20:05:31] DONE cifar100/tslu_3d2/seed8: final=0.6588 best=0.6589 (took 27m 48s)
+    OVERALL  94.8% of all 523 runs done | time left ~12h 02m | est. finish Wed 2026-12-23 08:07
+    progress : 54/80 runs (67.5%)   time left: ~12h 16m 50s (est. finish Wed 2026-12-23 08:22)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 20:33:20] DONE cifar100/tslu_7d4/seed8: final=0.6556 best=0.6557 (took 27m 49s)
+    OVERALL  95.0% of all 523 runs done | time left ~11h 34m | est. finish Wed 2026-12-23 08:08
+    progress : 55/80 runs (68.8%)   time left: ~11h 48m 26s (est. finish Wed 2026-12-23 08:21)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 20:53:24] DONE cifar100/relu/seed8: final=0.6206 best=0.6237 (took 20m 5s)
+    OVERALL  95.2% of all 523 runs done | time left ~11h 03m | est. finish Wed 2026-12-23 07:57
+    progress : 56/80 runs (70.0%)   time left: ~11h 19m 10s (est. finish Wed 2026-12-23 08:12)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 21:13:30] DONE cifar100/gelu/seed8: final=0.6517 best=0.6517 (took 20m 6s)
+    OVERALL  95.4% of all 523 runs done | time left ~10h 33m | est. finish Wed 2026-12-23 07:46
+    progress : 57/80 runs (71.2%)   time left: ~10h 50m 0s (est. finish Wed 2026-12-23 08:03)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 21:33:33] DONE cifar100/elu/seed8: final=0.6611 best=0.6627 (took 20m 2s)
+    OVERALL  95.6% of all 523 runs done | time left ~10h 02m | est. finish Wed 2026-12-23 07:36
+    progress : 58/80 runs (72.5%)   time left: ~10h 20m 55s (est. finish Wed 2026-12-23 07:54)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 22:01:04] DONE cifar100/tslu_1_s0.5/seed8: final=0.6518 best=0.6542 (took 27m 32s)
+    OVERALL  95.8% of all 523 runs done | time left ~9h 35m | est. finish Wed 2026-12-23 07:36
+    progress : 59/80 runs (73.8%)   time left: ~9h 52m 37s (est. finish Wed 2026-12-23 07:53)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 22:28:40] DONE cifar100/tslu_1_s2/seed8: final=0.6566 best=0.6574 (took 27m 36s)
+    OVERALL  96.0% of all 523 runs done | time left ~9h 08m | est. finish Wed 2026-12-23 07:37
+    progress : 60/80 runs (75.0%)   time left: ~9h 24m 21s (est. finish Wed 2026-12-23 07:53)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 22:57:25] DONE cifar100/tslu_3d2_s0.5/seed8: final=0.6449 best=0.6474 (took 28m 45s)
+    OVERALL  96.2% of all 523 runs done | time left ~8h 41m | est. finish Wed 2026-12-23 07:38
+    progress : 61/80 runs (76.2%)   time left: ~8h 56m 11s (est. finish Wed 2026-12-23 07:53)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-22 23:26:07] DONE cifar100/tslu_3d2_s2/seed8: final=0.6604 best=0.6630 (took 28m 42s)
+    OVERALL  96.4% of all 523 runs done | time left ~8h 14m | est. finish Wed 2026-12-23 07:40
+    progress : 62/80 runs (77.5%)   time left: ~8h 28m 0s (est. finish Wed 2026-12-23 07:54)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 00:19:35] DONE cifar100/tslu_learn/seed8: final=0.6479 best=0.6496 (took 53m 27s)  q = 0.549 0.581 0.645 0.752 0.647 0.614 1.479  dead-zone 0.0%-1.9%
+    OVERALL  96.6% of all 523 runs done | time left ~7h 54m | est. finish Wed 2026-12-23 08:13
+    progress : 63/80 runs (78.8%)   time left: ~8h 1m 42s (est. finish Wed 2026-12-23 08:21)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 00:39:47] DONE cifar100/swish/seed8: final=0.6464 best=0.6481 (took 20m 12s)
+    OVERALL  96.7% of all 523 runs done | time left ~7h 24m | est. finish Wed 2026-12-23 08:04
+    progress : 64/80 runs (80.0%)   time left: ~7h 32m 47s (est. finish Wed 2026-12-23 08:12)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 01:08:27] DONE cifar100/tslu_2d3/seed9: final=0.6436 best=0.6457 (took 28m 40s)  dead-zone 0.2%-35.7%
+    OVERALL  96.9% of all 523 runs done | time left ~6h 57m | est. finish Wed 2026-12-23 08:05
+    progress : 65/80 runs (81.2%)   time left: ~7h 4m 30s (est. finish Wed 2026-12-23 08:12)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 01:37:08] DONE cifar100/tslu_3d4/seed9: final=0.6534 best=0.6542 (took 28m 41s)  dead-zone 0.0%-23.7%
+    OVERALL  97.1% of all 523 runs done | time left ~6h 29m | est. finish Wed 2026-12-23 08:06
+    progress : 66/80 runs (82.5%)   time left: ~6h 36m 14s (est. finish Wed 2026-12-23 08:13)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 02:05:42] DONE cifar100/tslu_7d8/seed9: final=0.6490 best=0.6506 (took 28m 34s)  dead-zone 0.0%-2.3%
+    OVERALL  97.3% of all 523 runs done | time left ~6h 02m | est. finish Wed 2026-12-23 08:07
+    progress : 67/80 runs (83.8%)   time left: ~6h 7m 57s (est. finish Wed 2026-12-23 08:13)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 02:32:36] DONE cifar100/tslu_1/seed9: final=0.6501 best=0.6524 (took 26m 54s)
+    OVERALL  97.5% of all 523 runs done | time left ~5h 34m | est. finish Wed 2026-12-23 08:06
+    progress : 68/80 runs (85.0%)   time left: ~5h 39m 34s (est. finish Wed 2026-12-23 08:12)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 03:00:29] DONE cifar100/tslu_5d4/seed9: final=0.6528 best=0.6545 (took 27m 53s)
+    OVERALL  97.7% of all 523 runs done | time left ~5h 06m | est. finish Wed 2026-12-23 08:07
+    progress : 69/80 runs (86.2%)   time left: ~5h 11m 15s (est. finish Wed 2026-12-23 08:11)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 03:28:15] DONE cifar100/tslu_3d2/seed9: final=0.6555 best=0.6568 (took 27m 46s)
+    OVERALL  97.9% of all 523 runs done | time left ~4h 38m | est. finish Wed 2026-12-23 08:07
+    progress : 70/80 runs (87.5%)   time left: ~4h 42m 56s (est. finish Wed 2026-12-23 08:11)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 03:56:05] DONE cifar100/tslu_7d4/seed9: final=0.6580 best=0.6595 (took 27m 51s)
+    OVERALL  98.1% of all 523 runs done | time left ~4h 11m | est. finish Wed 2026-12-23 08:07
+    progress : 71/80 runs (88.8%)   time left: ~4h 14m 37s (est. finish Wed 2026-12-23 08:10)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 04:16:09] DONE cifar100/relu/seed9: final=0.6245 best=0.6259 (took 20m 4s)
+    OVERALL  98.3% of all 523 runs done | time left ~3h 42m | est. finish Wed 2026-12-23 07:58
+    progress : 72/80 runs (90.0%)   time left: ~3h 46m 3s (est. finish Wed 2026-12-23 08:02)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 04:36:23] DONE cifar100/gelu/seed9: final=0.6468 best=0.6488 (took 20m 14s)
+    OVERALL  98.5% of all 523 runs done | time left ~3h 14m | est. finish Wed 2026-12-23 07:50
+    progress : 73/80 runs (91.2%)   time left: ~3h 17m 33s (est. finish Wed 2026-12-23 07:53)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 04:56:28] DONE cifar100/elu/seed9: final=0.6657 best=0.6659 (took 20m 5s)
+    OVERALL  98.7% of all 523 runs done | time left ~2h 46m | est. finish Wed 2026-12-23 07:42
+    progress : 74/80 runs (92.5%)   time left: ~2h 49m 7s (est. finish Wed 2026-12-23 07:45)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 05:23:56] DONE cifar100/tslu_1_s0.5/seed9: final=0.6504 best=0.6512 (took 27m 28s)
+    OVERALL  98.9% of all 523 runs done | time left ~2h 18m | est. finish Wed 2026-12-23 07:42
+    progress : 75/80 runs (93.8%)   time left: ~2h 20m 55s (est. finish Wed 2026-12-23 07:44)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 05:51:17] DONE cifar100/tslu_1_s2/seed9: final=0.6558 best=0.6563 (took 27m 21s)
+    OVERALL  99.0% of all 523 runs done | time left ~1h 51m | est. finish Wed 2026-12-23 07:42
+    progress : 76/80 runs (95.0%)   time left: ~1h 52m 43s (est. finish Wed 2026-12-23 07:44)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 06:19:34] DONE cifar100/tslu_3d2_s0.5/seed9: final=0.6490 best=0.6525 (took 28m 17s)
+    OVERALL  99.2% of all 523 runs done | time left ~1h 24m | est. finish Wed 2026-12-23 07:43
+    progress : 77/80 runs (96.2%)   time left: ~1h 24m 32s (est. finish Wed 2026-12-23 07:44)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 06:47:50] DONE cifar100/tslu_3d2_s2/seed9: final=0.6591 best=0.6600 (took 28m 16s)
+    OVERALL  99.4% of all 523 runs done | time left ~56m | est. finish Wed 2026-12-23 07:44
+    progress : 78/80 runs (97.5%)   time left: ~56m 22s (est. finish Wed 2026-12-23 07:44)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 07:40:36] DONE cifar100/tslu_learn/seed9: final=0.6483 best=0.6494 (took 52m 46s)  q = 0.549 0.576 0.704 0.761 0.649 0.617 1.462  dead-zone 0.0%-1.8%
+    OVERALL  99.6% of all 523 runs done | time left ~29m | est. finish Wed 2026-12-23 08:10
+    progress : 79/80 runs (98.8%)   time left: ~28m 17s (est. finish Wed 2026-12-23 08:08)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-23 08:00:34] DONE cifar100/swish/seed9: final=0.6486 best=0.6502 (took 19m 58s)
+    OVERALL  99.8% of all 523 runs done | time left ~2m | est. finish Wed 2026-12-23 08:02
+    progress : 80/80 runs (100.0%)   time left: ~0s (est. finish Wed 2026-12-23 08:00)
+
+=== cifar100: test accuracy (%), mean +/- std over seeds ===
+   activation  mean  std  count
+          elu 66.27 0.27     10
+  tslu_3d2_s2 65.92 0.27     10
+     tslu_7d4 65.62 0.28     10
+     tslu_3d2 65.51 0.25     10
+    tslu_1_s2 65.34 0.31     10
+     tslu_5d4 65.13 0.34     10
+tslu_3d2_s0.5 65.10 0.37     10
+       tslu_1 65.03 0.24     10
+   tslu_learn 64.95 0.38     10
+        swish 64.93 0.32     10
+     tslu_7d8 64.93 0.55     10
+         gelu 64.86 0.28     10
+  tslu_1_s0.5 64.85 0.38     10
+     tslu_2d3 64.81 0.47     10
+     tslu_3d4 64.81 0.29     10
+         relu 62.82 0.41     10
+
+=== learnable q: final value per layer (median over seeds) ===
+dataset   activation  layer
+cifar10   tslu_learn  1        0.553
+                      2        0.568
+                      3        0.615
+                      4        0.720
+                      5        0.550
+                      6        0.571
+                      7        1.161
+cifar100  tslu_learn  1        0.549
+                      2        0.574
+                      3        0.652
+                      4        0.756
+                      5        0.640
+                      6        0.613
+                      7        1.451
+
+All done at 2026-12-23 08:00:34. Results in: C:\Users\DrTha\TsLU\results\results_compact/
+Files: checkpoint.jsonl, raw_results.csv, summary_<dataset>.csv, history_long.csv, activation_stats.csv, q_history.csv
+
+# 2026-12-23T08:00:34.631359
+# C:\Users\DrTha\AppData\Local\Programs\Python\Python312\python.exe -u C:\Users\DrTha\TsLU\scripts\stats_tslu.py C:\Users\DrTha\TsLU\results
+stats_tslu.py  results root: C:\Users\DrTha\TsLU\results
+====================================================================================================
+TABLE 2: compact CNN  test accuracy (%), mean +/- std over seeds; paired t-test against q = 1 (LapLU), Holm within the table
+  cifar10
+    TsLU_2/3                   n= 5   90.60 +/- 0.13   delta -0.08 pp  p 0.037   Holm 0.770       dead-zone 8.08%
+    TsLU_3/4                   n= 5   90.65 +/- 0.30   delta -0.03 pp  p 0.833   Holm 1.000       dead-zone 5.83%
+    TsLU_7/8                   n= 5   90.68 +/- 0.37   delta +0.00 pp  p 1.000   Holm 1.000       dead-zone 1.29%
+    TsLU_1 (LapLU)             n= 5   90.68 +/- 0.12   delta +0.00 pp  p -       Holm -           dead-zone 0.00%
+    TsLU_5/4                   n= 5   91.01 +/- 0.12   delta +0.33 pp  p 0.005   Holm 0.115       dead-zone 0.00%
+    TsLU_3/2 (pSigLU_2,2)      n= 5   90.88 +/- 0.19   delta +0.21 pp  p 0.060   Holm 1.000       dead-zone 0.00%
+    TsLU_7/4                   n= 5   90.88 +/- 0.12   delta +0.21 pp  p 0.055   Holm 1.000       dead-zone 0.00%
+    TsLU_learn                 n= 5   90.52 +/- 0.27   delta -0.16 pp  p 0.230   Holm 1.000       dead-zone 1.76%
+    TsLU_1,s=0.5 (LapLU_1/2)   n= 5   90.43 +/- 0.29   delta -0.25 pp  p 0.091   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2,s=0.5 (pSigLU_2)  n= 5   90.75 +/- 0.21   delta +0.08 pp  p 0.407   Holm 1.000       dead-zone 0.00%
+    TsLU_1,s=2                 n= 5   91.01 +/- 0.22   delta +0.33 pp  p 0.078   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2,s=2               n= 5   90.99 +/- 0.04   delta +0.32 pp  p 0.003   Holm 0.078       dead-zone 0.00%
+    ReLU                       n= 5   90.10 +/- 0.26   delta -0.57 pp  p 0.004   Holm 0.092       dead-zone 0.00%
+    GELU                       n= 5   90.46 +/- 0.12   delta -0.21 pp  p 0.004   Holm 0.092       dead-zone 0.00%
+    ELU                        n= 5   90.68 +/- 0.25   delta +0.01 pp  p 0.961   Holm 1.000       dead-zone 0.00%
+    Swish                      n= 5   91.00 +/- 0.21   delta +0.32 pp  p 0.040   Holm 0.808       dead-zone 0.00%
+  figure written: figures/fig_compact_cifar10_vs_q.png
+  cifar100
+    TsLU_2/3                   n=10   64.81 +/- 0.47   delta -0.21 pp  p 0.240   Holm 1.000       dead-zone 5.76%
+    TsLU_3/4                   n=10   64.81 +/- 0.29   delta -0.22 pp  p 0.076   Holm 1.000       dead-zone 3.41%
+    TsLU_7/8                   n=10   64.93 +/- 0.55   delta -0.10 pp  p 0.574   Holm 1.000       dead-zone 0.33%
+    TsLU_1 (LapLU)             n=10   65.03 +/- 0.24   delta +0.00 pp  p -       Holm -           dead-zone 0.00%
+    TsLU_5/4                   n=10   65.13 +/- 0.34   delta +0.11 pp  p 0.244   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2 (pSigLU_2,2)      n=10   65.51 +/- 0.25   delta +0.49 pp  p 0.003   Holm 0.071       dead-zone 0.00%
+    TsLU_7/4                   n=10   65.62 +/- 0.28   delta +0.59 pp  p 0.001   Holm 0.039   *   dead-zone 0.00%
+    TsLU_learn                 n=10   64.95 +/- 0.38   delta -0.07 pp  p 0.409   Holm 1.000       dead-zone 1.04%
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10   64.85 +/- 0.38   delta -0.17 pp  p 0.356   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10   65.10 +/- 0.37   delta +0.07 pp  p 0.605   Holm 1.000       dead-zone 0.00%
+    TsLU_1,s=2                 n=10   65.34 +/- 0.31   delta +0.31 pp  p 0.068   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2,s=2               n=10   65.91 +/- 0.27   delta +0.89 pp  p <0.001  Holm 0.001   *   dead-zone 0.00%
+    ReLU                       n=10   62.82 +/- 0.41   delta -2.21 pp  p <0.001  Holm <0.001  *   dead-zone 0.00%
+    GELU                       n=10   64.86 +/- 0.28   delta -0.17 pp  p 0.253   Holm 1.000       dead-zone 0.00%
+    ELU                        n=10   66.27 +/- 0.27   delta +1.25 pp  p <0.001  Holm <0.001  *   dead-zone 0.00%
+    Swish                      n=10   64.93 +/- 0.32   delta -0.09 pp  p 0.200   Holm 1.000       dead-zone 0.00%
+  figure written: figures/fig_compact_cifar100_vs_q.png
+====================================================================================================
+TABLE 3: ResNet-18  test accuracy (%), mean +/- std over seeds; paired t-test against q = 1 (LapLU), Holm within the table
+  cifar100
+    TsLU_2/3                   n= 5   76.44 +/- 0.45   delta -0.01 pp  p 0.981   Holm 1.000       dead-zone 0.01%
+    TsLU_1 (LapLU)             n= 5   76.45 +/- 0.27   delta +0.00 pp  p -       Holm -           dead-zone 0.00%
+    TsLU_3/2 (pSigLU_2,2)      n= 5   75.93 +/- 0.31   delta -0.52 pp  p 0.012   Holm 0.058       dead-zone 0.00%
+    TsLU_learn                 n= 5   76.24 +/- 0.41   delta -0.20 pp  p 0.480   Holm 1.000       dead-zone 0.06%
+    ReLU                       n= 5   76.03 +/- 0.19   delta -0.41 pp  p 0.022   Holm 0.089       dead-zone 0.00%
+    GELU                       n= 5   76.34 +/- 0.31   delta -0.10 pp  p 0.501   Holm 1.000       dead-zone 0.00%
+  figure written: figures/fig_resnet18_cifar100_vs_q.png
+====================================================================================================
+TABLE 4  Sobolev gradient-matching MSE (mean over seeds); ratio to LapLU and Wilcoxon signed-rank against q = 1, Holm within the table
+  lambda = 1, sin1d
+    TsLU_0.4                   n=20  grad-MSE 6.500e-05 +/- 1.3e-04   x1.03 of LapLU  p 0.452   Holm 1.000   
+    TsLU_0.45                  n=20  grad-MSE 2.839e-05 +/- 6.0e-05   x0.45 of LapLU  p 0.756   Holm 1.000   
+    TsLU_1/2                   n=20  grad-MSE 7.027e-05 +/- 1.9e-04   x1.11 of LapLU  p 0.277   Holm 1.000   
+    TsLU_0.52                  n=20  grad-MSE 1.127e-04 +/- 1.7e-04   x1.78 of LapLU  p 0.202   Holm 1.000   
+    TsLU_0.55                  n=20  grad-MSE 3.471e-05 +/- 5.4e-05   x0.55 of LapLU  p 0.927   Holm 1.000   
+    TsLU_0.58                  n=20  grad-MSE 6.345e-05 +/- 1.2e-04   x1.00 of LapLU  p 0.729   Holm 1.000   
+    TsLU_0.6                   n=20  grad-MSE 2.172e-05 +/- 3.1e-05   x0.34 of LapLU  p 0.596   Holm 1.000   
+    TsLU_0.65                  n=20  grad-MSE 2.715e-05 +/- 4.6e-05   x0.43 of LapLU  p 0.701   Holm 1.000   
+    TsLU_2/3                   n=20  grad-MSE 7.336e-05 +/- 1.9e-04   x1.16 of LapLU  p 0.571   Holm 1.000   
+    TsLU_0.7                   n=20  grad-MSE 2.914e-05 +/- 6.6e-05   x0.46 of LapLU  p 0.177   Holm 1.000   
+    TsLU_3/4                   n=20  grad-MSE 6.026e-05 +/- 1.5e-04   x0.95 of LapLU  p 0.648   Holm 1.000   
+    TsLU_7/8                   n=20  grad-MSE 3.496e-05 +/- 7.3e-05   x0.55 of LapLU  p 0.985   Holm 1.000   
+    TsLU_1 (LapLU)             n=20  grad-MSE 6.338e-05 +/- 1.8e-04   x1.00 of LapLU  p -       Holm -       
+    TsLU_5/4                   n=20  grad-MSE 6.123e-05 +/- 1.6e-04   x0.97 of LapLU  p 1.000   Holm 1.000   
+    TsLU_3/2 (pSigLU_2,2)      n=20  grad-MSE 7.902e-05 +/- 2.4e-04   x1.25 of LapLU  p 0.596   Holm 1.000   
+    TsLU_7/4                   n=20  grad-MSE 2.073e-05 +/- 3.1e-05   x0.33 of LapLU  p 0.927   Holm 1.000   
+    ReLU                       n=20  grad-MSE 2.935e-01 +/- 2.7e-01   x4631.33 of LapLU  p <0.001  Holm <0.001  *
+    GELU                       n=20  grad-MSE 8.802e-05 +/- 1.8e-04   x1.39 of LapLU  p 0.546   Holm 1.000   
+    ELU                        n=20  grad-MSE 2.946e-04 +/- 7.6e-04   x4.65 of LapLU  p 0.114   Holm 1.000   
+  figure written: figures/fig_sobolev_sin1d_vs_q.png
+  lambda = 1, gauss1d
+    TsLU_0.4                   n=20  grad-MSE 1.970e-06 +/- 4.6e-06   x1.08 of LapLU  p 0.312   Holm 1.000   
+    TsLU_0.45                  n=20  grad-MSE 4.682e-07 +/- 9.9e-07   x0.26 of LapLU  p 0.985   Holm 1.000   
+    TsLU_1/2                   n=20  grad-MSE 3.287e-07 +/- 1.1e-06   x0.18 of LapLU  p 0.036   Holm 1.000   
+    TsLU_0.52                  n=20  grad-MSE 2.161e-06 +/- 6.3e-06   x1.19 of LapLU  p 0.368   Holm 1.000   
+    TsLU_0.55                  n=20  grad-MSE 9.213e-07 +/- 2.5e-06   x0.51 of LapLU  p 0.048   Holm 1.000   
+    TsLU_0.58                  n=20  grad-MSE 1.171e-06 +/- 3.5e-06   x0.64 of LapLU  p 0.090   Holm 1.000   
+    TsLU_0.6                   n=20  grad-MSE 9.177e-07 +/- 3.5e-06   x0.50 of LapLU  p 0.017   Holm 0.584   
+    TsLU_0.65                  n=20  grad-MSE 9.076e-07 +/- 2.0e-06   x0.50 of LapLU  p 0.368   Holm 1.000   
+    TsLU_2/3                   n=20  grad-MSE 1.182e-06 +/- 3.7e-06   x0.65 of LapLU  p 0.409   Holm 1.000   
+    TsLU_0.7                   n=20  grad-MSE 8.511e-07 +/- 2.3e-06   x0.47 of LapLU  p 0.027   Holm 0.879   
+    TsLU_3/4                   n=20  grad-MSE 7.276e-07 +/- 2.0e-06   x0.40 of LapLU  p 0.312   Holm 1.000   
+    TsLU_7/8                   n=20  grad-MSE 1.225e-06 +/- 3.1e-06   x0.67 of LapLU  p 0.177   Holm 1.000   
+    TsLU_1 (LapLU)             n=20  grad-MSE 1.821e-06 +/- 4.3e-06   x1.00 of LapLU  p -       Holm -       
+    TsLU_5/4                   n=20  grad-MSE 7.947e-07 +/- 3.1e-06   x0.44 of LapLU  p 0.004   Holm 0.156   
+    TsLU_3/2 (pSigLU_2,2)      n=20  grad-MSE 1.663e-06 +/- 4.9e-06   x0.91 of LapLU  p 0.756   Holm 1.000   
+    TsLU_7/4                   n=20  grad-MSE 1.260e-06 +/- 4.6e-06   x0.69 of LapLU  p 0.956   Holm 1.000   
+    ReLU                       n=20  grad-MSE 2.671e-03 +/- 8.5e-03   x1466.69 of LapLU  p <0.001  Holm <0.001  *
+    GELU                       n=20  grad-MSE 8.799e-07 +/- 1.6e-06   x0.48 of LapLU  p 0.571   Holm 1.000   
+    ELU                        n=20  grad-MSE 7.110e-06 +/- 2.1e-05   x3.90 of LapLU  p 0.044   Holm 1.000   
+  figure written: figures/fig_sobolev_gauss1d_vs_q.png
+  lambda = 1, sincos2d
+    TsLU_0.4                   n=20  grad-MSE 1.155e-03 +/- 1.1e-03   x3.58 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_0.45                  n=20  grad-MSE 1.028e-03 +/- 1.0e-03   x3.18 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_1/2                   n=20  grad-MSE 8.203e-04 +/- 8.2e-04   x2.54 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_0.52                  n=20  grad-MSE 6.424e-04 +/- 7.2e-04   x1.99 of LapLU  p <0.001  Holm 0.001   *
+    TsLU_0.55                  n=20  grad-MSE 4.550e-04 +/- 5.4e-04   x1.41 of LapLU  p 0.011   Holm 0.374   
+    TsLU_0.58                  n=20  grad-MSE 2.926e-04 +/- 3.3e-04   x0.91 of LapLU  p 0.114   Holm 1.000   
+    TsLU_0.6                   n=20  grad-MSE 2.310e-04 +/- 2.7e-04   x0.72 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_0.65                  n=20  grad-MSE 1.845e-04 +/- 2.2e-04   x0.57 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_2/3                   n=20  grad-MSE 1.773e-04 +/- 1.9e-04   x0.55 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_0.7                   n=20  grad-MSE 2.011e-04 +/- 2.2e-04   x0.62 of LapLU  p <0.001  Holm 0.015   *
+    TsLU_3/4                   n=20  grad-MSE 1.981e-04 +/- 2.4e-04   x0.61 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_7/8                   n=20  grad-MSE 2.617e-04 +/- 2.9e-04   x0.81 of LapLU  p 0.006   Holm 0.230   
+    TsLU_1 (LapLU)             n=20  grad-MSE 3.230e-04 +/- 3.4e-04   x1.00 of LapLU  p -       Holm -       
+    TsLU_5/4                   n=20  grad-MSE 4.467e-04 +/- 3.8e-04   x1.38 of LapLU  p <0.001  Holm 0.015   *
+    TsLU_3/2 (pSigLU_2,2)      n=20  grad-MSE 6.617e-04 +/- 5.5e-04   x2.05 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_7/4                   n=20  grad-MSE 7.022e-04 +/- 4.8e-04   x2.17 of LapLU  p <0.001  Holm <0.001  *
+    ReLU                       n=20  grad-MSE 1.002e-01 +/- 2.4e-02   x310.29 of LapLU  p <0.001  Holm <0.001  *
+    GELU                       n=20  grad-MSE 1.104e-04 +/- 1.0e-04   x0.34 of LapLU  p <0.001  Holm <0.001  *
+    ELU                        n=20  grad-MSE 2.463e-03 +/- 9.9e-04   x7.62 of LapLU  p <0.001  Holm <0.001  *
+  figure written: figures/fig_sobolev_sincos2d_vs_q.png
+====================================================================================================
+TABLE 5  Eikonal: SDF error (x1e-3) and residual (x1e-4), mean over seeds; ratio to LapLU, Wilcoxon against q = 1, Holm within each shape x metric (12 tests)
+  circle, sdf_mae
+    TsLU_2/3                   n=10    1.282 +/-  0.183   x0.96 of LapLU  p 0.557   Holm 1.000      flipped 0
+    TsLU_3/4                   n=10    1.258 +/-  0.292   x0.94 of LapLU  p 0.557   Holm 1.000      flipped 0
+    TsLU_7/8                   n=10    1.530 +/-  0.233   x1.15 of LapLU  p 0.027   Holm 0.191      flipped 0
+    TsLU_1 (LapLU)             n=10    1.336 +/-  0.303   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10    1.233 +/-  0.245   x0.92 of LapLU  p 0.049   Holm 0.293      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10    1.459 +/-  0.280   x1.09 of LapLU  p 0.232   Holm 1.000      flipped 0
+    TsLU_7/4                   n=10    1.365 +/-  0.402   x1.02 of LapLU  p 1.000   Holm 1.000      flipped 0
+    TsLU_learn                 n=10    1.183 +/-  0.344   x0.89 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10    0.824 +/-  0.112   x0.62 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    0.930 +/-  0.126   x0.70 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    ReLU                       n=10    4.061 +/-  0.964   x3.04 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    GELU                       n=10    1.057 +/-  0.294   x0.79 of LapLU  p 0.014   Holm 0.109      flipped 0
+    ELU                        n=10    1.432 +/-  0.183   x1.07 of LapLU  p 0.492   Holm 1.000      flipped 0
+  circle, eikonal_res
+    TsLU_2/3                   n=10    6.418 +/-  0.968   x1.29 of LapLU  p 0.006   Holm 0.041   *  flipped 0
+    TsLU_3/4                   n=10    5.886 +/-  1.128   x1.18 of LapLU  p 0.004   Holm 0.031   *  flipped 0
+    TsLU_7/8                   n=10    5.513 +/-  1.286   x1.10 of LapLU  p 0.010   Holm 0.059      flipped 0
+    TsLU_1 (LapLU)             n=10    4.994 +/-  1.508   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10    4.164 +/-  0.903   x0.83 of LapLU  p 0.014   Holm 0.068      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10    4.273 +/-  0.811   x0.86 of LapLU  p 0.232   Holm 0.697      flipped 0
+    TsLU_7/4                   n=10    4.514 +/-  0.681   x0.90 of LapLU  p 0.375   Holm 0.750      flipped 0
+    TsLU_learn                 n=10    4.627 +/-  1.513   x0.93 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10    2.059 +/-  0.488   x0.41 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    1.962 +/-  0.284   x0.39 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    ReLU                       n=10    5.550 +/-  2.499   x1.11 of LapLU  p 0.625   Holm 0.750      flipped 0
+    GELU                       n=10    5.464 +/-  1.459   x1.09 of LapLU  p 0.131   Holm 0.523      flipped 0
+    ELU                        n=10    2.031 +/-  0.105   x0.41 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+  roundedbox, sdf_mae
+    TsLU_2/3                   n=10   11.499 +/-  1.661   x1.01 of LapLU  p 0.922   Holm 1.000      flipped 0
+    TsLU_3/4                   n=10   11.475 +/-  2.841   x1.00 of LapLU  p 0.770   Holm 1.000      flipped 0
+    TsLU_7/8                   n=10   11.848 +/-  2.630   x1.04 of LapLU  p 1.000   Holm 1.000      flipped 0
+    TsLU_1 (LapLU)             n=10   11.439 +/-  2.736   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10   12.361 +/-  2.394   x1.08 of LapLU  p 0.492   Holm 1.000      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10   12.562 +/-  2.339   x1.10 of LapLU  p 0.275   Holm 1.000      flipped 0
+    TsLU_7/4                   n=10   13.915 +/-  1.082   x1.22 of LapLU  p 0.027   Holm 0.246      flipped 0
+    TsLU_learn                 n=10   11.338 +/-  3.064   x0.99 of LapLU  p 0.375   Holm 1.000      flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10    7.091 +/-  2.050   x0.62 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    8.540 +/-  2.348   x0.75 of LapLU  p 0.027   Holm 0.246      flipped 0
+    ReLU                       n=10   28.888 +/-  5.996   x2.53 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    GELU                       n=10   11.247 +/-  2.597   x0.98 of LapLU  p 1.000   Holm 1.000      flipped 0
+    ELU                        n=10   14.048 +/-  1.124   x1.23 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+  roundedbox, eikonal_res
+    TsLU_2/3                   n=10   39.731 +/-  3.496   x1.15 of LapLU  p 0.020   Holm 0.156      flipped 0
+    TsLU_3/4                   n=10   36.493 +/-  4.926   x1.06 of LapLU  p 0.160   Holm 0.801      flipped 0
+    TsLU_7/8                   n=10   36.101 +/-  6.189   x1.05 of LapLU  p 0.105   Holm 0.738      flipped 0
+    TsLU_1 (LapLU)             n=10   34.448 +/-  4.974   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10   35.900 +/-  5.197   x1.04 of LapLU  p 0.232   Holm 0.801      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10   35.920 +/-  4.979   x1.04 of LapLU  p 0.375   Holm 0.801      flipped 0
+    TsLU_7/4                   n=10   37.106 +/-  3.082   x1.08 of LapLU  p 0.105   Holm 0.738      flipped 0
+    TsLU_learn                 n=10   33.834 +/-  5.982   x0.98 of LapLU  p 0.193   Holm 0.801      flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10   23.814 +/-  4.655   x0.69 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10   25.327 +/-  4.281   x0.74 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    ReLU                       n=10   86.833 +/- 26.510   x2.52 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    GELU                       n=10   40.705 +/-  5.073   x1.18 of LapLU  p 0.010   Holm 0.088      flipped 0
+    ELU                        n=10   34.295 +/-  1.419   x1.00 of LapLU  p 1.000   Holm 1.000      flipped 0
+  lshape, sdf_mae
+    TsLU_2/3                   n=10   16.187 +/-  2.014   x1.13 of LapLU  p 0.084   Holm 0.420      flipped 0
+    TsLU_3/4                   n=10   15.380 +/-  1.897   x1.07 of LapLU  p 0.064   Holm 0.387      flipped 0
+    TsLU_7/8                   n=10   14.202 +/-  1.555   x0.99 of LapLU  p 0.846   Holm 0.846      flipped 0
+    TsLU_1 (LapLU)             n=10   14.313 +/-  1.521   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10   14.773 +/-  1.737   x1.03 of LapLU  p 0.275   Holm 0.773      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10   18.007 +/-  3.530   x1.26 of LapLU  p 0.006   Holm 0.053      flipped 0
+    TsLU_7/4                   n=10   20.064 +/-  4.533   x1.40 of LapLU  p 0.006   Holm 0.053      flipped 0
+    TsLU_learn                 n=10   14.159 +/-  1.456   x0.99 of LapLU  p 0.193   Holm 0.773      flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10   11.959 +/-  0.706   x0.84 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10   13.499 +/-  3.715   x0.94 of LapLU  p 0.193   Holm 0.773      flipped 0
+    ReLU                       n=10   51.824 +/- 72.781   x3.62 of LapLU  p 0.004   Holm 0.039   *  flipped 0
+    GELU                       n=10   16.684 +/-  1.129   x1.17 of LapLU  p 0.010   Holm 0.068      flipped 0
+    ELU                        n=10   29.077 +/-  2.087   x2.03 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+  lshape, eikonal_res
+    TsLU_2/3                   n=10   91.155 +/- 16.008   x1.34 of LapLU  p 0.014   Holm 0.096      flipped 0
+    TsLU_3/4                   n=10   78.501 +/- 14.768   x1.15 of LapLU  p 0.105   Holm 0.422      flipped 0
+    TsLU_7/8                   n=10   70.025 +/- 10.379   x1.03 of LapLU  p 0.695   Holm 1.000      flipped 0
+    TsLU_1 (LapLU)             n=10   68.069 +/-  8.855   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10   72.362 +/- 14.665   x1.06 of LapLU  p 0.322   Holm 0.967      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10   93.178 +/- 25.178   x1.37 of LapLU  p 0.014   Holm 0.096      flipped 0
+    TsLU_7/4                   n=10   98.552 +/- 26.771   x1.45 of LapLU  p 0.010   Holm 0.088      flipped 0
+    TsLU_learn                 n=10   62.893 +/-  8.331   x0.92 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10   45.167 +/-  5.428   x0.66 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10   47.619 +/- 14.438   x0.70 of LapLU  p 0.010   Holm 0.088      flipped 0
+    ReLU                       n=10  545.159 +/- 1105.123   x8.01 of LapLU  p 0.770   Holm 1.000      flipped 0
+    GELU                       n=10   92.042 +/-  7.638   x1.35 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    ELU                        n=10   75.809 +/- 10.758   x1.11 of LapLU  p 0.084   Holm 0.420      flipped 0
+  figure written: figures/fig_eikonal_circle_vs_q.png
+  figure written: figures/fig_eikonal_roundedbox_vs_q.png
+  figure written: figures/fig_eikonal_lshape_vs_q.png
+  (q, s) contrasts on the Eikonal task (ratio second/first, Wilcoxon, Holm across these 24 tests):
+    circle     sdf_mae      s = 1/2 vs 1 at q = 1      n=10  ratio 1.620  p 0.002   Holm 0.047   *
+    circle     sdf_mae      s = 1/2 vs 1 at q = 3/2    n=10  ratio 1.569  p 0.002   Holm 0.047   *
+    circle     sdf_mae      q = 3/2 vs 1 at s = 1/2    n=10  ratio 0.887  p 0.084   Holm 0.840   
+    circle     sdf_mae      q = 3/2 vs 1 at s = 1      n=10  ratio 0.915  p 0.232   Holm 1.000   
+    circle     eikonal_res  s = 1/2 vs 1 at q = 1      n=10  ratio 2.425  p 0.002   Holm 0.047   *
+    circle     eikonal_res  s = 1/2 vs 1 at q = 3/2    n=10  ratio 2.177  p 0.002   Holm 0.047   *
+    circle     eikonal_res  q = 3/2 vs 1 at s = 1/2    n=10  ratio 1.049  p 0.770   Holm 1.000   
+    circle     eikonal_res  q = 3/2 vs 1 at s = 1      n=10  ratio 1.169  p 0.232   Holm 1.000   
+    roundedbox sdf_mae      s = 1/2 vs 1 at q = 1      n=10  ratio 1.613  p 0.002   Holm 0.047   *
+    roundedbox sdf_mae      s = 1/2 vs 1 at q = 3/2    n=10  ratio 1.471  p 0.010   Holm 0.117   
+    roundedbox sdf_mae      q = 3/2 vs 1 at s = 1/2    n=10  ratio 0.830  p 0.131   Holm 1.000   
+    roundedbox sdf_mae      q = 3/2 vs 1 at s = 1      n=10  ratio 0.911  p 0.275   Holm 1.000   
+    roundedbox eikonal_res  s = 1/2 vs 1 at q = 1      n=10  ratio 1.447  p 0.002   Holm 0.047   *
+    roundedbox eikonal_res  s = 1/2 vs 1 at q = 3/2    n=10  ratio 1.418  p 0.002   Holm 0.047   *
+    roundedbox eikonal_res  q = 3/2 vs 1 at s = 1/2    n=10  ratio 0.940  p 0.232   Holm 1.000   
+    roundedbox eikonal_res  q = 3/2 vs 1 at s = 1      n=10  ratio 0.959  p 0.375   Holm 1.000   
+    lshape     sdf_mae      s = 1/2 vs 1 at q = 1      n=10  ratio 1.197  p 0.002   Holm 0.047   *
+    lshape     sdf_mae      s = 1/2 vs 1 at q = 3/2    n=10  ratio 1.334  p 0.006   Holm 0.082   
+    lshape     sdf_mae      q = 3/2 vs 1 at s = 1/2    n=10  ratio 0.886  p 0.105   Holm 0.949   
+    lshape     sdf_mae      q = 3/2 vs 1 at s = 1      n=10  ratio 0.795  p 0.006   Holm 0.082   
+    lshape     eikonal_res  s = 1/2 vs 1 at q = 1      n=10  ratio 1.507  p 0.002   Holm 0.047   *
+    lshape     eikonal_res  s = 1/2 vs 1 at q = 3/2    n=10  ratio 1.957  p 0.002   Holm 0.047   *
+    lshape     eikonal_res  q = 3/2 vs 1 at s = 1/2    n=10  ratio 0.948  p 0.846   Holm 1.000   
+    lshape     eikonal_res  q = 3/2 vs 1 at s = 1      n=10  ratio 0.731  p 0.014   Holm 0.150   
+====================================================================================================
+TABLE 6: compact CNN  (q, s) grid: cell means (%) and main effects (paired t, Holm within the table)
+  cifar10 cell means:
+    s      0.5    1.0    2.0
+    q                       
+    1.0  90.43  90.68  91.01
+    1.5  90.75  90.88  90.99
+  cifar100 cell means:
+    s      0.5    1.0    2.0
+    q                       
+    1.0  64.85  65.03  65.34
+    1.5  65.10  65.51  65.91
+    cifar10   q: 3/2 - 1 at s = 0.5                          n= 5  delta +0.32 pp  p 0.112   Holm 0.719   
+    cifar10   q: 3/2 - 1 at s = 1                            n= 5  delta +0.21 pp  p 0.060   Holm 0.719   
+    cifar10   q: 3/2 - 1 at s = 2                            n= 5  delta -0.02 pp  p 0.888   Holm 1.000   
+    cifar10   s: 0.5 - 1 at q = 1                            n= 5  delta -0.25 pp  p 0.091   Holm 0.719   
+    cifar10   s: 2 - 1 at q = 1                              n= 5  delta +0.33 pp  p 0.078   Holm 0.719   
+    cifar10   s: 0.5 - 1 at q = 3/2                          n= 5  delta -0.13 pp  p 0.118   Holm 0.719   
+    cifar10   s: 2 - 1 at q = 3/2                            n= 5  delta +0.11 pp  p 0.280   Holm 1.000   
+    cifar10   main effect of q (3/2 - 1, averaged over s)    n= 5  delta +0.17 pp  p 0.055   Holm 0.719   
+    cifar10   main effect of s (0.5 - 1, averaged over q)    n= 5  delta -0.19 pp  p 0.072   Holm 0.719   
+    cifar10   main effect of s (2 - 1, averaged over q)      n= 5  delta +0.22 pp  p 0.063   Holm 0.719   
+    cifar100  q: 3/2 - 1 at s = 0.5                          n=10  delta +0.24 pp  p 0.279   Holm 1.000   
+    cifar100  q: 3/2 - 1 at s = 1                            n=10  delta +0.49 pp  p 0.003   Holm 0.049   *
+    cifar100  q: 3/2 - 1 at s = 2                            n=10  delta +0.57 pp  p 0.003   Holm 0.049   *
+    cifar100  s: 0.5 - 1 at q = 1                            n=10  delta -0.17 pp  p 0.356   Holm 1.000   
+    cifar100  s: 2 - 1 at q = 1                              n=10  delta +0.31 pp  p 0.068   Holm 0.719   
+    cifar100  s: 0.5 - 1 at q = 3/2                          n=10  delta -0.42 pp  p 0.034   Holm 0.471   
+    cifar100  s: 2 - 1 at q = 3/2                            n=10  delta +0.40 pp  p 0.002   Holm 0.037   *
+    cifar100  main effect of q (3/2 - 1, averaged over s)    n=10  delta +0.43 pp  p <0.001  Holm 0.008   *
+    cifar100  main effect of s (0.5 - 1, averaged over q)    n=10  delta -0.29 pp  p 0.013   Holm 0.188   
+    cifar100  main effect of s (2 - 1, averaged over q)      n=10  delta +0.36 pp  p 0.003   Holm 0.054   
+====================================================================================================
+TABLE 7: compact CNN  learnable q: final q per layer (median over seeds) and final_acc against LapLU and the best fixed q
+  final q per layer (median over seeds):
+    layer         1      2      3      4     5      6      7
+    dataset                                                 
+    cifar10   0.553  0.568  0.615  0.720  0.55  0.571  1.161
+    cifar100  0.549  0.574  0.652  0.756  0.64  0.613  1.451
+  range over layers: 0.542 - 1.479; fraction of layers with q < 1: 86%
+  figure written: figures/fig_q_trajectory_compact_cifar100.png
+  figure written: figures/fig_q_trajectory_compact_cifar10.png
+    cifar100   learnable 64.95 vs LapLU (q = 1)                65.03  (n=10, delta -0.075, ratio 1.001, p 0.409, Holm 0.460) 
+    cifar100   learnable 64.95 vs best fixed q (TsLU_7/4)      65.62  (n=10, delta -0.665, ratio 1.010, p 0.002, Holm 0.008) *
+    cifar10    learnable 90.52 vs LapLU (q = 1)                90.68  (n=5, delta -0.16, ratio 1.002, p 0.230, Holm 0.460) 
+    cifar10    learnable 90.52 vs best fixed q (TsLU_5/4)      91.01  (n=5, delta -0.494, ratio 1.005, p 0.003, Holm 0.010) *
+====================================================================================================
+TABLE 7: ResNet-18  learnable q: final q per layer (median over seeds) and final_acc against LapLU and the best fixed q
+  final q per layer (median over seeds):
+    layer        1      2      3      4      5      6      7      8      9      10    11    12     13     14     15     16     17
+    dataset                                                                                                                      
+    cifar100  0.585  0.552  0.532  0.526  0.517  0.534  0.525  0.526  0.515  0.509  0.51  0.51  0.508  0.506  0.503  0.503  0.511
+  range over layers: 0.503 - 0.590; fraction of layers with q < 1: 100%
+  figure written: figures/fig_q_trajectory_resnet18_cifar100.png
+    cifar100   learnable 76.24 vs LapLU (q = 1)                76.45  (n=5, delta -0.202, ratio 1.003, p 0.480, Holm 0.960) 
+    cifar100   learnable 76.24 vs best fixed q (TsLU_1 (LapLU)) 76.45  (n=5, delta -0.202, ratio 1.003, p 0.480, Holm 0.960) 
+====================================================================================================
+TABLE 7: Eikonal  learnable q: final q per layer (median over seeds) and sdf_mae against LapLU and the best fixed q
+  final q per layer (median over seeds): 0.962 1.157 1.205
+    circle     learnable 0.001183 vs LapLU (q = 1)                0.001336  (n=10, delta -0.000153, ratio 1.129, p 0.002, Holm 0.012) *
+    circle     learnable 0.001183 vs best fixed q (TsLU_5/4)      0.001233  (n=10, delta -4.93e-05, ratio 1.042, p 0.275, Holm 1.000) 
+    roundedbox learnable 0.01134 vs LapLU (q = 1)                0.01144  (n=10, delta -0.000101, ratio 1.009, p 0.375, Holm 1.000) 
+    roundedbox learnable 0.01134 vs best fixed q (TsLU_1 (LapLU)) 0.01144  (n=10, delta -0.000101, ratio 1.009, p 0.375, Holm 1.000) 
+    lshape     learnable 0.01416 vs LapLU (q = 1)                0.01431  (n=10, delta -0.000154, ratio 1.011, p 0.193, Holm 0.967) 
+    lshape     learnable 0.01416 vs best fixed q (TsLU_7/8)      0.0142  (n=10, delta -4.26e-05, ratio 1.003, p 0.695, Holm 1.000) 
+====================================================================================================
+TABLE 9  learnable q on the wide window (0.3 < q < 2), compact CNN: final q per layer and accuracy against LapLU / learnable (default window) / best fixed q
+  final q per layer (median over seeds):
+    layer         1      2      3      4      5      6      7
+    dataset                                                  
+    cifar10   0.418  0.425  0.541  0.725  0.507  0.495  1.147
+    cifar100  0.422  0.434  0.601  0.752  0.626  0.579  1.434
+  range over layers: 0.384 - 1.471; fraction of layers with q < 1/2: 33%
+  figure written: figures/fig_q_trajectory_learnq_wide_cifar100.png
+  figure written: figures/fig_q_trajectory_learnq_wide_cifar10.png
+    cifar10   wide 90.44 +/- 0.14 vs LapLU (q = 1)                      90.68  (n=5, delta -0.24 pp +/- 0.18, p 0.020, Holm 0.079)   dead-zone 2.85%
+    cifar10   wide 90.44 +/- 0.14 vs learnable q, window (1/2, 2)       90.52  (n=5, delta -0.08 pp +/- 0.34, p 0.550, Holm 1.000)   dead-zone 2.85%
+    cifar10   wide 90.44 +/- 0.14 vs best fixed q (TsLU_5/4)            91.01  (n=5, delta -0.57 pp +/- 0.20, p 0.001, Holm 0.007) *  dead-zone 2.85%
+    cifar100  wide 64.78 +/- 0.38 vs LapLU (q = 1)                      65.00  (n=5, delta -0.22 pp +/- 0.42, p 0.220, Holm 0.661)   dead-zone 1.73%
+    cifar100  wide 64.78 +/- 0.38 vs learnable q, window (1/2, 2)       64.89  (n=5, delta -0.11 pp +/- 0.55, p 0.612, Holm 1.000)   dead-zone 1.73%
+    cifar100  wide 64.78 +/- 0.38 vs best fixed q (TsLU_7/4)            65.72  (n=5, delta -0.93 pp +/- 0.31, p 0.001, Holm 0.007) *  dead-zone 1.73%
+====================================================================================================
+TABLE 10  reproducibility across jobs: the LapLU runs repeated in a second job (same seed, code and protocol)
+    cifar100  tslu_1     seed 0   main job 64.47%   second job 65.21%   difference +0.74 pp
+    cifar10   tslu_1     seed 0   main job 90.83%   second job 90.22%   difference -0.61 pp
+    largest absolute difference: 0.74 pp
+====================================================================================================
+SECTION 4.5: compact CNN  exact dead-zone / identity-zone fractions per layer (%, mean over seeds), compact-support members
+                               frac_dead  frac_identity  frac_negative  frac_grad_tiny
+    dataset  activation layer                                                         
+    cifar10  tslu_2d3   1           0.24           1.33          33.93            0.24
+                        2           1.14           0.19          52.15            1.14
+                        3           0.95           0.07          50.73            0.95
+                        4           0.61           0.04          70.56            0.61
+                        5           1.37           0.05          70.68            1.38
+                        6           0.53           0.01          84.02            0.54
+                        7          51.73           8.71          79.47           51.76
+             tslu_3d4   1           0.05           0.43          36.14            0.05
+                        2           0.36           0.04          52.00            0.38
+                        3           0.23           0.01          50.87            0.24
+                        4           0.09           0.00          71.01            0.10
+                        5           0.25           0.01          70.76            0.27
+                        6           0.05           0.00          83.74            0.06
+                        7          39.79           6.57          78.94           40.15
+             tslu_7d8   1           0.00           0.01          35.47            0.00
+                        2           0.01           0.00          51.47            0.02
+                        3           0.00           0.00          51.15            0.00
+                        4           0.00           0.00          71.80            0.00
+                        5           0.00           0.00          70.47            0.00
+                        6           0.00           0.00          83.12            0.00
+                        7           9.01           1.52          78.00           13.49
+             tslu_learn 1           0.79           3.10          34.40            0.79
+                        2           2.22           0.62          50.99            2.22
+                        3           1.63           0.17          49.41            1.63
+                        4           0.18           0.01          70.57            0.19
+                        5           5.06           0.29          70.16            5.06
+                        6           2.46           0.04          83.05            2.46
+    cifar100 tslu_2d3   1           0.25           1.69          35.43            0.25
+                        2           1.03           0.39          44.69            1.03
+                        3           0.83           0.07          45.98            0.84
+                        4           0.54           0.10          64.48            0.55
+                        5           1.20           0.05          65.63            1.20
+                        6           0.61           0.00          84.26            0.62
+                        7          35.88           5.54          74.91           35.92
+             tslu_3d4   1           0.06           0.59          34.81            0.06
+                        2           0.36           0.09          44.71            0.37
+                        3           0.24           0.01          45.72            0.25
+                        4           0.09           0.01          64.63            0.10
+                        5           0.21           0.01          65.63            0.22
+                        6           0.06           0.00          84.32            0.06
+                        7          22.84           2.99          74.24           23.18
+             tslu_7d8   1           0.00           0.01          34.42            0.00
+                        2           0.01           0.00          43.17            0.01
+                        3           0.00           0.00          46.26            0.01
+                        4           0.00           0.00          65.17            0.00
+                        5           0.00           0.00          65.74            0.00
+                        6           0.00           0.00          84.16            0.00
+                        7           2.30           0.17          73.80            4.32
+             tslu_learn 1           0.78           3.89          32.65            0.78
+                        2           1.83           0.99          42.69            1.83
+                        3           0.87           0.10          45.22            0.88
+                        4           0.06           0.01          64.07            0.07
+                        5           1.75           0.10          64.85            1.75
+                        6           2.01           0.02          82.18            2.01
+  figure written: figures/fig_deadzone_compact_cifar100.png
+  figure written: figures/fig_deadzone_compact_cifar10.png
+====================================================================================================
+SECTION 4.5: ResNet-18  exact dead-zone / identity-zone fractions per layer (%, mean over seeds), compact-support members
+                               frac_dead  frac_identity  frac_negative  frac_grad_tiny
+    dataset  activation layer                                                         
+    cifar100 tslu_2d3   1           0.00           0.00          43.24            0.00
+                        2           0.01           0.00          55.66            0.01
+                        3           0.01           0.03          41.36            0.01
+                        4           0.03           0.00          75.19            0.03
+                        5           0.02           0.05          43.45            0.02
+                        6           0.00           0.00          57.84            0.00
+                        7           0.00           0.00          54.44            0.00
+                        8           0.00           0.00          60.35            0.00
+                        9           0.00           0.01          59.45            0.00
+                        10          0.00           0.00          68.14            0.00
+                        11          0.00           0.00          72.15            0.00
+                        12          0.00           0.00          70.36            0.00
+                        13          0.00           0.00          78.06            0.00
+                        14          0.00           0.00          67.36            0.00
+                        15          0.01           0.01          73.11            0.01
+                        16          0.00           0.00          80.53            0.00
+                        17          0.01           0.79          49.69            0.01
+             tslu_learn 1           0.01           0.01          42.51            0.01
+                        2           0.02           0.00          55.14            0.02
+                        3           0.07           0.21          39.67            0.07
+                        4           0.17           0.00          73.30            0.17
+                        5           0.22           0.40          44.13            0.22
+                        6           0.00           0.00          55.84            0.00
+                        7           0.03           0.02          53.32            0.03
+                        8           0.00           0.00          63.34            0.00
+                        9           0.00           0.09          58.05            0.00
+                        10          0.00           0.00          68.66            0.01
+                        11          0.03           0.01          69.58            0.03
+                        12          0.02           0.00          72.17            0.02
+                        13          0.00           0.02          75.30            0.00
+                        14          0.01           0.00          66.53            0.01
+                        15          0.23           0.03          78.46            0.23
+                        16          0.05           0.00          85.35            0.05
+                        17          0.18           2.16          49.24            0.18
+  figure written: figures/fig_deadzone_resnet18_cifar100.png
+====================================================================================================
+TABLE 8  forward + backward time per element (ns) and ratio to ReLU (cuda); eager PyTorch and, when measured, torch.compile
+    ReLU                       eager: fwd  0.055 ns (x1.00)   fwd+bwd  0.140 ns (x1.00)
+    GELU                       eager: fwd  0.056 ns (x1.02)   fwd+bwd  0.158 ns (x1.13)
+    ELU                        eager: fwd  0.048 ns (x0.87)   fwd+bwd  0.142 ns (x1.02)
+    TsLU_2/3                   eager: fwd  0.470 ns (x8.61)   fwd+bwd  1.333 ns (x9.51)
+    TsLU_1 (LapLU)             eager: fwd  0.376 ns (x6.89)   fwd+bwd  1.074 ns (x7.66)
+    TsLU_3/2 (pSigLU_2,2)      eager: fwd  0.423 ns (x7.75)   fwd+bwd  1.215 ns (x8.67)
+    TsLU_7/4                   eager: fwd  0.424 ns (x7.77)   fwd+bwd  1.215 ns (x8.67)
+    TsLU_3/2,s=0.5 (pSigLU_2)  eager: fwd  0.470 ns (x8.62)   fwd+bwd  1.309 ns (x9.34)
+    TsLU_learn                 eager: fwd  1.556 ns (x28.50)   fwd+bwd  4.426 ns (x31.59)
+
+report written to C:\Users\DrTha\TsLU\results\stats_tslu_output.txt; tables in C:\Users\DrTha\TsLU\results\tables; figures in C:\Users\DrTha\TsLU\results\figures

@@ -1,0 +1,1183 @@
+
+# 2026-12-23T20:29:36.799472
+# C:\Users\DrTha\AppData\Local\Programs\Python\Python312\python.exe -u C:\Users\DrTha\TsLU\scripts\tslu_resnet18.py --outdir C:\Users\DrTha\TsLU\results\results_resnet18 --activations tslu_5d4 tslu_7d4 --seeds 5 --data-root C:\Users\DrTha\TsLU\scripts\..\data
+device = cuda | outdir = C:\Users\DrTha\TsLU\results\results_resnet18 | started 2026-12-23 20:29:41
+activations (2): tslu_5d4 tslu_7d4 | epochs 60 | SGD lr 0.1
+Starting fresh: 10 runs to perform (about 6h 40m 0s at 40 min per run).
+Files already downloaded and verified
+Files already downloaded and verified
+        epoch 1/60  loss=4.0199  test_acc=0.1293
+        epoch 2/60  loss=3.4295  test_acc=0.2134
+        epoch 3/60  loss=2.9880  test_acc=0.2732
+        epoch 4/60  loss=2.5909  test_acc=0.3477
+        epoch 5/60  loss=2.2451  test_acc=0.3976
+        epoch 6/60  loss=2.0245  test_acc=0.4663
+        epoch 7/60  loss=1.8613  test_acc=0.4830
+        epoch 8/60  loss=1.7484  test_acc=0.4998
+        epoch 9/60  loss=1.6552  test_acc=0.4982
+        epoch 10/60  loss=1.5847  test_acc=0.5454
+        epoch 11/60  loss=1.5202  test_acc=0.5561
+        epoch 12/60  loss=1.4646  test_acc=0.5502
+        epoch 13/60  loss=1.4218  test_acc=0.5651
+        epoch 14/60  loss=1.3790  test_acc=0.5286
+        epoch 15/60  loss=1.3373  test_acc=0.5803
+        epoch 16/60  loss=1.3000  test_acc=0.5899
+        epoch 17/60  loss=1.2672  test_acc=0.5802
+        epoch 18/60  loss=1.2283  test_acc=0.5800
+        epoch 19/60  loss=1.2029  test_acc=0.5941
+        epoch 20/60  loss=1.1690  test_acc=0.5917
+        epoch 21/60  loss=1.1301  test_acc=0.6103
+        epoch 22/60  loss=1.1087  test_acc=0.6095
+        epoch 23/60  loss=1.0753  test_acc=0.6165
+        epoch 24/60  loss=1.0426  test_acc=0.6204
+        epoch 25/60  loss=1.0144  test_acc=0.6229
+        epoch 26/60  loss=0.9766  test_acc=0.6199
+        epoch 27/60  loss=0.9520  test_acc=0.6360
+        epoch 28/60  loss=0.9242  test_acc=0.6529
+        epoch 29/60  loss=0.8896  test_acc=0.6416
+        epoch 30/60  loss=0.8598  test_acc=0.6395
+        epoch 31/60  loss=0.8247  test_acc=0.6453
+        epoch 32/60  loss=0.7946  test_acc=0.6589
+        epoch 33/60  loss=0.7612  test_acc=0.6740
+        epoch 34/60  loss=0.7227  test_acc=0.6639
+        epoch 35/60  loss=0.6888  test_acc=0.6511
+        epoch 36/60  loss=0.6561  test_acc=0.6655
+        epoch 37/60  loss=0.6119  test_acc=0.6860
+        epoch 38/60  loss=0.5695  test_acc=0.6789
+        epoch 39/60  loss=0.5413  test_acc=0.6846
+        epoch 40/60  loss=0.4877  test_acc=0.6910
+        epoch 41/60  loss=0.4489  test_acc=0.6951
+        epoch 42/60  loss=0.4033  test_acc=0.7071
+        epoch 43/60  loss=0.3652  test_acc=0.7075
+        epoch 44/60  loss=0.3225  test_acc=0.7123
+        epoch 45/60  loss=0.2810  test_acc=0.7208
+        epoch 46/60  loss=0.2358  test_acc=0.7196
+        epoch 47/60  loss=0.2067  test_acc=0.7209
+        epoch 48/60  loss=0.1692  test_acc=0.7263
+        epoch 49/60  loss=0.1336  test_acc=0.7434
+        epoch 50/60  loss=0.1128  test_acc=0.7369
+        epoch 51/60  loss=0.0916  test_acc=0.7444
+        epoch 52/60  loss=0.0772  test_acc=0.7474
+        epoch 53/60  loss=0.0621  test_acc=0.7481
+        epoch 54/60  loss=0.0573  test_acc=0.7492
+        epoch 55/60  loss=0.0505  test_acc=0.7532
+        epoch 56/60  loss=0.0464  test_acc=0.7518
+        epoch 57/60  loss=0.0436  test_acc=0.7541
+        epoch 58/60  loss=0.0424  test_acc=0.7545
+        epoch 59/60  loss=0.0397  test_acc=0.7552
+        epoch 60/60  loss=0.0393  test_acc=0.7553
+[2026-12-23 21:47:06] DONE cifar100/tslu_5d4/seed0: final=0.7553 best=0.7553 (took 1h 17m 25s)
+    OVERALL  10.0% of 10 runs done | time left ~11h 36m | est. finish Thu 2026-12-24 09:23
+    progress : 1/10 runs (10.0%)   time left: ~12h 22m 23s (est. finish Thu 2026-12-24 10:09)
+Files already downloaded and verified
+Files already downloaded and verified
+        epoch 1/60  loss=3.8634  test_acc=0.1591
+        epoch 2/60  loss=3.1587  test_acc=0.2719
+        epoch 3/60  loss=2.5766  test_acc=0.3310
+        epoch 4/60  loss=2.1950  test_acc=0.4236
+        epoch 5/60  loss=1.9526  test_acc=0.4498
+        epoch 6/60  loss=1.8128  test_acc=0.4845
+        epoch 7/60  loss=1.7022  test_acc=0.5092
+        epoch 8/60  loss=1.6217  test_acc=0.5282
+        epoch 9/60  loss=1.5569  test_acc=0.5329
+        epoch 10/60  loss=1.5090  test_acc=0.5482
+        epoch 11/60  loss=1.4597  test_acc=0.5592
+        epoch 12/60  loss=1.4188  test_acc=0.5486
+        epoch 13/60  loss=1.3835  test_acc=0.5672
+        epoch 14/60  loss=1.3461  test_acc=0.5671
+        epoch 15/60  loss=1.3152  test_acc=0.5750
+        epoch 16/60  loss=1.2825  test_acc=0.5878
+        epoch 17/60  loss=1.2571  test_acc=0.5945
+        epoch 18/60  loss=1.2263  test_acc=0.5934
+        epoch 19/60  loss=1.2034  test_acc=0.5976
+        epoch 20/60  loss=1.1717  test_acc=0.5901
+        epoch 21/60  loss=1.1383  test_acc=0.6204
+        epoch 22/60  loss=1.1183  test_acc=0.6046
+        epoch 23/60  loss=1.0947  test_acc=0.6199
+        epoch 24/60  loss=1.0650  test_acc=0.6166
+        epoch 25/60  loss=1.0381  test_acc=0.6070
+        epoch 26/60  loss=1.0118  test_acc=0.6056
+        epoch 27/60  loss=0.9901  test_acc=0.6429
+        epoch 28/60  loss=0.9656  test_acc=0.6420
+        epoch 29/60  loss=0.9302  test_acc=0.6519
+        epoch 30/60  loss=0.9025  test_acc=0.6441
+        epoch 31/60  loss=0.8798  test_acc=0.6501
+        epoch 32/60  loss=0.8484  test_acc=0.6658
+        epoch 33/60  loss=0.8173  test_acc=0.6625
+        epoch 34/60  loss=0.7900  test_acc=0.6603
+        epoch 35/60  loss=0.7572  test_acc=0.6703
+        epoch 36/60  loss=0.7264  test_acc=0.6729
+        epoch 37/60  loss=0.6890  test_acc=0.6883
+        epoch 38/60  loss=0.6476  test_acc=0.6802
+        epoch 39/60  loss=0.6259  test_acc=0.6892
+        epoch 40/60  loss=0.5747  test_acc=0.6972
+        epoch 41/60  loss=0.5366  test_acc=0.6952
+        epoch 42/60  loss=0.4974  test_acc=0.7027
+        epoch 43/60  loss=0.4613  test_acc=0.7147
+        epoch 44/60  loss=0.4252  test_acc=0.7162
+        epoch 45/60  loss=0.3829  test_acc=0.7217
+        epoch 46/60  loss=0.3425  test_acc=0.7294
+        epoch 47/60  loss=0.3029  test_acc=0.7223
+        epoch 48/60  loss=0.2592  test_acc=0.7287
+        epoch 49/60  loss=0.2219  test_acc=0.7389
+        epoch 50/60  loss=0.1863  test_acc=0.7382
+        epoch 51/60  loss=0.1587  test_acc=0.7487
+        epoch 52/60  loss=0.1326  test_acc=0.7535
+        epoch 53/60  loss=0.1115  test_acc=0.7509
+        epoch 54/60  loss=0.0971  test_acc=0.7537
+        epoch 55/60  loss=0.0879  test_acc=0.7544
+        epoch 56/60  loss=0.0774  test_acc=0.7551
+        epoch 57/60  loss=0.0733  test_acc=0.7576
+        epoch 58/60  loss=0.0690  test_acc=0.7589
+        epoch 59/60  loss=0.0666  test_acc=0.7601
+        epoch 60/60  loss=0.0650  test_acc=0.7590
+[2026-12-23 23:04:50] DONE cifar100/tslu_7d4/seed0: final=0.7590 best=0.7601 (took 1h 17m 44s)
+    OVERALL  20.0% of 10 runs done | time left ~10h 20m | est. finish Thu 2026-12-24 09:25
+    progress : 2/10 runs (20.0%)   time left: ~10h 58m 42s (est. finish Thu 2026-12-24 10:03)
+Files already downloaded and verified
+Files already downloaded and verified
+        epoch 1/60  loss=3.8944  test_acc=0.1295
+        epoch 2/60  loss=3.2461  test_acc=0.2492
+        epoch 3/60  loss=2.6714  test_acc=0.3449
+        epoch 4/60  loss=2.2441  test_acc=0.4209
+        epoch 5/60  loss=1.9874  test_acc=0.4295
+        epoch 6/60  loss=1.8185  test_acc=0.4846
+        epoch 7/60  loss=1.6985  test_acc=0.5079
+        epoch 8/60  loss=1.6078  test_acc=0.5255
+        epoch 9/60  loss=1.5372  test_acc=0.5183
+        epoch 10/60  loss=1.4686  test_acc=0.5550
+        epoch 11/60  loss=1.4186  test_acc=0.5546
+        epoch 12/60  loss=1.3737  test_acc=0.5583
+        epoch 13/60  loss=1.3284  test_acc=0.5743
+        epoch 14/60  loss=1.2935  test_acc=0.5840
+        epoch 15/60  loss=1.2577  test_acc=0.5908
+        epoch 16/60  loss=1.2227  test_acc=0.5906
+        epoch 17/60  loss=1.1914  test_acc=0.6041
+        epoch 18/60  loss=1.1631  test_acc=0.6192
+        epoch 19/60  loss=1.1389  test_acc=0.6216
+        epoch 20/60  loss=1.1074  test_acc=0.5979
+        epoch 21/60  loss=1.0780  test_acc=0.6298
+        epoch 22/60  loss=1.0545  test_acc=0.6106
+        epoch 23/60  loss=1.0271  test_acc=0.6373
+        epoch 24/60  loss=0.9897  test_acc=0.6256
+        epoch 25/60  loss=0.9705  test_acc=0.6368
+        epoch 26/60  loss=0.9395  test_acc=0.6491
+        epoch 27/60  loss=0.9121  test_acc=0.6407
+        epoch 28/60  loss=0.8845  test_acc=0.6322
+        epoch 29/60  loss=0.8561  test_acc=0.6433
+        epoch 30/60  loss=0.8231  test_acc=0.6579
+        epoch 31/60  loss=0.7928  test_acc=0.6662
+        epoch 32/60  loss=0.7706  test_acc=0.6734
+        epoch 33/60  loss=0.7298  test_acc=0.6637
+        epoch 34/60  loss=0.7040  test_acc=0.6580
+        epoch 35/60  loss=0.6668  test_acc=0.6851
+        epoch 36/60  loss=0.6242  test_acc=0.6765
+        epoch 37/60  loss=0.5927  test_acc=0.6955
+        epoch 38/60  loss=0.5573  test_acc=0.6879
+        epoch 39/60  loss=0.5168  test_acc=0.6950
+        epoch 40/60  loss=0.4755  test_acc=0.6883
+        epoch 41/60  loss=0.4351  test_acc=0.7024
+        epoch 42/60  loss=0.3934  test_acc=0.7034
+        epoch 43/60  loss=0.3532  test_acc=0.7019
+        epoch 44/60  loss=0.3128  test_acc=0.7197
+        epoch 45/60  loss=0.2734  test_acc=0.7165
+        epoch 46/60  loss=0.2332  test_acc=0.7245
+        epoch 47/60  loss=0.1936  test_acc=0.7295
+        epoch 48/60  loss=0.1583  test_acc=0.7333
+        epoch 49/60  loss=0.1296  test_acc=0.7388
+        epoch 50/60  loss=0.1085  test_acc=0.7430
+        epoch 51/60  loss=0.0900  test_acc=0.7471
+        epoch 52/60  loss=0.0746  test_acc=0.7466
+        epoch 53/60  loss=0.0625  test_acc=0.7509
+        epoch 54/60  loss=0.0536  test_acc=0.7511
+        epoch 55/60  loss=0.0486  test_acc=0.7557
+        epoch 56/60  loss=0.0445  test_acc=0.7577
+        epoch 57/60  loss=0.0410  test_acc=0.7552
+        epoch 58/60  loss=0.0394  test_acc=0.7564
+        epoch 59/60  loss=0.0379  test_acc=0.7570
+        epoch 60/60  loss=0.0374  test_acc=0.7561
+[2026-12-24 00:22:33] DONE cifar100/tslu_5d4/seed1: final=0.7561 best=0.7577 (took 1h 17m 42s)
+    OVERALL  30.0% of 10 runs done | time left ~9h 03m | est. finish Thu 2026-12-24 09:25
+    progress : 3/10 runs (30.0%)   time left: ~9h 35m 23s (est. finish Thu 2026-12-24 09:57)
+Files already downloaded and verified
+Files already downloaded and verified
+        epoch 1/60  loss=3.8609  test_acc=0.1237
+        epoch 2/60  loss=3.1685  test_acc=0.2600
+        epoch 3/60  loss=2.5902  test_acc=0.3520
+        epoch 4/60  loss=2.2031  test_acc=0.4203
+        epoch 5/60  loss=1.9609  test_acc=0.4421
+        epoch 6/60  loss=1.8080  test_acc=0.4847
+        epoch 7/60  loss=1.7030  test_acc=0.5133
+        epoch 8/60  loss=1.6238  test_acc=0.5319
+        epoch 9/60  loss=1.5599  test_acc=0.5432
+        epoch 10/60  loss=1.4961  test_acc=0.5493
+        epoch 11/60  loss=1.4521  test_acc=0.5539
+        epoch 12/60  loss=1.4113  test_acc=0.5524
+        epoch 13/60  loss=1.3683  test_acc=0.5733
+        epoch 14/60  loss=1.3372  test_acc=0.5810
+        epoch 15/60  loss=1.2991  test_acc=0.5858
+        epoch 16/60  loss=1.2759  test_acc=0.5747
+        epoch 17/60  loss=1.2408  test_acc=0.6001
+        epoch 18/60  loss=1.2177  test_acc=0.6044
+        epoch 19/60  loss=1.1873  test_acc=0.5969
+        epoch 20/60  loss=1.1634  test_acc=0.5931
+        epoch 21/60  loss=1.1387  test_acc=0.6158
+        epoch 22/60  loss=1.1139  test_acc=0.6127
+        epoch 23/60  loss=1.0885  test_acc=0.6261
+        epoch 24/60  loss=1.0565  test_acc=0.6234
+        epoch 25/60  loss=1.0370  test_acc=0.6337
+        epoch 26/60  loss=1.0187  test_acc=0.6395
+        epoch 27/60  loss=0.9813  test_acc=0.6408
+        epoch 28/60  loss=0.9548  test_acc=0.6300
+        epoch 29/60  loss=0.9303  test_acc=0.6347
+        epoch 30/60  loss=0.8995  test_acc=0.6466
+        epoch 31/60  loss=0.8734  test_acc=0.6573
+        epoch 32/60  loss=0.8535  test_acc=0.6473
+        epoch 33/60  loss=0.8173  test_acc=0.6596
+        epoch 34/60  loss=0.7843  test_acc=0.6684
+        epoch 35/60  loss=0.7573  test_acc=0.6625
+        epoch 36/60  loss=0.7194  test_acc=0.6676
+        epoch 37/60  loss=0.6840  test_acc=0.6776
+        epoch 38/60  loss=0.6528  test_acc=0.6790
+        epoch 39/60  loss=0.6157  test_acc=0.6946
+        epoch 40/60  loss=0.5727  test_acc=0.6826
+        epoch 41/60  loss=0.5415  test_acc=0.6915
+        epoch 42/60  loss=0.4995  test_acc=0.6990
+        epoch 43/60  loss=0.4637  test_acc=0.6982
+        epoch 44/60  loss=0.4188  test_acc=0.7113
+        epoch 45/60  loss=0.3792  test_acc=0.7128
+        epoch 46/60  loss=0.3372  test_acc=0.7198
+        epoch 47/60  loss=0.2989  test_acc=0.7241
+        epoch 48/60  loss=0.2533  test_acc=0.7329
+        epoch 49/60  loss=0.2147  test_acc=0.7376
+        epoch 50/60  loss=0.1864  test_acc=0.7379
+        epoch 51/60  loss=0.1580  test_acc=0.7440
+        epoch 52/60  loss=0.1311  test_acc=0.7484
+        epoch 53/60  loss=0.1108  test_acc=0.7435
+        epoch 54/60  loss=0.0961  test_acc=0.7506
+        epoch 55/60  loss=0.0855  test_acc=0.7536
+        epoch 56/60  loss=0.0769  test_acc=0.7535
+        epoch 57/60  loss=0.0713  test_acc=0.7577
+        epoch 58/60  loss=0.0668  test_acc=0.7549
+        epoch 59/60  loss=0.0646  test_acc=0.7560
+        epoch 60/60  loss=0.0640  test_acc=0.7555
+[2026-12-24 01:39:39] DONE cifar100/tslu_7d4/seed1: final=0.7555 best=0.7577 (took 1h 17m 7s)
+    OVERALL  40.0% of 10 runs done | time left ~7h 44m | est. finish Thu 2026-12-24 09:24
+    progress : 4/10 runs (40.0%)   time left: ~8h 12m 17s (est. finish Thu 2026-12-24 09:51)
+Files already downloaded and verified
+Files already downloaded and verified
+        epoch 1/60  loss=3.8218  test_acc=0.1650
+        epoch 2/60  loss=3.1044  test_acc=0.2832
+        epoch 3/60  loss=2.4964  test_acc=0.3769
+        epoch 4/60  loss=2.1016  test_acc=0.4366
+        epoch 5/60  loss=1.8839  test_acc=0.4596
+        epoch 6/60  loss=1.7362  test_acc=0.4705
+        epoch 7/60  loss=1.6357  test_acc=0.5262
+        epoch 8/60  loss=1.5545  test_acc=0.5504
+        epoch 9/60  loss=1.4878  test_acc=0.5300
+        epoch 10/60  loss=1.4403  test_acc=0.5590
+        epoch 11/60  loss=1.3869  test_acc=0.5555
+        epoch 12/60  loss=1.3382  test_acc=0.5780
+        epoch 13/60  loss=1.3073  test_acc=0.5902
+        epoch 14/60  loss=1.2741  test_acc=0.5984
+        epoch 15/60  loss=1.2396  test_acc=0.5793
+        epoch 16/60  loss=1.2022  test_acc=0.6105
+        epoch 17/60  loss=1.1711  test_acc=0.6045
+        epoch 18/60  loss=1.1502  test_acc=0.6048
+        epoch 19/60  loss=1.1191  test_acc=0.6152
+        epoch 20/60  loss=1.0990  test_acc=0.6140
+        epoch 21/60  loss=1.0668  test_acc=0.6263
+        epoch 22/60  loss=1.0386  test_acc=0.6236
+        epoch 23/60  loss=1.0114  test_acc=0.6353
+        epoch 24/60  loss=0.9850  test_acc=0.6296
+        epoch 25/60  loss=0.9537  test_acc=0.6358
+        epoch 26/60  loss=0.9352  test_acc=0.6453
+        epoch 27/60  loss=0.9018  test_acc=0.6482
+        epoch 28/60  loss=0.8748  test_acc=0.6561
+        epoch 29/60  loss=0.8469  test_acc=0.6560
+        epoch 30/60  loss=0.8121  test_acc=0.6631
+        epoch 31/60  loss=0.7884  test_acc=0.6499
+        epoch 32/60  loss=0.7467  test_acc=0.6637
+        epoch 33/60  loss=0.7315  test_acc=0.6720
+        epoch 34/60  loss=0.6928  test_acc=0.6758
+        epoch 35/60  loss=0.6591  test_acc=0.6727
+        epoch 36/60  loss=0.6195  test_acc=0.6725
+        epoch 37/60  loss=0.5870  test_acc=0.6837
+        epoch 38/60  loss=0.5509  test_acc=0.6980
+        epoch 39/60  loss=0.5135  test_acc=0.7011
+        epoch 40/60  loss=0.4637  test_acc=0.7050
+        epoch 41/60  loss=0.4383  test_acc=0.7089
+        epoch 42/60  loss=0.3964  test_acc=0.7155
+        epoch 43/60  loss=0.3455  test_acc=0.7174
+        epoch 44/60  loss=0.3094  test_acc=0.7247
+        epoch 45/60  loss=0.2712  test_acc=0.7298
+        epoch 46/60  loss=0.2323  test_acc=0.7351
+        epoch 47/60  loss=0.1899  test_acc=0.7376
+        epoch 48/60  loss=0.1596  test_acc=0.7405
+        epoch 49/60  loss=0.1275  test_acc=0.7511
+        epoch 50/60  loss=0.1045  test_acc=0.7549
+        epoch 51/60  loss=0.0854  test_acc=0.7588
+        epoch 52/60  loss=0.0717  test_acc=0.7604
+        epoch 53/60  loss=0.0608  test_acc=0.7617
+        epoch 54/60  loss=0.0531  test_acc=0.7684
+        epoch 55/60  loss=0.0472  test_acc=0.7651
+        epoch 56/60  loss=0.0433  test_acc=0.7655
+        epoch 57/60  loss=0.0414  test_acc=0.7655
+        epoch 58/60  loss=0.0397  test_acc=0.7640
+        epoch 59/60  loss=0.0372  test_acc=0.7648
+        epoch 60/60  loss=0.0365  test_acc=0.7653
+[2026-12-24 02:57:10] DONE cifar100/tslu_5d4/seed2: final=0.7653 best=0.7684 (took 1h 17m 31s)
+    OVERALL  50.0% of 10 runs done | time left ~6h 27m | est. finish Thu 2026-12-24 09:24
+    progress : 5/10 runs (50.0%)   time left: ~6h 49m 36s (est. finish Thu 2026-12-24 09:46)
+Files already downloaded and verified
+Files already downloaded and verified
+        epoch 1/60  loss=3.8236  test_acc=0.1460
+        epoch 2/60  loss=3.0687  test_acc=0.2907
+        epoch 3/60  loss=2.5098  test_acc=0.3805
+        epoch 4/60  loss=2.1517  test_acc=0.4270
+        epoch 5/60  loss=1.9413  test_acc=0.4653
+        epoch 6/60  loss=1.7925  test_acc=0.4725
+        epoch 7/60  loss=1.6904  test_acc=0.5243
+        epoch 8/60  loss=1.6166  test_acc=0.5263
+        epoch 9/60  loss=1.5468  test_acc=0.5135
+        epoch 10/60  loss=1.4985  test_acc=0.5437
+        epoch 11/60  loss=1.4519  test_acc=0.5573
+        epoch 12/60  loss=1.4041  test_acc=0.5500
+        epoch 13/60  loss=1.3724  test_acc=0.5653
+        epoch 14/60  loss=1.3377  test_acc=0.5819
+        epoch 15/60  loss=1.3001  test_acc=0.5707
+        epoch 16/60  loss=1.2734  test_acc=0.5858
+        epoch 17/60  loss=1.2454  test_acc=0.5841
+        epoch 18/60  loss=1.2171  test_acc=0.5968
+        epoch 19/60  loss=1.1892  test_acc=0.5968
+        epoch 20/60  loss=1.1673  test_acc=0.6077
+        epoch 21/60  loss=1.1365  test_acc=0.6158
+        epoch 22/60  loss=1.1117  test_acc=0.6200
+        epoch 23/60  loss=1.0844  test_acc=0.6195
+        epoch 24/60  loss=1.0584  test_acc=0.6254
+        epoch 25/60  loss=1.0344  test_acc=0.6196
+        epoch 26/60  loss=1.0141  test_acc=0.6251
+        epoch 27/60  loss=0.9892  test_acc=0.6371
+        epoch 28/60  loss=0.9559  test_acc=0.6420
+        epoch 29/60  loss=0.9300  test_acc=0.6422
+        epoch 30/60  loss=0.9023  test_acc=0.6469
+        epoch 31/60  loss=0.8844  test_acc=0.6352
+        epoch 32/60  loss=0.8501  test_acc=0.6446
+        epoch 33/60  loss=0.8161  test_acc=0.6625
+        epoch 34/60  loss=0.7839  test_acc=0.6613
+        epoch 35/60  loss=0.7545  test_acc=0.6763
+        epoch 36/60  loss=0.7241  test_acc=0.6754
+        epoch 37/60  loss=0.6897  test_acc=0.6758
+        epoch 38/60  loss=0.6492  test_acc=0.6817
+        epoch 39/60  loss=0.6147  test_acc=0.6875
+        epoch 40/60  loss=0.5753  test_acc=0.6916
+        epoch 41/60  loss=0.5494  test_acc=0.7028
+        epoch 42/60  loss=0.5036  test_acc=0.7020
+        epoch 43/60  loss=0.4600  test_acc=0.7018
+        epoch 44/60  loss=0.4262  test_acc=0.7102
+        epoch 45/60  loss=0.3753  test_acc=0.7148
+        epoch 46/60  loss=0.3355  test_acc=0.7193
+        epoch 47/60  loss=0.2877  test_acc=0.7199
+        epoch 48/60  loss=0.2579  test_acc=0.7291
+        epoch 49/60  loss=0.2180  test_acc=0.7373
+        epoch 50/60  loss=0.1882  test_acc=0.7358
+        epoch 51/60  loss=0.1544  test_acc=0.7421
+        epoch 52/60  loss=0.1313  test_acc=0.7461
+        epoch 53/60  loss=0.1088  test_acc=0.7504
+        epoch 54/60  loss=0.0966  test_acc=0.7516
+        epoch 55/60  loss=0.0851  test_acc=0.7540
+        epoch 56/60  loss=0.0760  test_acc=0.7538
+        epoch 57/60  loss=0.0712  test_acc=0.7539
+        epoch 58/60  loss=0.0686  test_acc=0.7561
+        epoch 59/60  loss=0.0654  test_acc=0.7563
+        epoch 60/60  loss=0.0643  test_acc=0.7582
+[2026-12-24 04:14:34] DONE cifar100/tslu_7d4/seed2: final=0.7582 best=0.7582 (took 1h 17m 24s)
+    OVERALL  60.0% of 10 runs done | time left ~5h 09m | est. finish Thu 2026-12-24 09:24
+    progress : 6/10 runs (60.0%)   time left: ~5h 27m 10s (est. finish Thu 2026-12-24 09:41)
+Files already downloaded and verified
+Files already downloaded and verified
+        epoch 1/60  loss=3.7999  test_acc=0.1571
+        epoch 2/60  loss=3.0658  test_acc=0.2825
+        epoch 3/60  loss=2.4799  test_acc=0.3803
+        epoch 4/60  loss=2.1167  test_acc=0.4451
+        epoch 5/60  loss=1.8793  test_acc=0.4654
+        epoch 6/60  loss=1.7500  test_acc=0.5001
+        epoch 7/60  loss=1.6420  test_acc=0.5138
+        epoch 8/60  loss=1.5652  test_acc=0.5462
+        epoch 9/60  loss=1.4951  test_acc=0.5426
+        epoch 10/60  loss=1.4398  test_acc=0.5589
+        epoch 11/60  loss=1.3861  test_acc=0.5712
+        epoch 12/60  loss=1.3441  test_acc=0.5853
+        epoch 13/60  loss=1.3041  test_acc=0.5888
+        epoch 14/60  loss=1.2658  test_acc=0.5748
+        epoch 15/60  loss=1.2367  test_acc=0.5996
+        epoch 16/60  loss=1.2025  test_acc=0.5795
+        epoch 17/60  loss=1.1746  test_acc=0.6102
+        epoch 18/60  loss=1.1471  test_acc=0.6049
+        epoch 19/60  loss=1.1116  test_acc=0.6158
+        epoch 20/60  loss=1.0902  test_acc=0.6255
+        epoch 21/60  loss=1.0610  test_acc=0.6171
+        epoch 22/60  loss=1.0309  test_acc=0.6147
+        epoch 23/60  loss=1.0067  test_acc=0.6302
+        epoch 24/60  loss=0.9789  test_acc=0.6296
+        epoch 25/60  loss=0.9519  test_acc=0.6371
+        epoch 26/60  loss=0.9253  test_acc=0.6533
+        epoch 27/60  loss=0.8980  test_acc=0.6398
+        epoch 28/60  loss=0.8690  test_acc=0.6377
+        epoch 29/60  loss=0.8428  test_acc=0.6468
+        epoch 30/60  loss=0.8164  test_acc=0.6479
+        epoch 31/60  loss=0.7877  test_acc=0.6638
+        epoch 32/60  loss=0.7484  test_acc=0.6700
+        epoch 33/60  loss=0.7137  test_acc=0.6724
+        epoch 34/60  loss=0.6846  test_acc=0.6571
+        epoch 35/60  loss=0.6570  test_acc=0.6780
+        epoch 36/60  loss=0.6156  test_acc=0.6879
+        epoch 37/60  loss=0.5855  test_acc=0.6873
+        epoch 38/60  loss=0.5461  test_acc=0.7026
+        epoch 39/60  loss=0.5087  test_acc=0.6956
+        epoch 40/60  loss=0.4704  test_acc=0.7081
+        epoch 41/60  loss=0.4335  test_acc=0.6953
+        epoch 42/60  loss=0.3928  test_acc=0.7035
+        epoch 43/60  loss=0.3573  test_acc=0.7140
+        epoch 44/60  loss=0.3151  test_acc=0.7226
+        epoch 45/60  loss=0.2708  test_acc=0.7283
+        epoch 46/60  loss=0.2239  test_acc=0.7327
+        epoch 47/60  loss=0.1906  test_acc=0.7294
+        epoch 48/60  loss=0.1627  test_acc=0.7464
+        epoch 49/60  loss=0.1338  test_acc=0.7496
+        epoch 50/60  loss=0.1098  test_acc=0.7531
+        epoch 51/60  loss=0.0873  test_acc=0.7562
+        epoch 52/60  loss=0.0722  test_acc=0.7545
+        epoch 53/60  loss=0.0622  test_acc=0.7597
+        epoch 54/60  loss=0.0550  test_acc=0.7648
+        epoch 55/60  loss=0.0483  test_acc=0.7624
+        epoch 56/60  loss=0.0446  test_acc=0.7659
+        epoch 57/60  loss=0.0423  test_acc=0.7632
+        epoch 58/60  loss=0.0403  test_acc=0.7654
+        epoch 59/60  loss=0.0387  test_acc=0.7649
+        epoch 60/60  loss=0.0379  test_acc=0.7654
+[2026-12-24 05:31:48] DONE cifar100/tslu_5d4/seed3: final=0.7654 best=0.7659 (took 1h 17m 14s)
+    OVERALL  70.0% of 10 runs done | time left ~3h 52m | est. finish Thu 2026-12-24 09:24
+    progress : 7/10 runs (70.0%)   time left: ~4h 5m 1s (est. finish Thu 2026-12-24 09:36)
+Files already downloaded and verified
+Files already downloaded and verified
+        epoch 1/60  loss=3.8073  test_acc=0.1511
+        epoch 2/60  loss=3.1129  test_acc=0.2858
+        epoch 3/60  loss=2.5408  test_acc=0.3671
+        epoch 4/60  loss=2.1803  test_acc=0.4241
+        epoch 5/60  loss=1.9501  test_acc=0.4478
+        epoch 6/60  loss=1.8172  test_acc=0.4751
+        epoch 7/60  loss=1.7069  test_acc=0.5047
+        epoch 8/60  loss=1.6286  test_acc=0.5292
+        epoch 9/60  loss=1.5628  test_acc=0.5391
+        epoch 10/60  loss=1.5040  test_acc=0.5344
+        epoch 11/60  loss=1.4594  test_acc=0.5462
+        epoch 12/60  loss=1.4150  test_acc=0.5748
+        epoch 13/60  loss=1.3747  test_acc=0.5724
+        epoch 14/60  loss=1.3374  test_acc=0.5668
+        epoch 15/60  loss=1.3097  test_acc=0.5859
+        epoch 16/60  loss=1.2752  test_acc=0.5783
+        epoch 17/60  loss=1.2491  test_acc=0.5961
+        epoch 18/60  loss=1.2207  test_acc=0.5977
+        epoch 19/60  loss=1.1899  test_acc=0.6032
+        epoch 20/60  loss=1.1681  test_acc=0.5954
+        epoch 21/60  loss=1.1380  test_acc=0.6093
+        epoch 22/60  loss=1.1199  test_acc=0.6166
+        epoch 23/60  loss=1.0890  test_acc=0.6243
+        epoch 24/60  loss=1.0589  test_acc=0.6353
+        epoch 25/60  loss=1.0365  test_acc=0.6242
+        epoch 26/60  loss=1.0045  test_acc=0.6253
+        epoch 27/60  loss=0.9825  test_acc=0.6331
+        epoch 28/60  loss=0.9546  test_acc=0.6267
+        epoch 29/60  loss=0.9278  test_acc=0.6371
+        epoch 30/60  loss=0.9050  test_acc=0.6404
+        epoch 31/60  loss=0.8764  test_acc=0.6485
+        epoch 32/60  loss=0.8418  test_acc=0.6579
+        epoch 33/60  loss=0.8136  test_acc=0.6573
+        epoch 34/60  loss=0.7838  test_acc=0.6633
+        epoch 35/60  loss=0.7471  test_acc=0.6770
+        epoch 36/60  loss=0.7216  test_acc=0.6707
+        epoch 37/60  loss=0.6773  test_acc=0.6786
+        epoch 38/60  loss=0.6427  test_acc=0.6872
+        epoch 39/60  loss=0.6103  test_acc=0.6911
+        epoch 40/60  loss=0.5746  test_acc=0.6947
+        epoch 41/60  loss=0.5348  test_acc=0.6947
+        epoch 42/60  loss=0.4897  test_acc=0.7039
+        epoch 43/60  loss=0.4527  test_acc=0.7138
+        epoch 44/60  loss=0.4137  test_acc=0.7175
+        epoch 45/60  loss=0.3737  test_acc=0.7132
+        epoch 46/60  loss=0.3243  test_acc=0.7189
+        epoch 47/60  loss=0.2907  test_acc=0.7224
+        epoch 48/60  loss=0.2462  test_acc=0.7345
+        epoch 49/60  loss=0.2153  test_acc=0.7285
+        epoch 50/60  loss=0.1780  test_acc=0.7370
+        epoch 51/60  loss=0.1487  test_acc=0.7457
+        epoch 52/60  loss=0.1229  test_acc=0.7496
+        epoch 53/60  loss=0.1061  test_acc=0.7483
+        epoch 54/60  loss=0.0934  test_acc=0.7526
+        epoch 55/60  loss=0.0821  test_acc=0.7541
+        epoch 56/60  loss=0.0750  test_acc=0.7520
+        epoch 57/60  loss=0.0692  test_acc=0.7534
+        epoch 58/60  loss=0.0655  test_acc=0.7535
+        epoch 59/60  loss=0.0626  test_acc=0.7558
+        epoch 60/60  loss=0.0616  test_acc=0.7558
+[2026-12-24 06:48:52] DONE cifar100/tslu_7d4/seed3: final=0.7558 best=0.7558 (took 1h 17m 4s)
+    OVERALL  80.0% of 10 runs done | time left ~2h 34m | est. finish Thu 2026-12-24 09:23
+    progress : 8/10 runs (80.0%)   time left: ~2h 43m 6s (est. finish Thu 2026-12-24 09:31)
+Files already downloaded and verified
+Files already downloaded and verified
+        epoch 1/60  loss=3.8383  test_acc=0.1686
+        epoch 2/60  loss=3.0416  test_acc=0.2752
+        epoch 3/60  loss=2.4900  test_acc=0.3638
+        epoch 4/60  loss=2.1354  test_acc=0.4147
+        epoch 5/60  loss=1.9190  test_acc=0.4773
+        epoch 6/60  loss=1.7708  test_acc=0.4939
+        epoch 7/60  loss=1.6644  test_acc=0.5286
+        epoch 8/60  loss=1.5743  test_acc=0.5381
+        epoch 9/60  loss=1.5098  test_acc=0.5340
+        epoch 10/60  loss=1.4492  test_acc=0.5275
+        epoch 11/60  loss=1.3995  test_acc=0.5686
+        epoch 12/60  loss=1.3620  test_acc=0.5777
+        epoch 13/60  loss=1.3158  test_acc=0.5714
+        epoch 14/60  loss=1.2774  test_acc=0.5537
+        epoch 15/60  loss=1.2464  test_acc=0.5986
+        epoch 16/60  loss=1.2071  test_acc=0.5784
+        epoch 17/60  loss=1.1877  test_acc=0.5871
+        epoch 18/60  loss=1.1462  test_acc=0.5926
+        epoch 19/60  loss=1.1306  test_acc=0.6025
+        epoch 20/60  loss=1.0997  test_acc=0.6102
+        epoch 21/60  loss=1.0718  test_acc=0.6171
+        epoch 22/60  loss=1.0469  test_acc=0.6313
+        epoch 23/60  loss=1.0167  test_acc=0.6124
+        epoch 24/60  loss=0.9930  test_acc=0.6261
+        epoch 25/60  loss=0.9676  test_acc=0.6307
+        epoch 26/60  loss=0.9387  test_acc=0.6502
+        epoch 27/60  loss=0.9081  test_acc=0.6401
+        epoch 28/60  loss=0.8725  test_acc=0.6546
+        epoch 29/60  loss=0.8524  test_acc=0.6314
+        epoch 30/60  loss=0.8197  test_acc=0.6561
+        epoch 31/60  loss=0.7920  test_acc=0.6635
+        epoch 32/60  loss=0.7629  test_acc=0.6690
+        epoch 33/60  loss=0.7225  test_acc=0.6676
+        epoch 34/60  loss=0.6966  test_acc=0.6732
+        epoch 35/60  loss=0.6665  test_acc=0.6926
+        epoch 36/60  loss=0.6266  test_acc=0.6843
+        epoch 37/60  loss=0.5900  test_acc=0.6919
+        epoch 38/60  loss=0.5569  test_acc=0.6969
+        epoch 39/60  loss=0.5160  test_acc=0.6989
+        epoch 40/60  loss=0.4769  test_acc=0.7006
+        epoch 41/60  loss=0.4389  test_acc=0.7111
+        epoch 42/60  loss=0.3983  test_acc=0.7056
+        epoch 43/60  loss=0.3570  test_acc=0.7072
+        epoch 44/60  loss=0.3151  test_acc=0.7164
+        epoch 45/60  loss=0.2724  test_acc=0.7202
+        epoch 46/60  loss=0.2333  test_acc=0.7339
+        epoch 47/60  loss=0.1968  test_acc=0.7356
+        epoch 48/60  loss=0.1629  test_acc=0.7443
+        epoch 49/60  loss=0.1315  test_acc=0.7422
+        epoch 50/60  loss=0.1079  test_acc=0.7458
+        epoch 51/60  loss=0.0906  test_acc=0.7537
+        epoch 52/60  loss=0.0742  test_acc=0.7594
+        epoch 53/60  loss=0.0632  test_acc=0.7628
+        epoch 54/60  loss=0.0542  test_acc=0.7647
+        epoch 55/60  loss=0.0497  test_acc=0.7638
+        epoch 56/60  loss=0.0454  test_acc=0.7646
+        epoch 57/60  loss=0.0422  test_acc=0.7649
+        epoch 58/60  loss=0.0393  test_acc=0.7648
+        epoch 59/60  loss=0.0382  test_acc=0.7642
+        epoch 60/60  loss=0.0377  test_acc=0.7651
+[2026-12-24 08:06:01] DONE cifar100/tslu_5d4/seed4: final=0.7651 best=0.7651 (took 1h 17m 8s)
+    OVERALL  90.0% of 10 runs done | time left ~1h 17m | est. finish Thu 2026-12-24 09:23
+    progress : 9/10 runs (90.0%)   time left: ~1h 21m 26s (est. finish Thu 2026-12-24 09:27)
+Files already downloaded and verified
+Files already downloaded and verified
+        epoch 1/60  loss=3.8303  test_acc=0.1782
+        epoch 2/60  loss=3.0832  test_acc=0.2798
+        epoch 3/60  loss=2.5557  test_acc=0.3651
+        epoch 4/60  loss=2.2066  test_acc=0.4023
+        epoch 5/60  loss=1.9871  test_acc=0.4605
+        epoch 6/60  loss=1.8413  test_acc=0.4903
+        epoch 7/60  loss=1.7295  test_acc=0.5055
+        epoch 8/60  loss=1.6376  test_acc=0.5389
+        epoch 9/60  loss=1.5790  test_acc=0.5341
+        epoch 10/60  loss=1.5156  test_acc=0.5338
+        epoch 11/60  loss=1.4715  test_acc=0.5698
+        epoch 12/60  loss=1.4303  test_acc=0.5751
+        epoch 13/60  loss=1.3878  test_acc=0.5678
+        epoch 14/60  loss=1.3482  test_acc=0.5556
+        epoch 15/60  loss=1.3168  test_acc=0.5742
+        epoch 16/60  loss=1.2803  test_acc=0.5738
+        epoch 17/60  loss=1.2638  test_acc=0.5829
+        epoch 18/60  loss=1.2194  test_acc=0.5954
+        epoch 19/60  loss=1.2022  test_acc=0.5955
+        epoch 20/60  loss=1.1742  test_acc=0.5932
+        epoch 21/60  loss=1.1469  test_acc=0.6139
+        epoch 22/60  loss=1.1219  test_acc=0.6167
+        epoch 23/60  loss=1.0949  test_acc=0.6133
+        epoch 24/60  loss=1.0687  test_acc=0.6141
+        epoch 25/60  loss=1.0520  test_acc=0.6103
+        epoch 26/60  loss=1.0177  test_acc=0.6417
+        epoch 27/60  loss=0.9912  test_acc=0.6370
+        epoch 28/60  loss=0.9615  test_acc=0.6350
+        epoch 29/60  loss=0.9385  test_acc=0.6411
+        epoch 30/60  loss=0.9079  test_acc=0.6522
+        epoch 31/60  loss=0.8768  test_acc=0.6630
+        epoch 32/60  loss=0.8535  test_acc=0.6600
+        epoch 33/60  loss=0.8220  test_acc=0.6569
+        epoch 34/60  loss=0.7967  test_acc=0.6683
+        epoch 35/60  loss=0.7554  test_acc=0.6717
+        epoch 36/60  loss=0.7247  test_acc=0.6792
+        epoch 37/60  loss=0.6890  test_acc=0.6818
+        epoch 38/60  loss=0.6546  test_acc=0.6795
+        epoch 39/60  loss=0.6177  test_acc=0.6835
+        epoch 40/60  loss=0.5849  test_acc=0.6978
+        epoch 41/60  loss=0.5450  test_acc=0.6922
+        epoch 42/60  loss=0.5032  test_acc=0.7043
+        epoch 43/60  loss=0.4703  test_acc=0.7081
+        epoch 44/60  loss=0.4223  test_acc=0.7115
+        epoch 45/60  loss=0.3752  test_acc=0.7152
+        epoch 46/60  loss=0.3420  test_acc=0.7187
+        epoch 47/60  loss=0.2935  test_acc=0.7292
+        epoch 48/60  loss=0.2557  test_acc=0.7292
+        epoch 49/60  loss=0.2173  test_acc=0.7372
+        epoch 50/60  loss=0.1868  test_acc=0.7402
+        epoch 51/60  loss=0.1580  test_acc=0.7425
+        epoch 52/60  loss=0.1330  test_acc=0.7480
+        epoch 53/60  loss=0.1132  test_acc=0.7552
+        epoch 54/60  loss=0.0956  test_acc=0.7518
+        epoch 55/60  loss=0.0865  test_acc=0.7569
+        epoch 56/60  loss=0.0786  test_acc=0.7558
+        epoch 57/60  loss=0.0719  test_acc=0.7571
+        epoch 58/60  loss=0.0682  test_acc=0.7575
+        epoch 59/60  loss=0.0651  test_acc=0.7586
+        epoch 60/60  loss=0.0641  test_acc=0.7568
+[2026-12-24 09:23:28] DONE cifar100/tslu_7d4/seed4: final=0.7568 best=0.7586 (took 1h 17m 28s)
+    OVERALL 100.0% of 10 runs done | time left ~0m | est. finish Thu 2026-12-24 09:23
+    progress : 10/10 runs (100.0%)   time left: ~0s (est. finish Thu 2026-12-24 09:23)
+
+=== cifar100: test accuracy (%), mean +/- std over seeds ===
+activation  mean  std  count
+    tslu_1 76.45 0.27      5
+  tslu_2d3 76.44 0.45      5
+      gelu 76.34 0.31      5
+tslu_learn 76.24 0.41      5
+  tslu_5d4 76.14 0.52      5
+      relu 76.03 0.19      5
+  tslu_3d2 75.93 0.31      5
+  tslu_7d4 75.71 0.15      5
+
+=== learnable q: final value per layer (median over seeds) ===
+dataset   activation  layer
+cifar100  tslu_learn  1        0.585
+                      2        0.552
+                      3        0.532
+                      4        0.526
+                      5        0.517
+                      6        0.534
+                      7        0.525
+                      8        0.526
+                      9        0.515
+                      10       0.509
+                      11       0.510
+                      12       0.510
+                      13       0.508
+                      14       0.506
+                      15       0.503
+                      16       0.503
+                      17       0.511
+
+All done at 2026-12-24 09:23:28. Results in: C:\Users\DrTha\TsLU\results\results_resnet18/
+
+# 2026-12-24T09:23:29.387245
+# C:\Users\DrTha\AppData\Local\Programs\Python\Python312\python.exe -u C:\Users\DrTha\TsLU\scripts\stats_tslu.py C:\Users\DrTha\TsLU\results
+stats_tslu.py  results root: C:\Users\DrTha\TsLU\results
+====================================================================================================
+TABLE 2: compact CNN  test accuracy (%), mean +/- std over seeds; paired t-test against q = 1 (LapLU), Holm within the table
+  cifar10
+    TsLU_2/3                   n= 5   90.60 +/- 0.13   delta -0.08 pp  p 0.037   Holm 0.770       dead-zone 8.08%
+    TsLU_3/4                   n= 5   90.65 +/- 0.30   delta -0.03 pp  p 0.833   Holm 1.000       dead-zone 5.83%
+    TsLU_7/8                   n= 5   90.68 +/- 0.37   delta +0.00 pp  p 1.000   Holm 1.000       dead-zone 1.29%
+    TsLU_1 (LapLU)             n= 5   90.68 +/- 0.12   delta +0.00 pp  p -       Holm -           dead-zone 0.00%
+    TsLU_5/4                   n= 5   91.01 +/- 0.12   delta +0.33 pp  p 0.005   Holm 0.115       dead-zone 0.00%
+    TsLU_3/2 (pSigLU_2,2)      n= 5   90.88 +/- 0.19   delta +0.21 pp  p 0.060   Holm 1.000       dead-zone 0.00%
+    TsLU_7/4                   n= 5   90.88 +/- 0.12   delta +0.21 pp  p 0.055   Holm 1.000       dead-zone 0.00%
+    TsLU_learn                 n= 5   90.52 +/- 0.27   delta -0.16 pp  p 0.230   Holm 1.000       dead-zone 1.76%
+    TsLU_1,s=0.5 (LapLU_1/2)   n= 5   90.43 +/- 0.29   delta -0.25 pp  p 0.091   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2,s=0.5 (pSigLU_2)  n= 5   90.75 +/- 0.21   delta +0.08 pp  p 0.407   Holm 1.000       dead-zone 0.00%
+    TsLU_1,s=2                 n= 5   91.01 +/- 0.22   delta +0.33 pp  p 0.078   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2,s=2               n= 5   90.99 +/- 0.04   delta +0.32 pp  p 0.003   Holm 0.078       dead-zone 0.00%
+    ReLU                       n= 5   90.10 +/- 0.26   delta -0.57 pp  p 0.004   Holm 0.092       dead-zone 0.00%
+    GELU                       n= 5   90.46 +/- 0.12   delta -0.21 pp  p 0.004   Holm 0.092       dead-zone 0.00%
+    ELU                        n= 5   90.68 +/- 0.25   delta +0.01 pp  p 0.961   Holm 1.000       dead-zone 0.00%
+    Swish                      n= 5   91.00 +/- 0.21   delta +0.32 pp  p 0.040   Holm 0.808       dead-zone 0.00%
+  figure written: figures/fig_compact_cifar10_vs_q.png
+  cifar100
+    TsLU_2/3                   n=10   64.81 +/- 0.47   delta -0.21 pp  p 0.240   Holm 1.000       dead-zone 5.76%
+    TsLU_3/4                   n=10   64.81 +/- 0.29   delta -0.22 pp  p 0.076   Holm 1.000       dead-zone 3.41%
+    TsLU_7/8                   n=10   64.93 +/- 0.55   delta -0.10 pp  p 0.574   Holm 1.000       dead-zone 0.33%
+    TsLU_1 (LapLU)             n=10   65.03 +/- 0.24   delta +0.00 pp  p -       Holm -           dead-zone 0.00%
+    TsLU_5/4                   n=10   65.13 +/- 0.34   delta +0.11 pp  p 0.244   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2 (pSigLU_2,2)      n=10   65.51 +/- 0.25   delta +0.49 pp  p 0.003   Holm 0.071       dead-zone 0.00%
+    TsLU_7/4                   n=10   65.62 +/- 0.28   delta +0.59 pp  p 0.001   Holm 0.039   *   dead-zone 0.00%
+    TsLU_learn                 n=10   64.95 +/- 0.38   delta -0.07 pp  p 0.409   Holm 1.000       dead-zone 1.04%
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10   64.85 +/- 0.38   delta -0.17 pp  p 0.356   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10   65.10 +/- 0.37   delta +0.07 pp  p 0.605   Holm 1.000       dead-zone 0.00%
+    TsLU_1,s=2                 n=10   65.34 +/- 0.31   delta +0.31 pp  p 0.068   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2,s=2               n=10   65.91 +/- 0.27   delta +0.89 pp  p <0.001  Holm 0.001   *   dead-zone 0.00%
+    ReLU                       n=10   62.82 +/- 0.41   delta -2.21 pp  p <0.001  Holm <0.001  *   dead-zone 0.00%
+    GELU                       n=10   64.86 +/- 0.28   delta -0.17 pp  p 0.253   Holm 1.000       dead-zone 0.00%
+    ELU                        n=10   66.27 +/- 0.27   delta +1.25 pp  p <0.001  Holm <0.001  *   dead-zone 0.00%
+    Swish                      n=10   64.93 +/- 0.32   delta -0.09 pp  p 0.200   Holm 1.000       dead-zone 0.00%
+  figure written: figures/fig_compact_cifar100_vs_q.png
+====================================================================================================
+TABLE 3: ResNet-18  test accuracy (%), mean +/- std over seeds; paired t-test against q = 1 (LapLU), Holm within the table
+  cifar100
+    TsLU_2/3                   n= 5   76.44 +/- 0.45   delta -0.01 pp  p 0.981   Holm 1.000       dead-zone 0.01%
+    TsLU_1 (LapLU)             n= 5   76.45 +/- 0.27   delta +0.00 pp  p -       Holm -           dead-zone 0.00%
+    TsLU_5/4                   n= 5   76.14 +/- 0.52   delta -0.30 pp  p 0.286   Holm 1.000       dead-zone 0.00%
+    TsLU_3/2 (pSigLU_2,2)      n= 5   75.93 +/- 0.31   delta -0.52 pp  p 0.012   Holm 0.070       dead-zone 0.00%
+    TsLU_7/4                   n= 5   75.71 +/- 0.15   delta -0.74 pp  p 0.002   Holm 0.011   *   dead-zone 0.00%
+    TsLU_learn                 n= 5   76.24 +/- 0.41   delta -0.20 pp  p 0.480   Holm 1.000       dead-zone 0.06%
+    ReLU                       n= 5   76.03 +/- 0.19   delta -0.41 pp  p 0.022   Holm 0.111       dead-zone 0.00%
+    GELU                       n= 5   76.34 +/- 0.31   delta -0.10 pp  p 0.501   Holm 1.000       dead-zone 0.00%
+  figure written: figures/fig_resnet18_cifar100_vs_q.png
+====================================================================================================
+TABLE 4  Sobolev gradient-matching MSE (mean over seeds); ratio to LapLU and Wilcoxon signed-rank against q = 1, Holm within the table
+  lambda = 1, sin1d
+    TsLU_0.4                   n=20  grad-MSE 6.500e-05 +/- 1.3e-04   x1.03 of LapLU  p 0.452   Holm 1.000   
+    TsLU_0.45                  n=20  grad-MSE 2.839e-05 +/- 6.0e-05   x0.45 of LapLU  p 0.756   Holm 1.000   
+    TsLU_1/2                   n=20  grad-MSE 7.027e-05 +/- 1.9e-04   x1.11 of LapLU  p 0.277   Holm 1.000   
+    TsLU_0.52                  n=20  grad-MSE 1.127e-04 +/- 1.7e-04   x1.78 of LapLU  p 0.202   Holm 1.000   
+    TsLU_0.55                  n=20  grad-MSE 3.471e-05 +/- 5.4e-05   x0.55 of LapLU  p 0.927   Holm 1.000   
+    TsLU_0.58                  n=20  grad-MSE 6.345e-05 +/- 1.2e-04   x1.00 of LapLU  p 0.729   Holm 1.000   
+    TsLU_0.6                   n=20  grad-MSE 2.172e-05 +/- 3.1e-05   x0.34 of LapLU  p 0.596   Holm 1.000   
+    TsLU_0.65                  n=20  grad-MSE 2.715e-05 +/- 4.6e-05   x0.43 of LapLU  p 0.701   Holm 1.000   
+    TsLU_2/3                   n=20  grad-MSE 7.336e-05 +/- 1.9e-04   x1.16 of LapLU  p 0.571   Holm 1.000   
+    TsLU_0.7                   n=20  grad-MSE 2.914e-05 +/- 6.6e-05   x0.46 of LapLU  p 0.177   Holm 1.000   
+    TsLU_3/4                   n=20  grad-MSE 6.026e-05 +/- 1.5e-04   x0.95 of LapLU  p 0.648   Holm 1.000   
+    TsLU_7/8                   n=20  grad-MSE 3.496e-05 +/- 7.3e-05   x0.55 of LapLU  p 0.985   Holm 1.000   
+    TsLU_1 (LapLU)             n=20  grad-MSE 6.338e-05 +/- 1.8e-04   x1.00 of LapLU  p -       Holm -       
+    TsLU_5/4                   n=20  grad-MSE 6.123e-05 +/- 1.6e-04   x0.97 of LapLU  p 1.000   Holm 1.000   
+    TsLU_3/2 (pSigLU_2,2)      n=20  grad-MSE 7.902e-05 +/- 2.4e-04   x1.25 of LapLU  p 0.596   Holm 1.000   
+    TsLU_7/4                   n=20  grad-MSE 2.073e-05 +/- 3.1e-05   x0.33 of LapLU  p 0.927   Holm 1.000   
+    ReLU                       n=20  grad-MSE 2.935e-01 +/- 2.7e-01   x4631.33 of LapLU  p <0.001  Holm <0.001  *
+    GELU                       n=20  grad-MSE 8.802e-05 +/- 1.8e-04   x1.39 of LapLU  p 0.546   Holm 1.000   
+    ELU                        n=20  grad-MSE 2.946e-04 +/- 7.6e-04   x4.65 of LapLU  p 0.114   Holm 1.000   
+  figure written: figures/fig_sobolev_sin1d_vs_q.png
+  lambda = 1, gauss1d
+    TsLU_0.4                   n=20  grad-MSE 1.970e-06 +/- 4.6e-06   x1.08 of LapLU  p 0.312   Holm 1.000   
+    TsLU_0.45                  n=20  grad-MSE 4.682e-07 +/- 9.9e-07   x0.26 of LapLU  p 0.985   Holm 1.000   
+    TsLU_1/2                   n=20  grad-MSE 3.287e-07 +/- 1.1e-06   x0.18 of LapLU  p 0.036   Holm 1.000   
+    TsLU_0.52                  n=20  grad-MSE 2.161e-06 +/- 6.3e-06   x1.19 of LapLU  p 0.368   Holm 1.000   
+    TsLU_0.55                  n=20  grad-MSE 9.213e-07 +/- 2.5e-06   x0.51 of LapLU  p 0.048   Holm 1.000   
+    TsLU_0.58                  n=20  grad-MSE 1.171e-06 +/- 3.5e-06   x0.64 of LapLU  p 0.090   Holm 1.000   
+    TsLU_0.6                   n=20  grad-MSE 9.177e-07 +/- 3.5e-06   x0.50 of LapLU  p 0.017   Holm 0.584   
+    TsLU_0.65                  n=20  grad-MSE 9.076e-07 +/- 2.0e-06   x0.50 of LapLU  p 0.368   Holm 1.000   
+    TsLU_2/3                   n=20  grad-MSE 1.182e-06 +/- 3.7e-06   x0.65 of LapLU  p 0.409   Holm 1.000   
+    TsLU_0.7                   n=20  grad-MSE 8.511e-07 +/- 2.3e-06   x0.47 of LapLU  p 0.027   Holm 0.879   
+    TsLU_3/4                   n=20  grad-MSE 7.276e-07 +/- 2.0e-06   x0.40 of LapLU  p 0.312   Holm 1.000   
+    TsLU_7/8                   n=20  grad-MSE 1.225e-06 +/- 3.1e-06   x0.67 of LapLU  p 0.177   Holm 1.000   
+    TsLU_1 (LapLU)             n=20  grad-MSE 1.821e-06 +/- 4.3e-06   x1.00 of LapLU  p -       Holm -       
+    TsLU_5/4                   n=20  grad-MSE 7.947e-07 +/- 3.1e-06   x0.44 of LapLU  p 0.004   Holm 0.156   
+    TsLU_3/2 (pSigLU_2,2)      n=20  grad-MSE 1.663e-06 +/- 4.9e-06   x0.91 of LapLU  p 0.756   Holm 1.000   
+    TsLU_7/4                   n=20  grad-MSE 1.260e-06 +/- 4.6e-06   x0.69 of LapLU  p 0.956   Holm 1.000   
+    ReLU                       n=20  grad-MSE 2.671e-03 +/- 8.5e-03   x1466.69 of LapLU  p <0.001  Holm <0.001  *
+    GELU                       n=20  grad-MSE 8.799e-07 +/- 1.6e-06   x0.48 of LapLU  p 0.571   Holm 1.000   
+    ELU                        n=20  grad-MSE 7.110e-06 +/- 2.1e-05   x3.90 of LapLU  p 0.044   Holm 1.000   
+  figure written: figures/fig_sobolev_gauss1d_vs_q.png
+  lambda = 1, sincos2d
+    TsLU_0.4                   n=20  grad-MSE 1.155e-03 +/- 1.1e-03   x3.58 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_0.45                  n=20  grad-MSE 1.028e-03 +/- 1.0e-03   x3.18 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_1/2                   n=20  grad-MSE 8.203e-04 +/- 8.2e-04   x2.54 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_0.52                  n=20  grad-MSE 6.424e-04 +/- 7.2e-04   x1.99 of LapLU  p <0.001  Holm 0.001   *
+    TsLU_0.55                  n=20  grad-MSE 4.550e-04 +/- 5.4e-04   x1.41 of LapLU  p 0.011   Holm 0.374   
+    TsLU_0.58                  n=20  grad-MSE 2.926e-04 +/- 3.3e-04   x0.91 of LapLU  p 0.114   Holm 1.000   
+    TsLU_0.6                   n=20  grad-MSE 2.310e-04 +/- 2.7e-04   x0.72 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_0.65                  n=20  grad-MSE 1.845e-04 +/- 2.2e-04   x0.57 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_2/3                   n=20  grad-MSE 1.773e-04 +/- 1.9e-04   x0.55 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_0.7                   n=20  grad-MSE 2.011e-04 +/- 2.2e-04   x0.62 of LapLU  p <0.001  Holm 0.015   *
+    TsLU_3/4                   n=20  grad-MSE 1.981e-04 +/- 2.4e-04   x0.61 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_7/8                   n=20  grad-MSE 2.617e-04 +/- 2.9e-04   x0.81 of LapLU  p 0.006   Holm 0.230   
+    TsLU_1 (LapLU)             n=20  grad-MSE 3.230e-04 +/- 3.4e-04   x1.00 of LapLU  p -       Holm -       
+    TsLU_5/4                   n=20  grad-MSE 4.467e-04 +/- 3.8e-04   x1.38 of LapLU  p <0.001  Holm 0.015   *
+    TsLU_3/2 (pSigLU_2,2)      n=20  grad-MSE 6.617e-04 +/- 5.5e-04   x2.05 of LapLU  p <0.001  Holm <0.001  *
+    TsLU_7/4                   n=20  grad-MSE 7.022e-04 +/- 4.8e-04   x2.17 of LapLU  p <0.001  Holm <0.001  *
+    ReLU                       n=20  grad-MSE 1.002e-01 +/- 2.4e-02   x310.29 of LapLU  p <0.001  Holm <0.001  *
+    GELU                       n=20  grad-MSE 1.104e-04 +/- 1.0e-04   x0.34 of LapLU  p <0.001  Holm <0.001  *
+    ELU                        n=20  grad-MSE 2.463e-03 +/- 9.9e-04   x7.62 of LapLU  p <0.001  Holm <0.001  *
+  figure written: figures/fig_sobolev_sincos2d_vs_q.png
+====================================================================================================
+TABLE 5  Eikonal: SDF error (x1e-3) and residual (x1e-4), mean over seeds; ratio to LapLU, Wilcoxon against q = 1, Holm within each shape x metric (12 tests)
+  circle, sdf_mae
+    TsLU_2/3                   n=10    1.282 +/-  0.183   x0.96 of LapLU  p 0.557   Holm 1.000      flipped 0
+    TsLU_3/4                   n=10    1.258 +/-  0.292   x0.94 of LapLU  p 0.557   Holm 1.000      flipped 0
+    TsLU_7/8                   n=10    1.530 +/-  0.233   x1.15 of LapLU  p 0.027   Holm 0.191      flipped 0
+    TsLU_1 (LapLU)             n=10    1.336 +/-  0.303   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10    1.233 +/-  0.245   x0.92 of LapLU  p 0.049   Holm 0.293      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10    1.459 +/-  0.280   x1.09 of LapLU  p 0.232   Holm 1.000      flipped 0
+    TsLU_7/4                   n=10    1.365 +/-  0.402   x1.02 of LapLU  p 1.000   Holm 1.000      flipped 0
+    TsLU_learn                 n=10    1.183 +/-  0.344   x0.89 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10    0.824 +/-  0.112   x0.62 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    0.930 +/-  0.126   x0.70 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    ReLU                       n=10    4.061 +/-  0.964   x3.04 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    GELU                       n=10    1.057 +/-  0.294   x0.79 of LapLU  p 0.014   Holm 0.109      flipped 0
+    ELU                        n=10    1.432 +/-  0.183   x1.07 of LapLU  p 0.492   Holm 1.000      flipped 0
+  circle, eikonal_res
+    TsLU_2/3                   n=10    6.418 +/-  0.968   x1.29 of LapLU  p 0.006   Holm 0.041   *  flipped 0
+    TsLU_3/4                   n=10    5.886 +/-  1.128   x1.18 of LapLU  p 0.004   Holm 0.031   *  flipped 0
+    TsLU_7/8                   n=10    5.513 +/-  1.286   x1.10 of LapLU  p 0.010   Holm 0.059      flipped 0
+    TsLU_1 (LapLU)             n=10    4.994 +/-  1.508   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10    4.164 +/-  0.903   x0.83 of LapLU  p 0.014   Holm 0.068      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10    4.273 +/-  0.811   x0.86 of LapLU  p 0.232   Holm 0.697      flipped 0
+    TsLU_7/4                   n=10    4.514 +/-  0.681   x0.90 of LapLU  p 0.375   Holm 0.750      flipped 0
+    TsLU_learn                 n=10    4.627 +/-  1.513   x0.93 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10    2.059 +/-  0.488   x0.41 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    1.962 +/-  0.284   x0.39 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    ReLU                       n=10    5.550 +/-  2.499   x1.11 of LapLU  p 0.625   Holm 0.750      flipped 0
+    GELU                       n=10    5.464 +/-  1.459   x1.09 of LapLU  p 0.131   Holm 0.523      flipped 0
+    ELU                        n=10    2.031 +/-  0.105   x0.41 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+  roundedbox, sdf_mae
+    TsLU_2/3                   n=10   11.499 +/-  1.661   x1.01 of LapLU  p 0.922   Holm 1.000      flipped 0
+    TsLU_3/4                   n=10   11.475 +/-  2.841   x1.00 of LapLU  p 0.770   Holm 1.000      flipped 0
+    TsLU_7/8                   n=10   11.848 +/-  2.630   x1.04 of LapLU  p 1.000   Holm 1.000      flipped 0
+    TsLU_1 (LapLU)             n=10   11.439 +/-  2.736   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10   12.361 +/-  2.394   x1.08 of LapLU  p 0.492   Holm 1.000      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10   12.562 +/-  2.339   x1.10 of LapLU  p 0.275   Holm 1.000      flipped 0
+    TsLU_7/4                   n=10   13.915 +/-  1.082   x1.22 of LapLU  p 0.027   Holm 0.246      flipped 0
+    TsLU_learn                 n=10   11.338 +/-  3.064   x0.99 of LapLU  p 0.375   Holm 1.000      flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10    7.091 +/-  2.050   x0.62 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10    8.540 +/-  2.348   x0.75 of LapLU  p 0.027   Holm 0.246      flipped 0
+    ReLU                       n=10   28.888 +/-  5.996   x2.53 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    GELU                       n=10   11.247 +/-  2.597   x0.98 of LapLU  p 1.000   Holm 1.000      flipped 0
+    ELU                        n=10   14.048 +/-  1.124   x1.23 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+  roundedbox, eikonal_res
+    TsLU_2/3                   n=10   39.731 +/-  3.496   x1.15 of LapLU  p 0.020   Holm 0.156      flipped 0
+    TsLU_3/4                   n=10   36.493 +/-  4.926   x1.06 of LapLU  p 0.160   Holm 0.801      flipped 0
+    TsLU_7/8                   n=10   36.101 +/-  6.189   x1.05 of LapLU  p 0.105   Holm 0.738      flipped 0
+    TsLU_1 (LapLU)             n=10   34.448 +/-  4.974   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10   35.900 +/-  5.197   x1.04 of LapLU  p 0.232   Holm 0.801      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10   35.920 +/-  4.979   x1.04 of LapLU  p 0.375   Holm 0.801      flipped 0
+    TsLU_7/4                   n=10   37.106 +/-  3.082   x1.08 of LapLU  p 0.105   Holm 0.738      flipped 0
+    TsLU_learn                 n=10   33.834 +/-  5.982   x0.98 of LapLU  p 0.193   Holm 0.801      flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10   23.814 +/-  4.655   x0.69 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10   25.327 +/-  4.281   x0.74 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    ReLU                       n=10   86.833 +/- 26.510   x2.52 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    GELU                       n=10   40.705 +/-  5.073   x1.18 of LapLU  p 0.010   Holm 0.088      flipped 0
+    ELU                        n=10   34.295 +/-  1.419   x1.00 of LapLU  p 1.000   Holm 1.000      flipped 0
+  lshape, sdf_mae
+    TsLU_2/3                   n=10   16.187 +/-  2.014   x1.13 of LapLU  p 0.084   Holm 0.420      flipped 0
+    TsLU_3/4                   n=10   15.380 +/-  1.897   x1.07 of LapLU  p 0.064   Holm 0.387      flipped 0
+    TsLU_7/8                   n=10   14.202 +/-  1.555   x0.99 of LapLU  p 0.846   Holm 0.846      flipped 0
+    TsLU_1 (LapLU)             n=10   14.313 +/-  1.521   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10   14.773 +/-  1.737   x1.03 of LapLU  p 0.275   Holm 0.773      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10   18.007 +/-  3.530   x1.26 of LapLU  p 0.006   Holm 0.053      flipped 0
+    TsLU_7/4                   n=10   20.064 +/-  4.533   x1.40 of LapLU  p 0.006   Holm 0.053      flipped 0
+    TsLU_learn                 n=10   14.159 +/-  1.456   x0.99 of LapLU  p 0.193   Holm 0.773      flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10   11.959 +/-  0.706   x0.84 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10   13.499 +/-  3.715   x0.94 of LapLU  p 0.193   Holm 0.773      flipped 0
+    ReLU                       n=10   51.824 +/- 72.781   x3.62 of LapLU  p 0.004   Holm 0.039   *  flipped 0
+    GELU                       n=10   16.684 +/-  1.129   x1.17 of LapLU  p 0.010   Holm 0.068      flipped 0
+    ELU                        n=10   29.077 +/-  2.087   x2.03 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+  lshape, eikonal_res
+    TsLU_2/3                   n=10   91.155 +/- 16.008   x1.34 of LapLU  p 0.014   Holm 0.096      flipped 0
+    TsLU_3/4                   n=10   78.501 +/- 14.768   x1.15 of LapLU  p 0.105   Holm 0.422      flipped 0
+    TsLU_7/8                   n=10   70.025 +/- 10.379   x1.03 of LapLU  p 0.695   Holm 1.000      flipped 0
+    TsLU_1 (LapLU)             n=10   68.069 +/-  8.855   x1.00 of LapLU  p -       Holm -          flipped 0
+    TsLU_5/4                   n=10   72.362 +/- 14.665   x1.06 of LapLU  p 0.322   Holm 0.967      flipped 0
+    TsLU_3/2 (pSigLU_2,2)      n=10   93.178 +/- 25.178   x1.37 of LapLU  p 0.014   Holm 0.096      flipped 0
+    TsLU_7/4                   n=10   98.552 +/- 26.771   x1.45 of LapLU  p 0.010   Holm 0.088      flipped 0
+    TsLU_learn                 n=10   62.893 +/-  8.331   x0.92 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_1,s=0.5 (LapLU_1/2)   n=10   45.167 +/-  5.428   x0.66 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    TsLU_3/2,s=0.5 (pSigLU_2)  n=10   47.619 +/- 14.438   x0.70 of LapLU  p 0.010   Holm 0.088      flipped 0
+    ReLU                       n=10  545.159 +/- 1105.123   x8.01 of LapLU  p 0.770   Holm 1.000      flipped 0
+    GELU                       n=10   92.042 +/-  7.638   x1.35 of LapLU  p 0.002   Holm 0.023   *  flipped 0
+    ELU                        n=10   75.809 +/- 10.758   x1.11 of LapLU  p 0.084   Holm 0.420      flipped 0
+  figure written: figures/fig_eikonal_circle_vs_q.png
+  figure written: figures/fig_eikonal_roundedbox_vs_q.png
+  figure written: figures/fig_eikonal_lshape_vs_q.png
+  (q, s) contrasts on the Eikonal task (ratio second/first, Wilcoxon, Holm across these 24 tests):
+    circle     sdf_mae      s = 1/2 vs 1 at q = 1      n=10  ratio 1.620  p 0.002   Holm 0.047   *
+    circle     sdf_mae      s = 1/2 vs 1 at q = 3/2    n=10  ratio 1.569  p 0.002   Holm 0.047   *
+    circle     sdf_mae      q = 3/2 vs 1 at s = 1/2    n=10  ratio 0.887  p 0.084   Holm 0.840   
+    circle     sdf_mae      q = 3/2 vs 1 at s = 1      n=10  ratio 0.915  p 0.232   Holm 1.000   
+    circle     eikonal_res  s = 1/2 vs 1 at q = 1      n=10  ratio 2.425  p 0.002   Holm 0.047   *
+    circle     eikonal_res  s = 1/2 vs 1 at q = 3/2    n=10  ratio 2.177  p 0.002   Holm 0.047   *
+    circle     eikonal_res  q = 3/2 vs 1 at s = 1/2    n=10  ratio 1.049  p 0.770   Holm 1.000   
+    circle     eikonal_res  q = 3/2 vs 1 at s = 1      n=10  ratio 1.169  p 0.232   Holm 1.000   
+    roundedbox sdf_mae      s = 1/2 vs 1 at q = 1      n=10  ratio 1.613  p 0.002   Holm 0.047   *
+    roundedbox sdf_mae      s = 1/2 vs 1 at q = 3/2    n=10  ratio 1.471  p 0.010   Holm 0.117   
+    roundedbox sdf_mae      q = 3/2 vs 1 at s = 1/2    n=10  ratio 0.830  p 0.131   Holm 1.000   
+    roundedbox sdf_mae      q = 3/2 vs 1 at s = 1      n=10  ratio 0.911  p 0.275   Holm 1.000   
+    roundedbox eikonal_res  s = 1/2 vs 1 at q = 1      n=10  ratio 1.447  p 0.002   Holm 0.047   *
+    roundedbox eikonal_res  s = 1/2 vs 1 at q = 3/2    n=10  ratio 1.418  p 0.002   Holm 0.047   *
+    roundedbox eikonal_res  q = 3/2 vs 1 at s = 1/2    n=10  ratio 0.940  p 0.232   Holm 1.000   
+    roundedbox eikonal_res  q = 3/2 vs 1 at s = 1      n=10  ratio 0.959  p 0.375   Holm 1.000   
+    lshape     sdf_mae      s = 1/2 vs 1 at q = 1      n=10  ratio 1.197  p 0.002   Holm 0.047   *
+    lshape     sdf_mae      s = 1/2 vs 1 at q = 3/2    n=10  ratio 1.334  p 0.006   Holm 0.082   
+    lshape     sdf_mae      q = 3/2 vs 1 at s = 1/2    n=10  ratio 0.886  p 0.105   Holm 0.949   
+    lshape     sdf_mae      q = 3/2 vs 1 at s = 1      n=10  ratio 0.795  p 0.006   Holm 0.082   
+    lshape     eikonal_res  s = 1/2 vs 1 at q = 1      n=10  ratio 1.507  p 0.002   Holm 0.047   *
+    lshape     eikonal_res  s = 1/2 vs 1 at q = 3/2    n=10  ratio 1.957  p 0.002   Holm 0.047   *
+    lshape     eikonal_res  q = 3/2 vs 1 at s = 1/2    n=10  ratio 0.948  p 0.846   Holm 1.000   
+    lshape     eikonal_res  q = 3/2 vs 1 at s = 1      n=10  ratio 0.731  p 0.014   Holm 0.150   
+====================================================================================================
+TABLE 6: compact CNN  (q, s) grid: cell means (%) and main effects (paired t, Holm within the table)
+  cifar10 cell means:
+    s      0.5    1.0    2.0
+    q                       
+    1.0  90.43  90.68  91.01
+    1.5  90.75  90.88  90.99
+  cifar100 cell means:
+    s      0.5    1.0    2.0
+    q                       
+    1.0  64.85  65.03  65.34
+    1.5  65.10  65.51  65.91
+    cifar10   q: 3/2 - 1 at s = 0.5                          n= 5  delta +0.32 pp  p 0.112   Holm 0.719   
+    cifar10   q: 3/2 - 1 at s = 1                            n= 5  delta +0.21 pp  p 0.060   Holm 0.719   
+    cifar10   q: 3/2 - 1 at s = 2                            n= 5  delta -0.02 pp  p 0.888   Holm 1.000   
+    cifar10   s: 0.5 - 1 at q = 1                            n= 5  delta -0.25 pp  p 0.091   Holm 0.719   
+    cifar10   s: 2 - 1 at q = 1                              n= 5  delta +0.33 pp  p 0.078   Holm 0.719   
+    cifar10   s: 0.5 - 1 at q = 3/2                          n= 5  delta -0.13 pp  p 0.118   Holm 0.719   
+    cifar10   s: 2 - 1 at q = 3/2                            n= 5  delta +0.11 pp  p 0.280   Holm 1.000   
+    cifar10   main effect of q (3/2 - 1, averaged over s)    n= 5  delta +0.17 pp  p 0.055   Holm 0.719   
+    cifar10   main effect of s (0.5 - 1, averaged over q)    n= 5  delta -0.19 pp  p 0.072   Holm 0.719   
+    cifar10   main effect of s (2 - 1, averaged over q)      n= 5  delta +0.22 pp  p 0.063   Holm 0.719   
+    cifar100  q: 3/2 - 1 at s = 0.5                          n=10  delta +0.24 pp  p 0.279   Holm 1.000   
+    cifar100  q: 3/2 - 1 at s = 1                            n=10  delta +0.49 pp  p 0.003   Holm 0.049   *
+    cifar100  q: 3/2 - 1 at s = 2                            n=10  delta +0.57 pp  p 0.003   Holm 0.049   *
+    cifar100  s: 0.5 - 1 at q = 1                            n=10  delta -0.17 pp  p 0.356   Holm 1.000   
+    cifar100  s: 2 - 1 at q = 1                              n=10  delta +0.31 pp  p 0.068   Holm 0.719   
+    cifar100  s: 0.5 - 1 at q = 3/2                          n=10  delta -0.42 pp  p 0.034   Holm 0.471   
+    cifar100  s: 2 - 1 at q = 3/2                            n=10  delta +0.40 pp  p 0.002   Holm 0.037   *
+    cifar100  main effect of q (3/2 - 1, averaged over s)    n=10  delta +0.43 pp  p <0.001  Holm 0.008   *
+    cifar100  main effect of s (0.5 - 1, averaged over q)    n=10  delta -0.29 pp  p 0.013   Holm 0.188   
+    cifar100  main effect of s (2 - 1, averaged over q)      n=10  delta +0.36 pp  p 0.003   Holm 0.054   
+====================================================================================================
+TABLE 7: compact CNN  learnable q: final q per layer (median over seeds) and final_acc against LapLU and the best fixed q
+  final q per layer (median over seeds):
+    layer         1      2      3      4     5      6      7
+    dataset                                                 
+    cifar10   0.553  0.568  0.615  0.720  0.55  0.571  1.161
+    cifar100  0.549  0.574  0.652  0.756  0.64  0.613  1.451
+  range over layers: 0.542 - 1.479; fraction of layers with q < 1: 86%
+  figure written: figures/fig_q_trajectory_compact_cifar100.png
+  figure written: figures/fig_q_trajectory_compact_cifar10.png
+    cifar100   learnable 64.95 vs LapLU (q = 1)                65.03  (n=10, delta -0.075, ratio 1.001, p 0.409, Holm 0.460) 
+    cifar100   learnable 64.95 vs best fixed q (TsLU_7/4)      65.62  (n=10, delta -0.665, ratio 1.010, p 0.002, Holm 0.008) *
+    cifar10    learnable 90.52 vs LapLU (q = 1)                90.68  (n=5, delta -0.16, ratio 1.002, p 0.230, Holm 0.460) 
+    cifar10    learnable 90.52 vs best fixed q (TsLU_5/4)      91.01  (n=5, delta -0.494, ratio 1.005, p 0.003, Holm 0.010) *
+====================================================================================================
+TABLE 7: ResNet-18  learnable q: final q per layer (median over seeds) and final_acc against LapLU and the best fixed q
+  final q per layer (median over seeds):
+    layer        1      2      3      4      5      6      7      8      9      10    11    12     13     14     15     16     17
+    dataset                                                                                                                      
+    cifar100  0.585  0.552  0.532  0.526  0.517  0.534  0.525  0.526  0.515  0.509  0.51  0.51  0.508  0.506  0.503  0.503  0.511
+  range over layers: 0.503 - 0.590; fraction of layers with q < 1: 100%
+  figure written: figures/fig_q_trajectory_resnet18_cifar100.png
+    cifar100   learnable 76.24 vs LapLU (q = 1)                76.45  (n=5, delta -0.202, ratio 1.003, p 0.480, Holm 0.960) 
+    cifar100   learnable 76.24 vs best fixed q (TsLU_1 (LapLU)) 76.45  (n=5, delta -0.202, ratio 1.003, p 0.480, Holm 0.960) 
+====================================================================================================
+TABLE 7: Eikonal  learnable q: final q per layer (median over seeds) and sdf_mae against LapLU and the best fixed q
+  final q per layer (median over seeds): 0.962 1.157 1.205
+    circle     learnable 0.001183 vs LapLU (q = 1)                0.001336  (n=10, delta -0.000153, ratio 1.129, p 0.002, Holm 0.012) *
+    circle     learnable 0.001183 vs best fixed q (TsLU_5/4)      0.001233  (n=10, delta -4.93e-05, ratio 1.042, p 0.275, Holm 1.000) 
+    roundedbox learnable 0.01134 vs LapLU (q = 1)                0.01144  (n=10, delta -0.000101, ratio 1.009, p 0.375, Holm 1.000) 
+    roundedbox learnable 0.01134 vs best fixed q (TsLU_1 (LapLU)) 0.01144  (n=10, delta -0.000101, ratio 1.009, p 0.375, Holm 1.000) 
+    lshape     learnable 0.01416 vs LapLU (q = 1)                0.01431  (n=10, delta -0.000154, ratio 1.011, p 0.193, Holm 0.967) 
+    lshape     learnable 0.01416 vs best fixed q (TsLU_7/8)      0.0142  (n=10, delta -4.26e-05, ratio 1.003, p 0.695, Holm 1.000) 
+====================================================================================================
+TABLE 9  learnable q on the wide window (0.3 < q < 2), compact CNN: final q per layer and accuracy against LapLU / learnable (default window) / best fixed q
+  final q per layer (median over seeds):
+    layer         1      2      3      4      5      6      7
+    dataset                                                  
+    cifar10   0.418  0.425  0.541  0.725  0.507  0.495  1.147
+    cifar100  0.422  0.434  0.601  0.752  0.626  0.579  1.434
+  range over layers: 0.384 - 1.471; fraction of layers with q < 1/2: 33%
+  figure written: figures/fig_q_trajectory_learnq_wide_cifar100.png
+  figure written: figures/fig_q_trajectory_learnq_wide_cifar10.png
+    cifar10   wide 90.44 +/- 0.14 vs LapLU (q = 1)                      90.68  (n=5, delta -0.24 pp +/- 0.18, p 0.020, Holm 0.079)   dead-zone 2.85%
+    cifar10   wide 90.44 +/- 0.14 vs learnable q, window (1/2, 2)       90.52  (n=5, delta -0.08 pp +/- 0.34, p 0.550, Holm 1.000)   dead-zone 2.85%
+    cifar10   wide 90.44 +/- 0.14 vs best fixed q (TsLU_5/4)            91.01  (n=5, delta -0.57 pp +/- 0.20, p 0.001, Holm 0.007) *  dead-zone 2.85%
+    cifar100  wide 64.78 +/- 0.38 vs LapLU (q = 1)                      65.00  (n=5, delta -0.22 pp +/- 0.42, p 0.220, Holm 0.661)   dead-zone 1.73%
+    cifar100  wide 64.78 +/- 0.38 vs learnable q, window (1/2, 2)       64.89  (n=5, delta -0.11 pp +/- 0.55, p 0.612, Holm 1.000)   dead-zone 1.73%
+    cifar100  wide 64.78 +/- 0.38 vs best fixed q (TsLU_7/4)            65.72  (n=5, delta -0.93 pp +/- 0.31, p 0.001, Holm 0.007) *  dead-zone 1.73%
+====================================================================================================
+TABLE 10  reproducibility across jobs: the LapLU runs repeated in a second job (same seed, code and protocol)
+    cifar100  tslu_1     seed 0   main job 64.47%   second job 65.21%   difference +0.74 pp
+    cifar10   tslu_1     seed 0   main job 90.83%   second job 90.22%   difference -0.61 pp
+    largest absolute difference: 0.74 pp
+====================================================================================================
+TABLE 11  Sobolev reference repeated in a later job: LapLU main job vs repeated job (paired by seed)
+    lambda = 1, sin1d     n=20  main 6.338e-05  repeat 6.902e-05  ratio 1.09  Wilcoxon p 0.655  median per-seed ratio 1.00  IQR(log ratio) 0.00
+    lambda = 1, gauss1d   n=20  main 1.821e-06  repeat 1.821e-06  ratio 1.00  Wilcoxon p 1.000  median per-seed ratio 1.00  IQR(log ratio) 0.00
+    lambda = 1, sincos2d  n=20  main 3.230e-04  repeat 3.230e-04  ratio 1.00  Wilcoxon p 1.000  median per-seed ratio 1.00  IQR(log ratio) 0.00
+  every member against the REPEATED LapLU (ratio of seed means, Wilcoxon, Holm within the table) -- compare with TABLE 4
+  lambda = 1, sin1d
+    TsLU_0.4                   n=20  x0.94 of repeated LapLU  p 0.522   Holm 1.000   
+    TsLU_0.45                  n=20  x0.41 of repeated LapLU  p 0.812   Holm 1.000   
+    TsLU_1/2                   n=20  x1.02 of repeated LapLU  p 0.368   Holm 1.000   
+    TsLU_0.52                  n=20  x1.63 of repeated LapLU  p 0.216   Holm 1.000   
+    TsLU_0.55                  n=20  x0.50 of repeated LapLU  p 0.956   Holm 1.000   
+    TsLU_0.58                  n=20  x0.92 of repeated LapLU  p 0.596   Holm 1.000   
+    TsLU_0.6                   n=20  x0.31 of repeated LapLU  p 0.546   Holm 1.000   
+    TsLU_0.65                  n=20  x0.39 of repeated LapLU  p 0.869   Holm 1.000   
+    TsLU_2/3                   n=20  x1.06 of repeated LapLU  p 0.368   Holm 1.000   
+    TsLU_0.7                   n=20  x0.42 of repeated LapLU  p 0.154   Holm 1.000   
+    TsLU_3/4                   n=20  x0.87 of repeated LapLU  p 1.000   Holm 1.000   
+    TsLU_7/8                   n=20  x0.51 of repeated LapLU  p 0.985   Holm 1.000   
+    TsLU_5/4                   n=20  x0.89 of repeated LapLU  p 0.985   Holm 1.000   
+    TsLU_3/2 (pSigLU_2,2)      n=20  x1.14 of repeated LapLU  p 0.701   Holm 1.000   
+    TsLU_7/4                   n=20  x0.30 of repeated LapLU  p 0.927   Holm 1.000   
+    ReLU                       n=20  x4252.94 of repeated LapLU  p <0.001  Holm <0.001  *
+    GELU                       n=20  x1.28 of repeated LapLU  p 0.452   Holm 1.000   
+    ELU                        n=20  x4.27 of repeated LapLU  p 0.123   Holm 1.000   
+  lambda = 1, gauss1d
+    TsLU_0.4                   n=20  x1.08 of repeated LapLU  p 0.312   Holm 1.000   
+    TsLU_0.45                  n=20  x0.26 of repeated LapLU  p 0.985   Holm 1.000   
+    TsLU_1/2                   n=20  x0.18 of repeated LapLU  p 0.036   Holm 1.000   
+    TsLU_0.52                  n=20  x1.19 of repeated LapLU  p 0.368   Holm 1.000   
+    TsLU_0.55                  n=20  x0.51 of repeated LapLU  p 0.048   Holm 1.000   
+    TsLU_0.58                  n=20  x0.64 of repeated LapLU  p 0.090   Holm 1.000   
+    TsLU_0.6                   n=20  x0.50 of repeated LapLU  p 0.017   Holm 0.584   
+    TsLU_0.65                  n=20  x0.50 of repeated LapLU  p 0.368   Holm 1.000   
+    TsLU_2/3                   n=20  x0.65 of repeated LapLU  p 0.409   Holm 1.000   
+    TsLU_0.7                   n=20  x0.47 of repeated LapLU  p 0.027   Holm 0.879   
+    TsLU_3/4                   n=20  x0.40 of repeated LapLU  p 0.312   Holm 1.000   
+    TsLU_7/8                   n=20  x0.67 of repeated LapLU  p 0.177   Holm 1.000   
+    TsLU_5/4                   n=20  x0.44 of repeated LapLU  p 0.004   Holm 0.156   
+    TsLU_3/2 (pSigLU_2,2)      n=20  x0.91 of repeated LapLU  p 0.756   Holm 1.000   
+    TsLU_7/4                   n=20  x0.69 of repeated LapLU  p 0.956   Holm 1.000   
+    ReLU                       n=20  x1466.69 of repeated LapLU  p <0.001  Holm <0.001  *
+    GELU                       n=20  x0.48 of repeated LapLU  p 0.571   Holm 1.000   
+    ELU                        n=20  x3.90 of repeated LapLU  p 0.044   Holm 1.000   
+  lambda = 1, sincos2d
+    TsLU_0.4                   n=20  x3.58 of repeated LapLU  p <0.001  Holm <0.001  *
+    TsLU_0.45                  n=20  x3.18 of repeated LapLU  p <0.001  Holm <0.001  *
+    TsLU_1/2                   n=20  x2.54 of repeated LapLU  p <0.001  Holm <0.001  *
+    TsLU_0.52                  n=20  x1.99 of repeated LapLU  p <0.001  Holm 0.001   *
+    TsLU_0.55                  n=20  x1.41 of repeated LapLU  p 0.011   Holm 0.374   
+    TsLU_0.58                  n=20  x0.91 of repeated LapLU  p 0.114   Holm 1.000   
+    TsLU_0.6                   n=20  x0.72 of repeated LapLU  p <0.001  Holm <0.001  *
+    TsLU_0.65                  n=20  x0.57 of repeated LapLU  p <0.001  Holm <0.001  *
+    TsLU_2/3                   n=20  x0.55 of repeated LapLU  p <0.001  Holm <0.001  *
+    TsLU_0.7                   n=20  x0.62 of repeated LapLU  p <0.001  Holm 0.015   *
+    TsLU_3/4                   n=20  x0.61 of repeated LapLU  p <0.001  Holm <0.001  *
+    TsLU_7/8                   n=20  x0.81 of repeated LapLU  p 0.006   Holm 0.230   
+    TsLU_5/4                   n=20  x1.38 of repeated LapLU  p <0.001  Holm 0.015   *
+    TsLU_3/2 (pSigLU_2,2)      n=20  x2.05 of repeated LapLU  p <0.001  Holm <0.001  *
+    TsLU_7/4                   n=20  x2.17 of repeated LapLU  p <0.001  Holm <0.001  *
+    ReLU                       n=20  x310.29 of repeated LapLU  p <0.001  Holm <0.001  *
+    GELU                       n=20  x0.34 of repeated LapLU  p <0.001  Holm <0.001  *
+    ELU                        n=20  x7.62 of repeated LapLU  p <0.001  Holm <0.001  *
+====================================================================================================
+SECTION 4.5: compact CNN  exact dead-zone / identity-zone fractions per layer (%, mean over seeds), compact-support members
+                               frac_dead  frac_identity  frac_negative  frac_grad_tiny
+    dataset  activation layer                                                         
+    cifar10  tslu_2d3   1           0.24           1.33          33.93            0.24
+                        2           1.14           0.19          52.15            1.14
+                        3           0.95           0.07          50.73            0.95
+                        4           0.61           0.04          70.56            0.61
+                        5           1.37           0.05          70.68            1.38
+                        6           0.53           0.01          84.02            0.54
+                        7          51.73           8.71          79.47           51.76
+             tslu_3d4   1           0.05           0.43          36.14            0.05
+                        2           0.36           0.04          52.00            0.38
+                        3           0.23           0.01          50.87            0.24
+                        4           0.09           0.00          71.01            0.10
+                        5           0.25           0.01          70.76            0.27
+                        6           0.05           0.00          83.74            0.06
+                        7          39.79           6.57          78.94           40.15
+             tslu_7d8   1           0.00           0.01          35.47            0.00
+                        2           0.01           0.00          51.47            0.02
+                        3           0.00           0.00          51.15            0.00
+                        4           0.00           0.00          71.80            0.00
+                        5           0.00           0.00          70.47            0.00
+                        6           0.00           0.00          83.12            0.00
+                        7           9.01           1.52          78.00           13.49
+             tslu_learn 1           0.79           3.10          34.40            0.79
+                        2           2.22           0.62          50.99            2.22
+                        3           1.63           0.17          49.41            1.63
+                        4           0.18           0.01          70.57            0.19
+                        5           5.06           0.29          70.16            5.06
+                        6           2.46           0.04          83.05            2.46
+    cifar100 tslu_2d3   1           0.25           1.69          35.43            0.25
+                        2           1.03           0.39          44.69            1.03
+                        3           0.83           0.07          45.98            0.84
+                        4           0.54           0.10          64.48            0.55
+                        5           1.20           0.05          65.63            1.20
+                        6           0.61           0.00          84.26            0.62
+                        7          35.88           5.54          74.91           35.92
+             tslu_3d4   1           0.06           0.59          34.81            0.06
+                        2           0.36           0.09          44.71            0.37
+                        3           0.24           0.01          45.72            0.25
+                        4           0.09           0.01          64.63            0.10
+                        5           0.21           0.01          65.63            0.22
+                        6           0.06           0.00          84.32            0.06
+                        7          22.84           2.99          74.24           23.18
+             tslu_7d8   1           0.00           0.01          34.42            0.00
+                        2           0.01           0.00          43.17            0.01
+                        3           0.00           0.00          46.26            0.01
+                        4           0.00           0.00          65.17            0.00
+                        5           0.00           0.00          65.74            0.00
+                        6           0.00           0.00          84.16            0.00
+                        7           2.30           0.17          73.80            4.32
+             tslu_learn 1           0.78           3.89          32.65            0.78
+                        2           1.83           0.99          42.69            1.83
+                        3           0.87           0.10          45.22            0.88
+                        4           0.06           0.01          64.07            0.07
+                        5           1.75           0.10          64.85            1.75
+                        6           2.01           0.02          82.18            2.01
+  figure written: figures/fig_deadzone_compact_cifar100.png
+  figure written: figures/fig_deadzone_compact_cifar10.png
+====================================================================================================
+SECTION 4.5: ResNet-18  exact dead-zone / identity-zone fractions per layer (%, mean over seeds), compact-support members
+                               frac_dead  frac_identity  frac_negative  frac_grad_tiny
+    dataset  activation layer                                                         
+    cifar100 tslu_2d3   1           0.00           0.00          43.24            0.00
+                        2           0.01           0.00          55.66            0.01
+                        3           0.01           0.03          41.36            0.01
+                        4           0.03           0.00          75.19            0.03
+                        5           0.02           0.05          43.45            0.02
+                        6           0.00           0.00          57.84            0.00
+                        7           0.00           0.00          54.44            0.00
+                        8           0.00           0.00          60.35            0.00
+                        9           0.00           0.01          59.45            0.00
+                        10          0.00           0.00          68.14            0.00
+                        11          0.00           0.00          72.15            0.00
+                        12          0.00           0.00          70.36            0.00
+                        13          0.00           0.00          78.06            0.00
+                        14          0.00           0.00          67.36            0.00
+                        15          0.01           0.01          73.11            0.01
+                        16          0.00           0.00          80.53            0.00
+                        17          0.01           0.79          49.69            0.01
+             tslu_learn 1           0.01           0.01          42.51            0.01
+                        2           0.02           0.00          55.14            0.02
+                        3           0.07           0.21          39.67            0.07
+                        4           0.17           0.00          73.30            0.17
+                        5           0.22           0.40          44.13            0.22
+                        6           0.00           0.00          55.84            0.00
+                        7           0.03           0.02          53.32            0.03
+                        8           0.00           0.00          63.34            0.00
+                        9           0.00           0.09          58.05            0.00
+                        10          0.00           0.00          68.66            0.01
+                        11          0.03           0.01          69.58            0.03
+                        12          0.02           0.00          72.17            0.02
+                        13          0.00           0.02          75.30            0.00
+                        14          0.01           0.00          66.53            0.01
+                        15          0.23           0.03          78.46            0.23
+                        16          0.05           0.00          85.35            0.05
+                        17          0.18           2.16          49.24            0.18
+  figure written: figures/fig_deadzone_resnet18_cifar100.png
+====================================================================================================
+TABLE 8  forward + backward time per element (ns) and ratio to ReLU (cuda); eager PyTorch and, when measured, torch.compile
+    ReLU                       eager: fwd  0.055 ns (x1.00)   fwd+bwd  0.140 ns (x1.00)
+    GELU                       eager: fwd  0.056 ns (x1.02)   fwd+bwd  0.158 ns (x1.13)
+    ELU                        eager: fwd  0.048 ns (x0.87)   fwd+bwd  0.142 ns (x1.02)
+    TsLU_2/3                   eager: fwd  0.470 ns (x8.61)   fwd+bwd  1.333 ns (x9.51)
+    TsLU_1 (LapLU)             eager: fwd  0.376 ns (x6.89)   fwd+bwd  1.074 ns (x7.66)
+    TsLU_3/2 (pSigLU_2,2)      eager: fwd  0.423 ns (x7.75)   fwd+bwd  1.215 ns (x8.67)
+    TsLU_7/4                   eager: fwd  0.424 ns (x7.77)   fwd+bwd  1.215 ns (x8.67)
+    TsLU_3/2,s=0.5 (pSigLU_2)  eager: fwd  0.470 ns (x8.62)   fwd+bwd  1.309 ns (x9.34)
+    TsLU_learn                 eager: fwd  1.556 ns (x28.50)   fwd+bwd  4.426 ns (x31.59)
+
+report written to C:\Users\DrTha\TsLU\results\stats_tslu_output.txt; tables in C:\Users\DrTha\TsLU\results\tables; figures in C:\Users\DrTha\TsLU\results\figures
