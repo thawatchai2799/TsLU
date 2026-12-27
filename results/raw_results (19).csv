@@ -1,3 +1,0 @@
-dataset,activation,seed,final_acc,best_acc,seconds
-cifar100,tslu_1,0,0.6521,0.6525,1599.3
-cifar10,tslu_1,0,0.9022,0.9034,1588.3

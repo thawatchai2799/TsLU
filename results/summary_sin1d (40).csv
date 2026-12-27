@@ -1,4 +1,0 @@
-,,val_mse,val_mse,val_mse,grad_mse,grad_mse,grad_mse
-,,mean,std,count,mean,std,count
-lam,activation,,,,,,
-1.0,tslu_1,3.121161046742427e-05,8.152418083325178e-05,20,6.90199694901139e-05,0.0001881676005850301,20
