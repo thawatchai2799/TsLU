@@ -1,0 +1,110 @@
+Proposition 1  (the gate is a CDF)
+  [ok] G_q'(x) = (1/2) e_q(-|x|)^q for x > 0 (symbolic expression at 6 random (q, t) points, 40 digits)
+  [ok] g_q' = -g_q^q (the identity d e_q(u)/du = e_q(u)^q)
+  [ok] total mass 1 at q = 0.4 (numerical integration)  (mass = 1.000000000)
+  [ok] total mass 1 at q = 2/3 (numerical integration)  (mass = 1.000000000)
+  [ok] total mass 1 at q = 1 (numerical integration)  (mass = 1.000000000)
+  [ok] total mass 1 at q = 3/2 (numerical integration)  (mass = 1.000000000)
+  [ok] total mass 1 at q = 1.9 (numerical integration)  (mass = 1.000000000)
+  [ok] total mass 1 at q = 5/2 (numerical integration)  (mass = 1.000000000)
+  [ok] E|X| finite at q = 3/2  (E|X| = 1)
+  [ok] E|X| finite at q = 19/10  (E|X| = 50*gamma(1/9)/(81*gamma(19/9)))
+  [ok] E|X| infinite at q = 2  (E|X| = oo)
+  [ok] E|X| infinite at q = 5/2  (E|X| = oo)
+Proposition 2  (members and limits)
+  [ok] TsLU_1 = LapLU (b = 1)
+  [ok] TsLU_{1+1/p, 1/p} = pSigLU_p for p = 2
+  [ok] TsLU_{1+1/p, 1/p} = pSigLU_p for p = 3
+  [ok] TsLU_{1+1/p, 1/p} = pSigLU_p for p = 4
+  [ok] TsLU_{3/2} = pSigLU_{2,2} = 2 pSigLU_2(x/2)
+  [ok] q = 1 - 1/1: polynomial member (1 - t/1)_+^1, exactly ReLU for |x| > 1
+  [ok] q = 1 - 1/2: polynomial member (1 - t/2)_+^2, exactly ReLU for |x| > 2
+  [ok] q = 1 - 1/3: polynomial member (1 - t/3)_+^3, exactly ReLU for |x| > 3
+  [ok] q = 1 - 1/4: polynomial member (1 - t/4)_+^4, exactly ReLU for |x| > 4
+  [ok] g_q -> e^(-t) as q -> 1 (q = 0.999)  (max |g_q - e^-t| = 2.71e-04)
+  [ok] g_q -> e^(-t) as q -> 1 (q = 1.001)  (max |g_q - e^-t| = 2.71e-04)
+  [ok] TsLU_q -> ReLU as q -> -inf (q = -200)  (sup |TsLU_q - ReLU| = 0.0000 <= 1/(2(1-q)) = 0.0025)
+Theorem 1  (smoothness class)
+  [ok] f'(0+) = f'(0-) = 1/2 (symbolic, generic q)  (1/2, 1/2)
+  [ok] f''(0+) = f''(0-) = 1 (symbolic, generic q)  (1, 1)
+  [ok] f'''(0+) - f'''(0-) = -3q (symbolic, generic q)  (jump = -3*q)
+  [ok] q = 2/3: f'' at the support edge x = -3 is continuous (= 0) (right limit 0)
+  [ok] q = 1/2: f'' at the support edge x = -2 is discontinuous (right limit -1/2)
+  [ok] q = 2/5 (alpha = 5/3): f'' unbounded at the edge  (limit = -oo)
+  [ok] q = 2/5: f' continuous at the edge (C^1)  (f'(-L+) = 0)
+Proposition 3  (behaviour at infinity)
+  [ok] q = 3/2: TsLU_q(-x) ~ -(1/2)(q-1)^(-1/(q-1)) x^((q-2)/(q-1))  (ratio 0.99960)
+  [ok] q = 7/4: TsLU_q(-x) ~ -(1/2)(q-1)^(-1/(q-1)) x^((q-2)/(q-1))  (ratio 0.99982)
+  [ok] q = 2: TsLU_2(x) -> -1/2  (value at -1e6: -0.500000)
+  [ok] q = 5/2: unbounded below  (value at -1e6: -38.2)
+Proposition 4  (shape constants)
+  [ok] h'(1/(2-q)) = 0 (minimiser x* = -1/(2-q); 6 random q, 40 digits)
+  [ok] h''(2/(2-q)) = 0 (inflection points +-2/(2-q))
+  [ok] depth = (1/2)(2-q)^((2-q)/(q-1))
+  [ok] depth -> 1/(2e) at q = 1
+  [ok] h'(t) = (1/2) g_q(t) (1 + (q-2)t) / (1 + (q-1)t)
+  [ok] phi'(u) = (ln u + 1 - u)/(1-u)^2 for phi(u) = u ln u/(1-u)
+  [ok] depth strictly increasing in q on (0, 2) (numeric, 381 points)
+Proposition 5  (derivative in q)
+  [ok] d g_q/d q closed form (6 random (q, t) points, 40 digits)
+  [ok] limit at q = 1 equals (1/2) t^2 e^(-t) (checked at t = 3)  (limit = 9*exp(-3)/2)
+Proposition 6  (distance to ReLU, Lipschitz constant)
+  [ok] sup |TsLU_q - ReLU| = depth at q = 0.6  (0.154000 vs 0.154000)
+  [ok] Lipschitz constant L_q = 1 + (1/2)((2-q)/q)^(q/(q-1)) at q = 0.6  (max f' = 1.140283, L_q = 1.140283)
+  [ok] sup |TsLU_q - ReLU| = depth at q = 2/3  (0.158203 vs 0.158203)
+  [ok] Lipschitz constant L_q = 1 + (1/2)((2-q)/q)^(q/(q-1)) at q = 2/3  (max f' = 1.125000, L_q = 1.125000)
+  [ok] sup |TsLU_q - ReLU| = depth at q = 1  (0.183940 vs 0.183940)
+  [ok] Lipschitz constant L_q = 1 + (1/2)((2-q)/q)^(q/(q-1)) at q = 1  (max f' = 1.067668, L_q = 1.067668)
+  [ok] sup |TsLU_q - ReLU| = depth at q = 3/2  (0.250000 vs 0.250000)
+  [ok] Lipschitz constant L_q = 1 + (1/2)((2-q)/q)^(q/(q-1)) at q = 3/2  (max f' = 1.018519, L_q = 1.018519)
+  [ok] sup |TsLU_q - ReLU| = depth at q = 1.9  (0.387132 vs 0.387132)
+  [ok] Lipschitz constant L_q = 1 + (1/2)((2-q)/q)^(q/(q-1)) at q = 1.9  (max f' = 1.000999, L_q = 1.000999)
+  [ok] L_1 = 1.068, L_{3/2} = 1 + 1/54 = 1.019
+  [ok] L_q -> 3/2 as q -> 0+, -> 1 as q -> 2-, strictly decreasing (numeric)  (L(1e-4) = 1.4995, L(2-1e-4) = 1.0000)
+Proposition 7  (exact dead zone, float32)
+  [ok] tslu_2d3: f = 0, f' = 0 exactly for x < -3; f = x, f' = 1 exactly for x > 3 (float32 grid, step 1e-3)  (inside the support f' != 0 on 100.0% of the grid; at the edge itself rounding of q can leave a value of order 1e-40)
+  [ok] tslu_3d4: f = 0, f' = 0 exactly for x < -4; f = x, f' = 1 exactly for x > 4 (float32 grid, step 1e-3)  (inside the support f' != 0 on 100.0% of the grid; at the edge itself rounding of q can leave a value of order 1e-40)
+  [ok] tslu_7d8: f = 0, f' = 0 exactly for x < -8; f = x, f' = 1 exactly for x > 8 (float32 grid, step 1e-3)  (inside the support f' != 0 on 100.0% of the grid; at the edge itself rounding of q can leave a value of order 1e-40)
+  [ok] tslu_2d3_s0.5: f = 0, f' = 0 exactly for x < -1.5; f = x, f' = 1 exactly for x > 1.5 (float32 grid, step 1e-3)  (inside the support f' != 0 on 100.0% of the grid; at the edge itself rounding of q can leave a value of order 1e-40)
+  [ok] tslu_1: f' vanishes only at x* = -1 (x = 0 excluded from the grid)  (grid points with |f'| < 1e-12: -1.0000)
+  [ok] tslu_3d2: f' vanishes only at x* = -2 (x = 0 excluded from the grid)  (grid points with |f'| < 1e-12: -2.0000)
+Proposition 8  (distance to LapLU)
+  [ok] sup_t (1/2) t |d g/d q| at q = 1 is 27/(4 e^3) = 0.3361, attained at t = 3
+  [ok] sup over q in [1/2, 3/2] of (1/2) t |d g_q/d q| <= 0.54  (numeric sup = 0.5341 at q = 1.500)
+  [ok] |TsLU_q - LapLU| <= 0.54 |q - 1| on q in [1/2, 3/2] (grid)  (max ratio = 0.3762)
+Appendix B  (sharp constant C* on q in [1/2, 3/2])
+  [ok] H'(u) = -4 k(u)/(1+u)^4 with k = (u^2-1) ln(1+u) - u(2u-1)
+  [ok] k'(u) = u (2 ln(1+u) - 3)
+  [ok] (B3): u psi(u) = L e^L - e^L - L + 2 - e^-L = sum c_k L^k, c_k = 1/(k-1)! (k odd), (k-2)/k! (k even)
+  [ok] (B3) identity with u = e^L - 1, psi(u) = L - 1 + e^-L
+  [ok] (B5): w psi(-w) = e^L + e^-L - 2 - L + L e^-L = sum c'_k L^k, c'_k = 1/(k-1)! (k odd), (2-k)/k! (k even)
+  [ok] (B5) identity with w = 1 - e^-L, psi(-w) = e^L - 1 - L
+  [ok] u* = 5.5600 (root of k), C* = H(u*) = 0.53408  (u* = 5.560000, C* = 0.534082)
+  [ok] H increases on (0, u*) and decreases on (u*, inf) (numeric, 2e6 points)
+  [ok] numeric sup of D over [1/2, 3/2] x [0, 60] equals C*  (0.53408 vs 0.53408)
+  [ok] constants u0 = e^(3/2) - 1 = 3.4817, 27/(4e^3) = 0.3361, 27/64 = 0.4219
+Table 1  (shape constants: q, s, f''(0), x*, depth, inflection, f''' jump)
+  TsLU_2/3                 q=2/3   s=1    f''(0)=1     x*=-0.750   depth=0.158   inflection=+-1.50   jump=-2     
+  [ok]     numeric minimiser / depth agree for TsLU_2/3
+  TsLU_3/4                 q=3/4   s=1    f''(0)=1     x*=-0.800   depth=0.164   inflection=+-1.60   jump=-2.25  
+  [ok]     numeric minimiser / depth agree for TsLU_3/4
+  LapLU                    q=1     s=1    f''(0)=1     x*=-1.000   depth=0.184   inflection=+-2.00   jump=-3     
+  [ok]     numeric minimiser / depth agree for LapLU
+  TsLU_5/4                 q=5/4   s=1    f''(0)=1     x*=-1.333   depth=0.211   inflection=+-2.67   jump=-3.75  
+  [ok]     numeric minimiser / depth agree for TsLU_5/4
+  TsLU_3/2 = pSigLU_2,2    q=3/2   s=1    f''(0)=1     x*=-2.000   depth=0.250   inflection=+-4.00   jump=-4.5   
+  [ok]     numeric minimiser / depth agree for TsLU_3/2 = pSigLU_2,2
+  TsLU_7/4                 q=7/4   s=1    f''(0)=1     x*=-4.000   depth=0.315   inflection=+-8.00   jump=-5.25  
+  [ok]     numeric minimiser / depth agree for TsLU_7/4
+  pSigLU_2                 q=3/2   s=0.5  f''(0)=2     x*=-1.000   depth=0.125   inflection=+-2.00   jump=-18    
+  [ok]     numeric minimiser / depth agree for pSigLU_2
+  LapLU_1/2                q=1     s=0.5  f''(0)=2     x*=-0.500   depth=0.092   inflection=+-1.00   jump=-12    
+  [ok]     numeric minimiser / depth agree for LapLU_1/2
+Table A1  (closed forms of h, h', h'')
+  [ok] q = 2/3: h, h', h'' as in Table A1 (inside the support)
+  [ok] q = 3/4: h, h', h'' as in Table A1 (inside the support)
+  [ok] q = 1: h, h', h'' as in Table A1 (inside the support)
+  [ok] q = 5/4: h, h', h'' as in Table A1 (inside the support)
+  [ok] q = 3/2: h, h', h'' as in Table A1 (inside the support)
+
+verify_tslu.py: all checks passed
